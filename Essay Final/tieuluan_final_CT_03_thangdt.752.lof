@@ -1,0 +1,65 @@
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {1.1}{\ignorespaces Một số mốc phát triển AI và sự mở rộng cách biểu diễn tri thức.}}{3}{figure.caption.5}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Luồng học có giám sát và vị trí cần ngăn rò rỉ dữ liệu.}}{12}{figure.caption.7}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Phân bố nhãn, độ dài nhận xét và các thống kê mô tả của customer comments.}}{15}{figure.caption.9}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Các từ xuất hiện nhiều theo lớp nhãn; tần suất từ chỉ mô tả dữ liệu, chưa chứng minh giá trị dự báo.}}{16}{figure.caption.10}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces So sánh các metric phân loại customer comments trong notebook gốc; biểu đồ gốc có thêm Random Forest ngoài ba mô hình được chọn.}}{19}{figure.caption.12}%
+\contentsline {figure}{\numberline {2.5}{\ignorespaces Ma trận nhầm lẫn chuẩn hóa của benchmark gốc; đối chiếu ba mô hình trong Bảng~\ref {tab:comments-results}.}}{20}{figure.caption.13}%
+\contentsline {figure}{\numberline {2.6}{\ignorespaces Giao diện deploy customer comments với nhận xét đầu vào, mô hình và kết quả dự đoán.}}{20}{figure.caption.14}%
+\contentsline {figure}{\numberline {2.7}{\ignorespaces Phân phối biến số trên diabetes large theo nhãn.}}{21}{figure.caption.15}%
+\contentsline {figure}{\numberline {2.8}{\ignorespaces Tỷ lệ tiểu đường theo các biến phân loại trong dữ liệu khảo sát.}}{22}{figure.caption.16}%
+\contentsline {figure}{\numberline {2.9}{\ignorespaces Biểu đồ metric diabetes large của notebook gốc, gồm thêm Gaussian Naive Bayes; bảng trong tiểu luận chỉ so sánh ba mô hình đã chọn.}}{26}{figure.caption.18}%
+\contentsline {figure}{\numberline {2.10}{\ignorespaces Ma trận nhầm lẫn của benchmark gốc; cần đặc biệt quan sát số âm tính giả ở lớp dương.}}{26}{figure.caption.19}%
+\contentsline {figure}{\numberline {2.11}{\ignorespaces Giao diện deploy diabetes large với các chỉ số đầu vào, mô hình và kết quả dự đoán.}}{27}{figure.caption.20}%
+\contentsline {figure}{\numberline {2.12}{\ignorespaces Khảo sát giá nhà, dữ liệu thiếu và đặc trưng bất động sản.}}{29}{figure.caption.21}%
+\contentsline {figure}{\numberline {2.13}{\ignorespaces Phân phối các biến số chính trong mẫu nhà được xử lý.}}{29}{figure.caption.22}%
+\contentsline {figure}{\numberline {2.14}{\ignorespaces Biểu đồ so sánh hồi quy của benchmark gốc, có thêm Ridge Regression ngoài ba mô hình của tiểu luận.}}{33}{figure.caption.24}%
+\contentsline {figure}{\numberline {2.15}{\ignorespaces Phân tích phần dư của mô hình tốt nhất để nhận diện các miền giá khó dự báo.}}{33}{figure.caption.25}%
+\contentsline {figure}{\numberline {2.16}{\ignorespaces Giao diện deploy house price với thông tin căn nhà, mô hình và giá dự đoán.}}{35}{figure.caption.26}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Kernel $3\times 3$ trượt trên ảnh $5\times 5$ với stride 1, không padding.}}{37}{figure.caption.27}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Ảnh mẫu đại diện cho mười lớp chữ số trong MNIST.}}{41}{figure.caption.29}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Phân bố nhãn train và test của MNIST.}}{41}{figure.caption.30}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Loss và accuracy theo epoch của ba CNN trên MNIST.}}{44}{figure.caption.31}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces So sánh Accuracy, Macro-Precision, Macro-Recall và Macro-F1 trên MNIST.}}{46}{figure.caption.33}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Ma trận nhầm lẫn chuẩn hóa của ba CNN MNIST.}}{46}{figure.caption.34}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Giao diện deploy MNIST với chữ số đầu vào, mô hình và kết quả phân loại.}}{47}{figure.caption.35}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Ví dụ ảnh của từng lớp CIFAR-10: cùng một nhãn vẫn có nhiều góc nhìn và nền khác nhau.}}{49}{figure.caption.36}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Phân bố cân bằng của CIFAR-10 trên train và test.}}{49}{figure.caption.37}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Đường học của ba CNN trên CIFAR-10; validation cho thấy độ khó lớn hơn MNIST.}}{53}{figure.caption.38}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces So sánh các metric phân loại CIFAR-10 trên cùng full test set.}}{55}{figure.caption.40}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces Ma trận nhầm lẫn theo lớp của ba CNN CIFAR-10.}}{55}{figure.caption.41}%
+\contentsline {figure}{\numberline {3.13}{\ignorespaces Giao diện deploy CIFAR-10 với ảnh đầu vào, mô hình và nhãn dự đoán.}}{56}{figure.caption.42}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Một RNN dùng chung trọng số tại các bước để dự báo sau cửa sổ quan sát.}}{59}{figure.caption.43}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Minh họa sự suy giảm gradient khi truyền qua nhiều bước thời gian.}}{59}{figure.caption.44}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Chuỗi Close, phân phối mức giá, thay đổi ngày và volume trong dữ liệu Amazon.}}{63}{figure.caption.46}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Rolling statistics, tương quan các cột OHLCV và thay đổi theo năm.}}{63}{figure.caption.47}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Learning curves, giá thực so với dự báo và residual trên test Amazon.}}{67}{figure.caption.49}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Giao diện deploy Amazon với chuỗi giá Close, framework và giá phiên kế tiếp dự đoán.}}{68}{figure.caption.50}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Tổng quan mức giá, sản lượng và khác biệt giữa các nhóm Avocado.}}{70}{figure.caption.51}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Mẫu hình mùa vụ, tương quan và biến động giá Avocado.}}{70}{figure.caption.52}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Đường học, actual--predicted và residual của Avocado trong notebook.}}{74}{figure.caption.54}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Giao diện deploy Avocado với region, type, chuỗi giá, framework và kết quả dự đoán.}}{75}{figure.caption.55}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Agent chọn một đường xử lý phù hợp rồi trả câu trả lời kèm nguồn và công cụ.}}{80}{figure.caption.56}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Khảo sát chuỗi giá, phân bố Close, biến động và Volume của Amazon.}}{82}{figure.caption.58}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces Amazon: hỏi Close ngày 05/12/2023 qua Knowledge Graph.}}{85}{figure.caption.60}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Amazon: câu hỏi tóm tắt đi qua RAG và Qwen3.}}{85}{figure.caption.61}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces Phân bố nhãn và các đặc trưng trong diabetes\_large.}}{86}{figure.caption.62}%
+\contentsline {figure}{\numberline {5.6}{\ignorespaces Diabetes: tỷ lệ nhãn 1 ở nữ được trả từ Knowledge Graph.}}{89}{figure.caption.64}%
+\contentsline {figure}{\numberline {5.7}{\ignorespaces Diabetes: câu hỏi tóm tắt đi qua RAG và Qwen3.}}{90}{figure.caption.65}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Vòng tương tác của hai agent trong một bước thời gian.}}{92}{figure.caption.66}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces Thí nghiệm B: thưởng mỗi bước theo episode, trung bình cửa sổ $K=100$, tỷ lệ giảm giá của RL và $\varepsilon $ (seed 42).}}{103}{figure.caption.72}%
+\contentsline {figure}{\numberline {6.3}{\ignorespaces Giá trị kỳ vọng chính xác của chính sách tham lam trong lúc huấn luyện (seed 42).}}{103}{figure.caption.73}%
+\contentsline {figure}{\numberline {6.4}{\ignorespaces Quỹ đạo tám giá trị Q cuối mỗi episode (seed 42).}}{104}{figure.caption.74}%
+\contentsline {figure}{\numberline {6.5}{\ignorespaces Thí nghiệm C: đường học (TB $\pm $ SD trên 10 seed, cửa sổ 100 episode).}}{105}{figure.caption.76}%
+\contentsline {figure}{\numberline {6.6}{\ignorespaces Thí nghiệm C: hiệu $Q((0,0),0)-Q((0,0),1)$ theo episode, một lần chạy với seed 1042 cho mỗi $\alpha $.}}{105}{figure.caption.77}%
+\contentsline {figure}{\numberline {6.7}{\ignorespaces Thí nghiệm C: thưởng đánh giá theo $\alpha $.}}{105}{figure.caption.78}%
+\contentsline {figure}{\numberline {6.8}{\ignorespaces Thí nghiệm D: đường học theo cấu hình khám phá (TB $\pm $ SD trên 10 seed).}}{106}{figure.caption.80}%
+\contentsline {figure}{\numberline {6.9}{\ignorespaces Thí nghiệm D: thưởng đánh giá theo cấu hình khám phá.}}{107}{figure.caption.81}%
+\contentsline {figure}{\numberline {6.10}{\ignorespaces Thí nghiệm E: RL và luật trên cùng chuỗi nhu cầu theo từng seed.}}{108}{figure.caption.84}%
+\contentsline {figure}{\numberline {6.11}{\ignorespaces Câu 8: thưởng và tỷ lệ giảm giá trong huấn luyện khi đối thủ cố định và khi hai agent cùng học (TB 10 seed).}}{113}{figure.caption.95}%
+\contentsline {figure}{\numberline {6.12}{\ignorespaces Câu 9--10: lợi nhuận đánh giá khi thị trường thay đổi.}}{115}{figure.caption.99}%
