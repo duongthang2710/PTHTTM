@@ -1,0 +1,823 @@
+{
+  "scenario": {
+    "id": "both",
+    "question": "Đánh giá và giải thích các chỉ số xét nghiệm",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.8,
+      "blood_glucose_level": 125
+    },
+    "expected": {
+      "intent": "both",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "question": "Đánh giá và giải thích các chỉ số xét nghiệm",
+    "form": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.8,
+      "blood_glucose_level": 125
+    },
+    "history": {},
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 6.8,
+      "blood_glucose_level": 125.0
+    },
+    "intent": "both",
+    "missing": [],
+    "prediction": {
+      "probability": 0.9981586319444029,
+      "label": 1,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "explanation": {
+      "explained_model": "xgboost (raw log-odds, not calibrated selected-model probability)",
+      "base_value": -2.419295310974121,
+      "contributions": [
+        {
+          "feature": "HbA1c_level",
+          "value": 1.1813103784151895,
+          "shap": 9.40322494506836
+        },
+        {
+          "feature": "blood_glucose_level",
+          "value": -0.32353278659683155,
+          "shap": -4.854262351989746
+        },
+        {
+          "feature": "bmi",
+          "value": -0.34209676246566634,
+          "shap": -0.294404000043869
+        },
+        {
+          "feature": "gender_Male",
+          "value": 0.0,
+          "shap": -0.10451624542474747
+        },
+        {
+          "feature": "hypertension",
+          "value": -0.2900899784978086,
+          "shap": -0.04039935767650604
+        },
+        {
+          "feature": "smoking_history_No Info",
+          "value": 0.0,
+          "shap": 0.03900174796581268
+        },
+        {
+          "feature": "heart_disease",
+          "value": -0.2068308697756435,
+          "shap": -0.03729550167918205
+        }
+      ]
+    },
+    "what_if": {},
+    "evidence": [
+      {
+        "id": "EVfed3a53be3",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.",
+        "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        }
+      },
+      {
+        "id": "EV68dcfdee28",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "• HbA1c ≥ 6,5%: Đái tháo đường.",
+        "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        }
+      },
+      {
+        "id": "EV535d28f82c",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường",
+        "title": "Xét nghiệm HbA1c là gì?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.34061,
+        "graph_path": []
+      },
+      {
+        "id": "EVe39ee3b807",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.",
+        "title": "Xét nghiệm HbA1c ở đâu an toàn, uy tín?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.33479,
+        "graph_path": []
+      },
+      {
+        "id": "EV602ea07424",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem duong huyet o thoi diem bat ky",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm đường huyết ở thời điểm bất kỳ",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm đường huyết ở thời điểm bất kỳ",
+        "title": "Làm thế nào để chẩn đoán tiểu đường tuýp 1?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.32156,
+        "graph_path": []
+      },
+      {
+        "id": "EV69cc1c5deb",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Nhờ đó, xét nghiệm này đóng vai trò quan trọng trong chẩn đoán và quản lý bệnh tiểu đường.",
+        "title": "Giới thiệu",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.32106,
+        "graph_path": []
+      },
+      {
+        "id": "EV8cf5912e05",
+        "head": "Disease:tien tieu duong",
+        "tail": "Test:duong huyet luc doi",
+        "head_name": "Tiền tiểu đường",
+        "tail_name": "Đường huyết lúc đói",
+        "relation": "DIAGNOSED_BY",
+        "text": "Chỉ số đường huyết tiền tiểu đường sẽ được đo bằng xét nghiệm đường huyết lúc đói.",
+        "title": "Chỉ số đường huyết tiền tiểu đường trong xét nghiệm đường huyết lúc đói (FPG)",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.31068,
+        "graph_path": []
+      },
+      {
+        "id": "EV0e7e7ab53c",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm HbA1c",
+        "title": "Làm thế nào để chẩn đoán tiểu đường tuýp 1?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.3021,
+        "graph_path": []
+      }
+    ],
+    "thresholds": [
+      {
+        "id": "EV68dcfdee28",
+        "test": "HbA1c",
+        "condition": "Đái tháo đường",
+        "value": 6.8,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html"
+      },
+      {
+        "id": "EV52c47fe38c",
+        "test": "HbA1c",
+        "condition": "Tiền đái tháo đường hoặc nguy cơ đái tháo đường",
+        "value": 6.8,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html"
+      },
+      {
+        "id": "EV8a094d1ce0",
+        "test": "HbA1c",
+        "condition": "Tiểu đường",
+        "value": 6.8,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html"
+      },
+      {
+        "id": "EVb789c595d0",
+        "test": "HbA1C",
+        "condition": "Tiểu đường type 2",
+        "value": 6.8,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html"
+      },
+      {
+        "id": "EV3a1097c28a",
+        "test": "HbA1c",
+        "condition": "Tiểu đường",
+        "value": 6.8,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html"
+      },
+      {
+        "id": "EV132f765927",
+        "test": "HbA1C",
+        "condition": "Tiền tiểu đường",
+        "value": 6.8,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html"
+      },
+      {
+        "id": "EVa11e6ba66c",
+        "test": "HbA1C",
+        "condition": "Bình thường",
+        "value": 6.8,
+        "threshold": {
+          "op": "<",
+          "value": 5.7,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html"
+      },
+      {
+        "id": "EV0f6e9324ad",
+        "test": "HbA1C",
+        "condition": "Tiểu đường tuýp 2",
+        "value": 6.8,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html"
+      },
+      {
+        "id": "EV6cc4184788",
+        "test": "HbA1c",
+        "condition": "HbA1c bình thường",
+        "value": 6.8,
+        "threshold": {
+          "op": "range",
+          "value": 4.0,
+          "value_max": 6.0,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EVfed3a53be3",
+        "test": "HbA1c",
+        "condition": "Đái tháo đường",
+        "value": 6.8,
+        "threshold": {
+          "op": ">",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EVa46ffa901b",
+        "test": "HbA1c",
+        "condition": "Hạ đường huyết",
+        "value": 6.8,
+        "threshold": {
+          "op": "<",
+          "value": 4.0,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EVa207a80415",
+        "test": "HbA1c",
+        "condition": "Mức bình thường",
+        "value": 6.8,
+        "threshold": {
+          "op": "<",
+          "value": 5.7,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EV773363ea50",
+        "test": "HbA1c",
+        "condition": "Tiền tiểu đường",
+        "value": 6.8,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EV2a38e217ba",
+        "test": "HbA1c",
+        "condition": "Tiểu đường type 2",
+        "value": 6.8,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EV8df0da335b",
+        "test": "HbA1c",
+        "condition": "Tiểu đường",
+        "value": 6.8,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html"
+      },
+      {
+        "id": "EV174c7239df",
+        "test": "HbA1c",
+        "condition": "Tiền tiểu đường",
+        "value": 6.8,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html"
+      }
+    ],
+    "draft": "[EVfed3a53be3] Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.\n\n[EV68dcfdee28] • HbA1c ≥ 6,5%: Đái tháo đường.\n\n[EV535d28f82c] xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường\n\n[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV602ea07424] xét nghiệm đường huyết ở thời điểm bất kỳ",
+    "raw_drafts": [
+      "Câu hỏi đã được đánh giá và giải thích một cách chính xác dựa trên thông tin từ bằng chứng JSON.",
+      "Đánh giá và giải thích các chỉ số xét nghiệm:\n\n- Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.\n- Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\nCriticization:\n- Câu hỏi chưa cung cấp thông tin về nguồn gốc của các bằng chứng được cung cấp.\n- Một số bằng chứng không được cung cấp rõ ràng như \"HbA1c ≥ 6,5%\" và \"xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường\"."
+    ],
+    "critique": [
+      "missing citations",
+      "uncited claim"
+    ],
+    "warnings": [
+      "Intake LLM rejected: JSONDecodeError",
+      "Có xét nghiệm đạt ngưỡng trong tri thức nguồn; cần bác sĩ xác nhận. Không dùng điểm ML thấp để phủ nhận xét nghiệm.",
+      "Chưa rõ thời điểm đo glucose; không tự giả định đo lúc đói hoặc sau nghiệm pháp."
+    ],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "both",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 1,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Intake",
+        "action": "collect",
+        "detail": {
+          "missing": []
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 2,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Risk",
+        "action": "predict_explain_whatif",
+        "detail": {
+          "probability": 0.9981586319444029,
+          "label": 1,
+          "threshold": 0.575,
+          "mode": "full",
+          "model": "xgboost",
+          "out_of_distribution": []
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 3,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "vector_rag",
+        "detail": {
+          "evidence": 8,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 5,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "revise",
+        "detail": [
+          "missing citations",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 5,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 2
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 6,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "extractive_fallback",
+        "detail": [
+          "missing citations",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 6,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 6,
+          "errors": 0
+        }
+      }
+    ],
+    "rounds": 2,
+    "searches": 1,
+    "needs_lab": false,
+    "answer": "Mô hình xgboost (full): xác suất nhãn diabetes=1 99.82%; nhãn 1, ngưỡng 0.575.\n\n[EVfed3a53be3] Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.\n\n[EV68dcfdee28] • HbA1c ≥ 6,5%: Đái tháo đường.\n\n[EV535d28f82c] xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường\n\n[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV602ea07424] xét nghiệm đường huyết ở thời điểm bất kỳ\n\nLưu ý:\n- Intake LLM rejected: JSONDecodeError\n- Có xét nghiệm đạt ngưỡng trong tri thức nguồn; cần bác sĩ xác nhận. Không dùng điểm ML thấp để phủ nhận xét nghiệm.\n- Chưa rõ thời điểm đo glucose; không tự giả định đo lúc đói hoặc sau nghiệm pháp.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.16601640000226325,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 6,
+      "errors": 0
+    },
+    "tool_events": [
+      {
+        "tool": "explain_risk",
+        "arguments": {},
+        "result": {
+          "explained_model": "xgboost (raw log-odds, not calibrated selected-model probability)",
+          "base_value": -2.419295310974121,
+          "contributions": [
+            {
+              "feature": "HbA1c_level",
+              "value": 1.1813103784151895,
+              "shap": 9.40322494506836
+            },
+            {
+              "feature": "blood_glucose_level",
+              "value": -0.32353278659683155,
+              "shap": -4.854262351989746
+            },
+            {
+              "feature": "bmi",
+              "value": -0.34209676246566634,
+              "shap": -0.294404000043869
+            },
+            {
+              "feature": "gender_Male",
+              "value": 0.0,
+              "shap": -0.10451624542474747
+            },
+            {
+              "feature": "hypertension",
+              "value": -0.2900899784978086,
+              "shap": -0.04039935767650604
+            },
+            {
+              "feature": "smoking_history_No Info",
+              "value": 0.0,
+              "shap": 0.03900174796581268
+            },
+            {
+              "feature": "heart_disease",
+              "value": -0.2068308697756435,
+              "shap": -0.03729550167918205
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_evidence",
+        "arguments": {
+          "query": "Vietnamese question"
+        },
+        "result": []
+      }
+    ],
+    "backend": "transformers",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "Test:duong huyet luc doi",
+          "name": "Đường huyết lúc đói",
+          "type": "Test",
+          "aliases": [
+            "Đường huyết lúc đói"
+          ]
+        },
+        {
+          "id": "Test:xet nghiem hba1c",
+          "name": "Xét nghiệm HbA1c",
+          "type": "Test",
+          "aliases": [
+            "Xét nghiệm HbA1c"
+          ]
+        },
+        {
+          "id": "Test:hba1c",
+          "name": "HbA1c",
+          "type": "Test",
+          "aliases": [
+            "HbA1c",
+            "HbA1C"
+          ]
+        },
+        {
+          "id": "Test:xet nghiem duong huyet o thoi diem bat ky",
+          "name": "Xét nghiệm đường huyết ở thời điểm bất kỳ",
+          "type": "Test",
+          "aliases": [
+            "Xét nghiệm đường huyết ở thời điểm bất kỳ"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong tuyp 1",
+          "name": "Đái tháo đường tuýp 1",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường tuýp 1"
+          ]
+        },
+        {
+          "id": "Disease:tien tieu duong",
+          "name": "Tiền tiểu đường",
+          "type": "Disease",
+          "aliases": [
+            "Tiền tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV68dcfdee28"
+        },
+        {
+          "source": "Disease:dai thao duong tuyp 1",
+          "target": "Test:xet nghiem hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV0e7e7ab53c"
+        },
+        {
+          "source": "Disease:dai thao duong tuyp 1",
+          "target": "Test:xet nghiem duong huyet o thoi diem bat ky",
+          "label": "DIAGNOSED_BY",
+          "id": "EV602ea07424"
+        },
+        {
+          "source": "Disease:tien tieu duong",
+          "target": "Test:duong huyet luc doi",
+          "label": "DIAGNOSED_BY",
+          "id": "EV8cf5912e05"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Test:xet nghiem hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV69cc1c5deb"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Test:xet nghiem hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV535d28f82c"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EVfed3a53be3"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EVe39ee3b807"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "C_vector_only",
+    "case": "both",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 8,
+    "llm_calls": 0,
+    "cache_hits": 6,
+    "output_tokens": 0,
+    "seconds": 0.16601640000226325,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 1,
+    "extractive_fallback": true
+  }
+}

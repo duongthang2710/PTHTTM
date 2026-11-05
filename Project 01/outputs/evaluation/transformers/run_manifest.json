@@ -1,0 +1,8 @@
+{
+  "backend": "transformers",
+  "cases_per_config": 24,
+  "total_cases": 96,
+  "created_utc": "2026-11-05T10:48:43.783274+00:00",
+  "errors": 0,
+  "limitations": "Automatic structural checks only, not clinical validation or semantic entailment. Offline mode is a regression baseline, not an LLM experiment. Cache-hit and cold-call latency are not interchangeable."
+}

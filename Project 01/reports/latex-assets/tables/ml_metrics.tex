@@ -1,0 +1,16 @@
+\begin{table}[htbp]\centering\small
+\caption{Kết quả tám cấu hình trên 14.422 mẫu test}\label{tab:ml_metrics}
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Bộ} & \textbf{Mô hình} & \textbf{AP} & \textbf{ROC-AUC} & \textbf{F1} & \textbf{Precision} & \textbf{Recall}\\\midrule
+{full} & {Logistic} & {0,8044} & {0,9571} & {0,7102} & {0,7538} & {0,6714}\\
+{full} & {Random Forest} & {0,8652} & {0,9683} & {0,7873} & {0,9303} & {0,6824}\\
+{full} & {XGBoost} & {0,8788} & {0,9771} & {0,7987} & {0,9462} & {0,6910}\\
+{full} & {MLP} & {0,8580} & {0,9718} & {0,7741} & {0,9414} & {0,6572}\\
+{screening} & {Logistic} & {0,3098} & {0,8287} & {0,3726} & {0,2906} & {0,5189}\\
+{screening} & {Random Forest} & {0,2735} & {0,8004} & {0,3540} & {0,2530} & {0,5896}\\
+{screening} & {XGBoost} & {0,3145} & {0,8313} & {0,3683} & {0,3257} & {0,4237}\\
+{screening} & {MLP} & {0,3225} & {0,8326} & {0,3716} & {0,2981} & {0,4929}\\
+\bottomrule
+\end{tabular}
+\end{table}

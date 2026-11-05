@@ -1,0 +1,49 @@
+def tools(self, system, payload, registry, max_steps=3):
+    """JSON tool protocol works with both local Transformers and Ollama.
+
+    Every function is registered explicitly; unknown names/arguments return a tool error.
+    No generated Python or Cypher is ever executed.
+    """
+    context = {
+        "request": payload,
+        "tools": {k: v["description"] for k, v in registry.items()},
+        "observations": [],
+    }
+    for _ in range(max_steps):
+        try:
+            choice = self.structured(
+                system
+                + ' Choose one tool using {"tool":"name","arguments":{...}}, or {"done":true}.',
+                context,
+            )
+        except (ValueError, TypeError) as exc:
+            self.usage["schema_errors"] = self.usage.get("schema_errors", 0) + 1
+            event = dict(
+                tool="protocol_error",
+                arguments={},
+                result={
+                    "error": type(exc).__name__,
+                    "instruction": "Return a valid JSON tool object.",
+                },
+            )
+            self.events.append(event)
+            context["observations"].append(event)
+            continue
+        if choice.get("done"):
+            break
+        name = choice.get("tool")
+        arguments = choice.get("arguments", {})
+        if not isinstance(arguments, dict):
+            arguments = {}
+        try:
+            result = (
+                registry[name]["call"](**arguments)
+                if name in registry
+                else {"error": "unknown tool"}
+            )
+        except Exception as exc:
+            result = {"error": str(exc)}
+        event = dict(tool=name, arguments=arguments, result=result)
+        self.events.append(event)
+        context["observations"].append(event)
+    return context["observations"]

@@ -1,0 +1,12 @@
+\begin{table}[htbp]\centering\small
+\caption{Cấu hình các mô hình đã chạy}\label{tab:hyperparameters}
+\begin{tabularx}{\textwidth}{p{4cm}X}
+\toprule
+\textbf{Mô hình} & \textbf{Tham số chính}\\\midrule
+{Logistic Regression} & {max\_iter=400; random\_state=752.}\\
+{Random Forest} & {120 cây; min\_samples\_leaf=4; n\_jobs=4; seed 752.}\\
+{XGBoost} & {180 cây; depth=4; learning rate 0,07; subsample=0,9; colsample=0,9.}\\
+{MLP PyTorch} & {Lớp ẩn 48--24; dropout 0,15; batch 512; tối đa 24 epoch; AdamW 0,001.}\\
+\bottomrule
+\end{tabularx}
+\end{table}

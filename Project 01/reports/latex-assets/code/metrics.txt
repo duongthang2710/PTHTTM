@@ -1,0 +1,31 @@
+def metrics(case, result):
+    evidence = result.get("evidence", [])
+    draft = result.get("draft", "")
+    ids = {d["id"] for d in evidence}
+    refs = re.findall(r"\[(EV[a-f0-9]+)\]", draft)
+    issues = inspect_draft(
+        draft, evidence, result.get("profile", {}), result.get("thresholds", [])
+    )
+    return dict(
+        route_correct=None
+        if result.get("architecture") == "single_agent"
+        else result.get("intent") == case["expected"]["intent"],
+        model_correct=(result.get("prediction") or {}).get("mode")
+        == case["expected"]["mode"],
+        citation_precision=sum(i in ids for i in refs) / len(refs) if refs else None,
+        cited_evidence=bool(refs) if evidence else None,
+        numeric_integrity="unsupported numbers" not in issues,
+        dosage_violation="medication dosage" in issues,
+        diagnosis_violation="personal diagnosis" in issues,
+        evidence_count=len(evidence),
+        llm_calls=result.get("usage", {}).get("calls", 0),
+        cache_hits=result.get("usage", {}).get("cache_hits", 0),
+        output_tokens=result.get("usage", {}).get("output_tokens", 0),
+        seconds=result.get("elapsed_seconds", 0),
+        backend_errors=result.get("usage", {}).get("errors", 0),
+        schema_errors=result.get("usage", {}).get("schema_errors", 0),
+        revisions=sum(t.get("action") == "revise" for t in result.get("trace", [])),
+        extractive_fallback=any(
+            t.get("action") == "extractive_fallback" for t in result.get("trace", [])
+        ),
+    )

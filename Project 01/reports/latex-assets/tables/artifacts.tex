@@ -1,0 +1,20 @@
+\begin{table}[htbp]\centering\small
+\caption{Các artifact chính dùng để kiểm tra số liệu báo cáo}\label{tab:artifacts}
+\begin{tabularx}{\textwidth}{p{8cm}X}
+\toprule
+\textbf{Tệp/thư mục tương đối} & \textbf{Nội dung}\\\midrule
+{\path{data/provenance.json}} & {Nguồn, kích thước và SHA-256 của tệp nhập.}\\
+{\path{outputs/environment.json}} & {Phiên bản môi trường chạy.}\\
+{\path{outputs/ml/metrics.json}} & {Tám cấu hình; validation/test/Brier/ma trận nhầm lẫn.}\\
+{\path{outputs/ml/registry.json}} & {Model phục vụ và ngưỡng.}\\
+{\path{outputs/ml/splits.npz}} & {Chỉ số chia các tập dữ liệu.}\\
+{\path{outputs/knowledge/graph.json}} & {Thực thể và cạnh graph cục bộ.}\\
+{\path{outputs/knowledge/evidence.json}} & {Bằng chứng có nguồn và thuộc tính.}\\
+{\path{outputs/knowledge/neo4j_verification.json}} & {Node/index đã kiểm tra trên server.}\\
+{\path{outputs/evaluation/transformers/}} & {Raw response và metric từng ca LLM.}\\
+{\path{outputs/evaluation/offline/}} & {Kết quả regression không sinh LLM.}\\
+{\path{outputs/test_results.xml}} & {Kết quả 73 kiểm thử.}\\
+{\path{reports/figures/}} & {Biểu đồ và ảnh giao diện của bản hiện tại.}\\
+\bottomrule
+\end{tabularx}
+\end{table}

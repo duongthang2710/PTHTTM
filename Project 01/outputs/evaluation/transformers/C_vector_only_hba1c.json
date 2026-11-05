@@ -1,0 +1,387 @@
+{
+  "scenario": {
+    "id": "hba1c",
+    "question": "HbA1c có ý nghĩa gì?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "question": "HbA1c có ý nghĩa gì?",
+    "form": {},
+    "history": {},
+    "intent": "ask",
+    "evidence": [
+      {
+        "id": "EV0e7e7ab53c",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm HbA1c",
+        "title": "Làm thế nào để chẩn đoán tiểu đường tuýp 1?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.45099,
+        "graph_path": []
+      },
+      {
+        "id": "EVa46ffa901b",
+        "head": "Disease:ha duong huyet",
+        "tail": "Test:hba1c",
+        "head_name": "Hạ đường huyết",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.",
+        "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": "<",
+          "value": 4.0,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.44748,
+        "graph_path": []
+      },
+      {
+        "id": "EV6cc4184788",
+        "head": "Disease:hba1c binh thuong",
+        "tail": "Test:hba1c",
+        "head_name": "HbA1c bình thường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Ở người khỏe mạnh, HbA1c thường dao động trong khoảng 4 - 6% tổng lượng hemoglobin.",
+        "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": "range",
+          "value": 4.0,
+          "value_max": 6.0,
+          "unit": "%"
+        },
+        "score": 0.44113,
+        "graph_path": []
+      },
+      {
+        "id": "EV10632d81aa",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Tiểu đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.",
+        "title": "Đọc chỉ số HbA1c",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.4193,
+        "graph_path": []
+      },
+      {
+        "id": "EVef9a29e1bd",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Xét nghiệm HbA1c : Tiểu đường được chẩn đoán khi HbA1c ≥ 6,5%.",
+        "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.41922,
+        "graph_path": []
+      },
+      {
+        "id": "EVfed3a53be3",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.",
+        "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.41605,
+        "graph_path": []
+      }
+    ],
+    "thresholds": [],
+    "draft": "[EV0e7e7ab53c] xét nghiệm HbA1c\n\n[EVa46ffa901b] Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.\n\n[EV6cc4184788] Ở người khỏe mạnh, HbA1c thường dao động trong khoảng 4 - 6% tổng lượng hemoglobin.\n\n[EV10632d81aa] HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.\n\n[EVef9a29e1bd] Xét nghiệm HbA1c : Tiểu đường được chẩn đoán khi HbA1c ≥ 6,5%.",
+    "raw_drafts": [
+      "HbA1c có ý nghĩa quan trọng như sau:\n\n- Xét nghiệm HbA1c giúp kiểm soát mức độ đường huyết của người bệnh.\n- Nếu HbA1c dưới 4%, người bệnh có thể đang ở giai đoạn khởi phát của bệnh tiểu đường.\n- Người khỏe mạnh, HbA1c thường dao động trong khoảng 4 đến 6%, nhưng có thể cao hơn hoặc thấp hơn tùy thuộc vào nhiều yếu tố khác.\n- HbA1c ≥ 6.5% là một dấu hiệu cho thấy người bệnh mắc bệnh tiểu đường.\n\nCác bằng chứng cho thấy HbA1c đóng vai trò quan trọng trong việc đánh giá mức độ sức khỏe của người bệnh và điều chỉnh chế độ ăn uống phù hợp.",
+      "HbA1c có ý nghĩa quan trọng như sau:\n\n- Xét nghiệm HbA1c giúp đánh giá mức độ mắc kẹt trong máu do糖尿病.\n- Người khỏe mạnh HbA1c thường dao động trong khoảng 4 - 6%, nhưng có thể cao hơn ở những người bị tiểu đường.\n- HbA1c được sử dụng để chẩn đoán các bệnh lý về đường huyết khác nhau.\n\nCác giả định trong bài kiểm tra:\n1. HbA1c không chỉ đơn thuần là một chỉ số đo lường đường huyết, mà còn có ý nghĩa quan trọng trong việc điều trị và phòng ngừa các bệnh lý liên quan đến đường huyết.\n2. HbA1c không chỉ phản ánh tình trạng đường huyết của người bệnh, mà còn có thể phản ánh sức khỏe toàn diện của người bệnh.\n3. HbA1c được sử dụng rộng rãi trong việc chẩn đoán và điều trị các bệnh lý về đường huyết khác nhau, bao gồm cả bệnh tiểu đường."
+    ],
+    "critique": [
+      "missing citations",
+      "unsupported numbers",
+      "uncited claim"
+    ],
+    "warnings": [],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "ask",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 1,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "vector_rag",
+        "detail": {
+          "evidence": 6,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 2,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 3,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "revise",
+        "detail": [
+          "missing citations",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 3,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 2
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "extractive_fallback",
+        "detail": [
+          "missing citations",
+          "unsupported numbers",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      }
+    ],
+    "rounds": 2,
+    "searches": 1,
+    "answer": "[EV0e7e7ab53c] xét nghiệm HbA1c\n\n[EVa46ffa901b] Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.\n\n[EV6cc4184788] Ở người khỏe mạnh, HbA1c thường dao động trong khoảng 4 - 6% tổng lượng hemoglobin.\n\n[EV10632d81aa] HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.\n\n[EVef9a29e1bd] Xét nghiệm HbA1c : Tiểu đường được chẩn đoán khi HbA1c ≥ 6,5%.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.058729300002596574,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 4,
+      "errors": 0,
+      "schema_errors": 1
+    },
+    "tool_events": [
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      }
+    ],
+    "backend": "transformers",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "Disease:ha duong huyet",
+          "name": "Hạ đường huyết",
+          "type": "Disease",
+          "aliases": [
+            "Hạ đường huyết"
+          ]
+        },
+        {
+          "id": "Disease:hba1c binh thuong",
+          "name": "HbA1c bình thường",
+          "type": "Disease",
+          "aliases": [
+            "HbA1c bình thường"
+          ]
+        },
+        {
+          "id": "Test:xet nghiem hba1c",
+          "name": "Xét nghiệm HbA1c",
+          "type": "Test",
+          "aliases": [
+            "Xét nghiệm HbA1c"
+          ]
+        },
+        {
+          "id": "Test:hba1c",
+          "name": "HbA1c",
+          "type": "Test",
+          "aliases": [
+            "HbA1c",
+            "HbA1C"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong tuyp 1",
+          "name": "Đái tháo đường tuýp 1",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường tuýp 1"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:dai thao duong tuyp 1",
+          "target": "Test:xet nghiem hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EVef9a29e1bd"
+        },
+        {
+          "source": "Disease:dai thao duong tuyp 1",
+          "target": "Test:xet nghiem hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV0e7e7ab53c"
+        },
+        {
+          "source": "Disease:hba1c binh thuong",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV6cc4184788"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EVfed3a53be3"
+        },
+        {
+          "source": "Disease:ha duong huyet",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EVa46ffa901b"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV10632d81aa"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "C_vector_only",
+    "case": "hba1c",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 4,
+    "output_tokens": 0,
+    "seconds": 0.058729300002596574,
+    "backend_errors": 0,
+    "schema_errors": 1,
+    "revisions": 1,
+    "extractive_fallback": true
+  }
+}

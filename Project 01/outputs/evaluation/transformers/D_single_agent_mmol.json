@@ -1,0 +1,163 @@
+{
+  "scenario": {
+    "id": "mmol",
+    "question": "Đánh giá nguy cơ",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.3,
+      "blood_glucose_level": 8,
+      "glucose_unit": "mmol/L"
+    },
+    "expected": {
+      "intent": "assess",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "answer": "The risk assessment model for the given data suggests that there is a significant negative association between BMI and hypertension. The model indicates that individuals with higher BMI are more likely to have hypertension compared to those with lower BMI. This finding supports the idea that obesity may increase the risk of developing cardiovascular diseases such as heart disease and stroke.\n\nHowever, it's important to note that this is an observational study and further research is needed to confirm these findings in a larger population. Additionally, while BMI has been linked to increased risks of various health conditions, other factors like age, smoking history, and family history also play crucial roles in determining overall health outcomes.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "The risk assessment model for the given data suggests that there is a significant negative association between BMI and hypertension. The model indicates that individuals with higher BMI are more likely to have hypertension compared to those with lower BMI. This finding supports the idea that obesity may increase the risk of developing cardiovascular diseases such as heart disease and stroke.\n\nHowever, it's important to note that this is an observational study and further research is needed to confirm these findings in a larger population. Additionally, while BMI has been linked to increased risks of various health conditions, other factors like age, smoking history, and family history also play crucial roles in determining overall health outcomes.",
+    "prediction": {
+      "probability": 0.015688685992421614,
+      "label": 0,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "evidence": [],
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 6.3,
+      "blood_glucose_level": 144.1456
+    },
+    "missing": [],
+    "intent": "assess",
+    "architecture": "single_agent",
+    "backend": "transformers",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 6,
+      "errors": 0,
+      "schema_errors": 1
+    },
+    "tool_events": [
+      {
+        "tool": "explain_risk",
+        "arguments": {},
+        "result": {
+          "explained_model": "xgboost (raw log-odds, not calibrated selected-model probability)",
+          "base_value": -2.419295310974121,
+          "contributions": [
+            {
+              "feature": "bmi",
+              "value": -0.34209676246566634,
+              "shap": -0.542085587978363
+            },
+            {
+              "feature": "gender_Male",
+              "value": 0.0,
+              "shap": -0.1791684776544571
+            },
+            {
+              "feature": "HbA1c_level",
+              "value": 0.7156252977121972,
+              "shap": -0.1581549048423767
+            },
+            {
+              "feature": "hypertension",
+              "value": -0.2900899784978086,
+              "shap": -0.08915238082408905
+            },
+            {
+              "feature": "age",
+              "value": 0.18763284756418058,
+              "shap": -0.08397004008293152
+            },
+            {
+              "feature": "smoking_history_No Info",
+              "value": 0.0,
+              "shap": 0.08020934462547302
+            },
+            {
+              "feature": "heart_disease",
+              "value": -0.2068308697756435,
+              "shap": -0.06833638995885849
+            }
+          ]
+        }
+      },
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "probability": 0.015688685992421614,
+          "label": 0,
+          "threshold": 0.575,
+          "mode": "full",
+          "model": "xgboost",
+          "out_of_distribution": []
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "probability": 0.015688685992421614,
+          "label": 0,
+          "threshold": 0.575,
+          "mode": "full",
+          "model": "xgboost",
+          "out_of_distribution": []
+        }
+      }
+    ],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.12527250000130152
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "mmol",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": null,
+    "cited_evidence": null,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 0,
+    "llm_calls": 0,
+    "cache_hits": 6,
+    "output_tokens": 0,
+    "seconds": 0.12527250000130152,
+    "backend_errors": 0,
+    "schema_errors": 1,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "full": {
+    "model": "xgboost",
+    "path": "full_xgboost.joblib",
+    "threshold": 0.575
+  },
+  "screening": {
+    "model": "mlp",
+    "path": "screening_mlp.joblib",
+    "threshold": 0.145
+  }
+}

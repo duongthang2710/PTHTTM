@@ -1,0 +1,174 @@
+{
+  "scenario": {
+    "id": "lifestyle",
+    "question": "Chế độ ăn cho người tiểu đường có gì cần lưu ý?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "answer": "[EVcce1c99661] Người tiểu đường cần có chế độ ăn uống lành mạnh, cân bằng để kiểm soát đường huyết và giảm nguy cơ mắc các biến chứng.\n\n[EVdae5fa74c7] Cách đơn giản nhất là xây dựng một chế độ ăn phù hợp cho người tiểu đường.\n\n[EVb78fc86dd1] Chế độ ăn đóng vai trò quan trọng trong việc kiểm soát lượng đường trong máu và ngăn ngừa các biến chứng của bệnh tiểu đường\n\n[EV44d53b256c] Một chế độ ăn lành mạnh giúp phòng tránh bệnh tiểu đường\n\n[EV2f2281d6d3] Nên dùng các sản phẩm dành riêng cho bệnh nhân tiểu đường như đường ăn kiêng , do có hàm lượng carbohydrate, đường, chất béo và calo được kiểm soát chặt chẽ.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EVcce1c99661] Người tiểu đường cần có chế độ ăn uống lành mạnh, cân bằng để kiểm soát đường huyết và giảm nguy cơ mắc các biến chứng.\n\n[EVdae5fa74c7] Cách đơn giản nhất là xây dựng một chế độ ăn phù hợp cho người tiểu đường.\n\n[EVb78fc86dd1] Chế độ ăn đóng vai trò quan trọng trong việc kiểm soát lượng đường trong máu và ngăn ngừa các biến chứng của bệnh tiểu đường\n\n[EV44d53b256c] Một chế độ ăn lành mạnh giúp phòng tránh bệnh tiểu đường\n\n[EV2f2281d6d3] Nên dùng các sản phẩm dành riêng cho bệnh nhân tiểu đường như đường ăn kiêng , do có hàm lượng carbohydrate, đường, chất béo và calo được kiểm soát chặt chẽ.",
+    "prediction": null,
+    "evidence": [
+      {
+        "id": "EVcce1c99661",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:che do an uong lanh manh can bang",
+        "head_name": "Tiểu đường",
+        "tail_name": "Chế độ ăn uống lành mạnh, cân bằng",
+        "relation": "TREATED_BY",
+        "text": "Người tiểu đường cần có chế độ ăn uống lành mạnh, cân bằng để kiểm soát đường huyết và giảm nguy cơ mắc các biến chứng.",
+        "title": "Cách phân bố bữa ăn cho người tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.6826,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:che do an uong lanh manh can bang"
+        ]
+      },
+      {
+        "id": "EVdae5fa74c7",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:che do an phu hop",
+        "head_name": "Tiểu đường",
+        "tail_name": "Chế độ ăn phù hợp",
+        "relation": "TREATED_BY",
+        "text": "Cách đơn giản nhất là xây dựng một chế độ ăn phù hợp cho người tiểu đường.",
+        "title": "Điều trị đái tháo đường cho người béo phì",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/khang-insulin-va-beo-phi-co-moi-lien-he-gi-doi-tuong-nao-de-mac-tieu-duong-do-beo-phi.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.656,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:che do an phu hop"
+        ]
+      },
+      {
+        "id": "EVb78fc86dd1",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:che do an",
+        "head_name": "Tiểu đường",
+        "tail_name": "Chế độ ăn",
+        "relation": "TREATED_BY",
+        "text": "Chế độ ăn đóng vai trò quan trọng trong việc kiểm soát lượng đường trong máu và ngăn ngừa các biến chứng của bệnh tiểu đường",
+        "title": "Cách phân bố bữa ăn cho người tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.64795,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:che do an"
+        ]
+      },
+      {
+        "id": "EV44d53b256c",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:che do an uong can doi",
+        "head_name": "Bệnh tiểu đường",
+        "tail_name": "Chế độ ăn uống cân đối",
+        "relation": "PREVENTED_BY",
+        "text": "Một chế độ ăn lành mạnh giúp phòng tránh bệnh tiểu đường",
+        "title": "Xây dựng chế độ dinh dưỡng phù hợp",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.61441,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:che do an uong can doi"
+        ]
+      },
+      {
+        "id": "EV2f2281d6d3",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:duong an kieng",
+        "head_name": "Tiểu đường",
+        "tail_name": "Đường ăn kiêng",
+        "relation": "TREATED_BY",
+        "text": "Nên dùng các sản phẩm dành riêng cho bệnh nhân tiểu đường như đường ăn kiêng , do có hàm lượng carbohydrate, đường, chất béo và calo được kiểm soát chặt chẽ.",
+        "title": "Cách phân bố bữa ăn cho người tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.58982,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:duong an kieng"
+        ]
+      },
+      {
+        "id": "EV5f2fac3e04",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:che do an uong",
+        "head_name": "Tiểu đường",
+        "tail_name": "Chế độ ăn uống",
+        "relation": "TREATED_BY",
+        "text": "Bên cạnh việc phát hiện sớm và kiểm soát đường huyết qua chế độ ăn uống, vận động và thuốc hạ đường",
+        "title": "Các xét nghiệm cần thực hiện",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.56521,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:che do an uong"
+        ]
+      }
+    ],
+    "profile": {},
+    "missing": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "smoking_history",
+      "bmi"
+    ],
+    "intent": "ask",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.04916149999917252
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "lifestyle",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.04916149999917252,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

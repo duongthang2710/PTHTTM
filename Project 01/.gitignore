@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+src/*.egg-info/
+*.pyc
+.env
+models/*
+!models/download_manifest.json
+runtime/
+.jupyter/
+.tool-cache/
+outputs/sessions.sqlite*
+outputs/llm_cache/

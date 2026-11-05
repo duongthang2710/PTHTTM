@@ -1,0 +1,55 @@
+def _build(self):
+    graph = StateGraph(Case)
+    for name in [
+        "supervisor",
+        "intake",
+        "risk",
+        "knowledge",
+        "advisor",
+        "critic",
+        "finalize",
+    ]:
+        graph.add_node(name, getattr(self, name))
+    graph.add_edge(START, "supervisor")
+    graph.add_conditional_edges(
+        "supervisor",
+        lambda s: "knowledge" if s["intent"] == "ask" else "intake",
+        ["knowledge", "intake"],
+    )
+    graph.add_conditional_edges(
+        "intake",
+        lambda s: (
+            "knowledge" if s.get("missing") or s.get("prediction") else "risk"
+        ),
+        ["knowledge", "risk"],
+    )
+    graph.add_conditional_edges(
+        "risk",
+        lambda s: "intake" if s.get("needs_lab") else "knowledge",
+        ["intake", "knowledge"],
+    )
+    graph.add_conditional_edges(
+        "knowledge",
+        lambda s: (
+            "knowledge"
+            if not s.get("evidence") and s.get("searches", 0) < 2
+            else "advisor"
+        ),
+        ["knowledge", "advisor"],
+    )
+    graph.add_conditional_edges(
+        "advisor",
+        lambda s: "critic" if self.use_critic else "finalize",
+        ["critic", "finalize"],
+    )
+    graph.add_conditional_edges(
+        "critic",
+        lambda s: (
+            "advisor"
+            if s.get("critique") and s.get("rounds", 0) < 2
+            else "finalize"
+        ),
+        ["advisor", "finalize"],
+    )
+    graph.add_edge("finalize", END)
+    return graph.compile()

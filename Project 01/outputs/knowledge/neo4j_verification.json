@@ -1,0 +1,46 @@
+{
+  "entities": 905,
+  "evidence": 1197,
+  "indexes": [
+    {
+      "name": "project01_entity_id",
+      "type": "RANGE",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_id",
+      "type": "RANGE",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_text",
+      "type": "FULLTEXT",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_vector",
+      "type": "VECTOR",
+      "state": "ONLINE"
+    }
+  ],
+  "sample": [
+    {
+      "head": "Hạ đường huyết",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Đái tháo đường",
+      "id": "EVac5323e14c"
+    },
+    {
+      "head": "Đường huyết lúc đói",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Đái tháo đường",
+      "id": "EVee69936b3b"
+    },
+    {
+      "head": "Bệnh tim mạch",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Đái tháo đường",
+      "id": "EV505a14c90c"
+    }
+  ]
+}

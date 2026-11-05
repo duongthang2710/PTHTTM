@@ -1,0 +1,51 @@
+def thresholds(self, profile):
+    results = []
+    for row in read_json(OUT / "knowledge/thresholds.json"):
+        test = normalized(row["tail_name"])
+        props = row["props"]
+        value = None
+        context = ""
+        if "hba1c" in test or "a1c" in test:
+            value = profile.get("HbA1c_level")
+        elif "doi" in test and profile.get("glucose_context") == "fasting":
+            value = profile.get("blood_glucose_level")
+        elif "bat ky" in test and profile.get("glucose_context") == "random":
+            value = profile.get("blood_glucose_level")
+            context = "Chẩn đoán còn phụ thuộc triệu chứng và bác sĩ đánh giá."
+        if value is None:
+            continue
+        if props.get("unit") == "mmol/L":
+            value /= 18.0182
+        bound = props.get("value")
+        upper = props.get("value_max")
+        op = props.get("op")
+        if bound is None:
+            continue
+        meets = {
+            ">=": value >= bound,
+            ">": value > bound,
+            "<=": value <= bound,
+            "<": value < bound,
+            "range": value >= bound
+            and upper is not None
+            and (
+                value < upper
+                if props.get("max_exclusive")
+                else value <= upper
+                if upper is not None
+                else False
+            ),
+        }.get(op, False)
+        results.append(
+            dict(
+                id=row["id"],
+                test=row["tail_name"],
+                condition=row["head_name"],
+                value=value,
+                threshold=props,
+                meets=bool(meets),
+                context=context,
+                source_url=row["source_url"],
+            )
+        )
+    return results

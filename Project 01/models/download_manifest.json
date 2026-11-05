@@ -1,0 +1,92 @@
+[
+  {
+    "repository": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "folder": "D:\\Code\\PTHTTM\\Project 01\\models\\language",
+    "files": [
+      {
+        "path": "config.json",
+        "bytes": 659
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 242
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 11343
+      },
+      {
+        "path": "merges.txt",
+        "bytes": 1671839
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 988097824
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 7031645
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 7305
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 2776833
+      }
+    ]
+  },
+  {
+    "repository": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "folder": "D:\\Code\\PTHTTM\\Project 01\\models\\embedding",
+    "files": [
+      {
+        "path": "config.json",
+        "bytes": 645
+      },
+      {
+        "path": "config_sentence_transformers.json",
+        "bytes": 122
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 470641600
+      },
+      {
+        "path": "modules.json",
+        "bytes": 229
+      },
+      {
+        "path": "sentencepiece.bpe.model",
+        "bytes": 5069051
+      },
+      {
+        "path": "sentence_bert_config.json",
+        "bytes": 53
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 239
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 9081518
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 526
+      },
+      {
+        "path": "unigram.json",
+        "bytes": 14763234
+      },
+      {
+        "path": "1_Pooling\\config.json",
+        "bytes": 190
+      }
+    ]
+  }
+]

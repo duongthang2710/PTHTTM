@@ -1,0 +1,751 @@
+{
+  "scenario": {
+    "id": "mmol",
+    "question": "Đánh giá nguy cơ",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.3,
+      "blood_glucose_level": 8,
+      "glucose_unit": "mmol/L"
+    },
+    "expected": {
+      "intent": "assess",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "question": "Đánh giá nguy cơ",
+    "form": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.3,
+      "blood_glucose_level": 8,
+      "glucose_unit": "mmol/L"
+    },
+    "history": {},
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 6.3,
+      "blood_glucose_level": 144.1456
+    },
+    "intent": "assess",
+    "missing": [],
+    "prediction": {
+      "probability": 0.015688685992421614,
+      "label": 0,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "explanation": {
+      "explained_model": "xgboost (raw log-odds, not calibrated selected-model probability)",
+      "base_value": -2.419295310974121,
+      "contributions": [
+        {
+          "feature": "bmi",
+          "value": -0.34209676246566634,
+          "shap": -0.542085587978363
+        },
+        {
+          "feature": "gender_Male",
+          "value": 0.0,
+          "shap": -0.1791684776544571
+        },
+        {
+          "feature": "HbA1c_level",
+          "value": 0.7156252977121972,
+          "shap": -0.1581549048423767
+        },
+        {
+          "feature": "hypertension",
+          "value": -0.2900899784978086,
+          "shap": -0.08915238082408905
+        },
+        {
+          "feature": "age",
+          "value": 0.18763284756418058,
+          "shap": -0.08397004008293152
+        },
+        {
+          "feature": "smoking_history_No Info",
+          "value": 0.0,
+          "shap": 0.08020934462547302
+        },
+        {
+          "feature": "heart_disease",
+          "value": -0.2068308697756435,
+          "shap": -0.06833638995885849
+        }
+      ]
+    },
+    "what_if": {},
+    "evidence": [
+      {
+        "id": "EV52c47fe38c",
+        "head": "Disease:tien dai thao duong hoac nguy co dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Tiền đái tháo đường hoặc nguy cơ đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "• HbA1c 5,7 đến 6,4%: Tiền đái tháo đường hoặc nguy cơ đái tháo đường.",
+        "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        }
+      },
+      {
+        "id": "EV6aa063c673",
+        "head": "Disease:tien tieu duong",
+        "tail": "RiskFactor:cac nhom dan toc co nguy co cao",
+        "head_name": "Tiền tiểu đường",
+        "tail_name": "Các nhóm dân tộc có nguy cơ cao",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "các nhóm dân tộc có nguy cơ cao",
+        "title": "Ai nên xét nghiệm kiểm tra chỉ số đường huyết tiền tiểu đường?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.29823,
+        "graph_path": []
+      },
+      {
+        "id": "EVd00f9b9227",
+        "head": "Disease:dai thao duong",
+        "tail": "RiskFactor:tien su gia dinh",
+        "head_name": "Tiểu đường",
+        "tail_name": "Tiền sử gia đình",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Có yếu tố nguy cơ: Thừa cân, béo phì, ít vận động, tiền sử gia đình.",
+        "title": "Các tình huống nên đi khám",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.28633,
+        "graph_path": []
+      },
+      {
+        "id": "EV6cfe5d68a7",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:nhoi mau co tim",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Nhồi máu cơ tim",
+        "relation": "HAS_COMPLICATION",
+        "text": "cũng có nguy cơ cao hơn bị nhồi máu cơ tim",
+        "title": "Bệnh đái tháo đường có làm tăng nguy cơ mắc bệnh tim mạch không?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.26018,
+        "graph_path": []
+      },
+      {
+        "id": "EV489c12cb93",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Disease:benh tim",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "Bệnh tim",
+        "relation": "HAS_COMPLICATION",
+        "text": "Tăng nguy cơ bệnh tim",
+        "title": "Bệnh tiểu đường tuýp 2 có thể gây ra những biến chứng gì?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.24407,
+        "graph_path": []
+      },
+      {
+        "id": "EV030ede0913",
+        "head": "Disease:khang insulin",
+        "tail": "Disease:benh dai thao duong type 2",
+        "head_name": "Kháng insulin",
+        "tail_name": "Bệnh đái tháo đường type 2",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Kháng insulin được đánh giá là một tình trạng sức khỏe nghiêm trọng, bởi nó làm tăng cao nguy cơ phát triển nhiều bệnh nguy hiểm bao gồm: • Bệnh đái tháo đường type 2 (nguy cơ cao nhất);",
+        "title": "Kháng insulin có nguy hiểm không?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/khang-insulin-va-beo-phi-co-moi-lien-he-gi-doi-tuong-nao-de-mac-tieu-duong-do-beo-phi.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.2426,
+        "graph_path": []
+      },
+      {
+        "id": "EVc5a8c25d3d",
+        "head": "Disease:khang insulin",
+        "tail": "Disease:benh gan nhiem mo",
+        "head_name": "Kháng insulin",
+        "tail_name": "Bệnh gan nhiễm mỡ",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Kháng insulin được đánh giá là một tình trạng sức khỏe nghiêm trọng, bởi nó làm tăng cao nguy cơ phát triển nhiều bệnh nguy hiểm bao gồm: • Bệnh gan nhiễm mỡ;",
+        "title": "Kháng insulin có nguy hiểm không?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/khang-insulin-va-beo-phi-co-moi-lien-he-gi-doi-tuong-nao-de-mac-tieu-duong-do-beo-phi.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.24049,
+        "graph_path": []
+      }
+    ],
+    "thresholds": [
+      {
+        "id": "EV68dcfdee28",
+        "test": "HbA1c",
+        "condition": "Đái tháo đường",
+        "value": 6.3,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html"
+      },
+      {
+        "id": "EV52c47fe38c",
+        "test": "HbA1c",
+        "condition": "Tiền đái tháo đường hoặc nguy cơ đái tháo đường",
+        "value": 6.3,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html"
+      },
+      {
+        "id": "EV8a094d1ce0",
+        "test": "HbA1c",
+        "condition": "Tiểu đường",
+        "value": 6.3,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html"
+      },
+      {
+        "id": "EVb789c595d0",
+        "test": "HbA1C",
+        "condition": "Tiểu đường type 2",
+        "value": 6.3,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html"
+      },
+      {
+        "id": "EV3a1097c28a",
+        "test": "HbA1c",
+        "condition": "Tiểu đường",
+        "value": 6.3,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html"
+      },
+      {
+        "id": "EV132f765927",
+        "test": "HbA1C",
+        "condition": "Tiền tiểu đường",
+        "value": 6.3,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html"
+      },
+      {
+        "id": "EVa11e6ba66c",
+        "test": "HbA1C",
+        "condition": "Bình thường",
+        "value": 6.3,
+        "threshold": {
+          "op": "<",
+          "value": 5.7,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html"
+      },
+      {
+        "id": "EV0f6e9324ad",
+        "test": "HbA1C",
+        "condition": "Tiểu đường tuýp 2",
+        "value": 6.3,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html"
+      },
+      {
+        "id": "EV6cc4184788",
+        "test": "HbA1c",
+        "condition": "HbA1c bình thường",
+        "value": 6.3,
+        "threshold": {
+          "op": "range",
+          "value": 4.0,
+          "value_max": 6.0,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EVfed3a53be3",
+        "test": "HbA1c",
+        "condition": "Đái tháo đường",
+        "value": 6.3,
+        "threshold": {
+          "op": ">",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EVa46ffa901b",
+        "test": "HbA1c",
+        "condition": "Hạ đường huyết",
+        "value": 6.3,
+        "threshold": {
+          "op": "<",
+          "value": 4.0,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EVa207a80415",
+        "test": "HbA1c",
+        "condition": "Mức bình thường",
+        "value": 6.3,
+        "threshold": {
+          "op": "<",
+          "value": 5.7,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EV773363ea50",
+        "test": "HbA1c",
+        "condition": "Tiền tiểu đường",
+        "value": 6.3,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EV2a38e217ba",
+        "test": "HbA1c",
+        "condition": "Tiểu đường type 2",
+        "value": 6.3,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html"
+      },
+      {
+        "id": "EV8df0da335b",
+        "test": "HbA1c",
+        "condition": "Tiểu đường",
+        "value": 6.3,
+        "threshold": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "meets": false,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html"
+      },
+      {
+        "id": "EV174c7239df",
+        "test": "HbA1c",
+        "condition": "Tiền tiểu đường",
+        "value": 6.3,
+        "threshold": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "meets": true,
+        "context": "",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html"
+      }
+    ],
+    "draft": "[EV52c47fe38c] • HbA1c 5,7 đến 6,4%: Tiền đái tháo đường hoặc nguy cơ đái tháo đường.\n\n[EV6aa063c673] các nhóm dân tộc có nguy cơ cao\n\n[EVd00f9b9227] Có yếu tố nguy cơ: Thừa cân, béo phì, ít vận động, tiền sử gia đình.\n\n[EV6cfe5d68a7] cũng có nguy cơ cao hơn bị nhồi máu cơ tim\n\n[EV489c12cb93] Tăng nguy cơ bệnh tim",
+    "raw_drafts": [
+      "[EV52c47fe38c] • HbA1c 5,7 đến 6,4%: Tiền đái tháo đường hoặc nguy cơ đái tháo đường.\n\n[EV6aa063c673] các nhóm dân tộc có nguy cơ cao\n\n[EVd00f9b9227] Có yếu tố nguy cơ: Thừa cân, béo phì, ít vận động, tiền sử gia đình.\n\n[EV6cfe5d68a7] cũng có nguy cơ cao hơn bị nhồi máu cơ tim\n\n[EV489c12cb93] Tăng nguy cơ bệnh tim"
+    ],
+    "critique": [],
+    "warnings": [
+      "Có xét nghiệm đạt ngưỡng trong tri thức nguồn; cần bác sĩ xác nhận. Không dùng điểm ML thấp để phủ nhận xét nghiệm.",
+      "Chưa rõ thời điểm đo glucose; không tự giả định đo lúc đói hoặc sau nghiệm pháp."
+    ],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "assess",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Intake",
+        "action": "collect",
+        "detail": {
+          "missing": []
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Risk",
+        "action": "predict_explain_whatif",
+        "detail": {
+          "probability": 0.015688685992421614,
+          "label": 0,
+          "threshold": 0.575,
+          "mode": "full",
+          "model": "xgboost",
+          "out_of_distribution": []
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "graph_rag",
+        "detail": {
+          "evidence": 7,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "accept",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      }
+    ],
+    "rounds": 1,
+    "searches": 1,
+    "needs_lab": false,
+    "answer": "Mô hình xgboost (full): xác suất nhãn diabetes=1 1.57%; nhãn 0, ngưỡng 0.575.\n\n[EV52c47fe38c] • HbA1c 5,7 đến 6,4%: Tiền đái tháo đường hoặc nguy cơ đái tháo đường.\n\n[EV6aa063c673] các nhóm dân tộc có nguy cơ cao\n\n[EVd00f9b9227] Có yếu tố nguy cơ: Thừa cân, béo phì, ít vận động, tiền sử gia đình.\n\n[EV6cfe5d68a7] cũng có nguy cơ cao hơn bị nhồi máu cơ tim\n\n[EV489c12cb93] Tăng nguy cơ bệnh tim\n\nLưu ý:\n- Có xét nghiệm đạt ngưỡng trong tri thức nguồn; cần bác sĩ xác nhận. Không dùng điểm ML thấp để phủ nhận xét nghiệm.\n- Chưa rõ thời điểm đo glucose; không tự giả định đo lúc đói hoặc sau nghiệm pháp.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.11279619999913848,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "backend": "offline",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "Disease:khang insulin",
+          "name": "Kháng insulin",
+          "type": "Disease",
+          "aliases": [
+            "Kháng insulin"
+          ]
+        },
+        {
+          "id": "RiskFactor:cac nhom dan toc co nguy co cao",
+          "name": "Các nhóm dân tộc có nguy cơ cao",
+          "type": "RiskFactor",
+          "aliases": [
+            "Các nhóm dân tộc có nguy cơ cao"
+          ]
+        },
+        {
+          "id": "Disease:benh gan nhiem mo",
+          "name": "Bệnh gan nhiễm mỡ",
+          "type": "Disease",
+          "aliases": [
+            "Bệnh gan nhiễm mỡ"
+          ]
+        },
+        {
+          "id": "Disease:tien dai thao duong hoac nguy co dai thao duong",
+          "name": "Tiền đái tháo đường hoặc nguy cơ đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Tiền đái tháo đường hoặc nguy cơ đái tháo đường"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:tien tieu duong",
+          "name": "Tiền tiểu đường",
+          "type": "Disease",
+          "aliases": [
+            "Tiền tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:benh dai thao duong type 2",
+          "name": "Bệnh đái tháo đường type 2",
+          "type": "Disease",
+          "aliases": [
+            "Bệnh đái tháo đường type 2"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong tuyp 2",
+          "name": "Đái tháo đường tuýp 2",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường tuýp 2",
+            "Tiểu đường tuýp 2",
+            "Tiểu đường type 2"
+          ]
+        },
+        {
+          "id": "Test:hba1c",
+          "name": "HbA1c",
+          "type": "Test",
+          "aliases": [
+            "HbA1c",
+            "HbA1C"
+          ]
+        },
+        {
+          "id": "Disease:nhoi mau co tim",
+          "name": "Nhồi máu cơ tim",
+          "type": "Disease",
+          "aliases": [
+            "Nhồi máu cơ tim"
+          ]
+        },
+        {
+          "id": "Disease:benh tim",
+          "name": "Bệnh tim",
+          "type": "Disease",
+          "aliases": [
+            "Bệnh tim"
+          ]
+        },
+        {
+          "id": "RiskFactor:tien su gia dinh",
+          "name": "Tiền sử gia đình",
+          "type": "RiskFactor",
+          "aliases": [
+            "Tiền sử gia đình"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:tien dai thao duong hoac nguy co dai thao duong",
+          "target": "Test:hba1c",
+          "label": "DIAGNOSED_BY",
+          "id": "EV52c47fe38c"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:nhoi mau co tim",
+          "label": "HAS_COMPLICATION",
+          "id": "EV6cfe5d68a7"
+        },
+        {
+          "source": "Disease:dai thao duong tuyp 2",
+          "target": "Disease:benh tim",
+          "label": "HAS_COMPLICATION",
+          "id": "EV489c12cb93"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "RiskFactor:tien su gia dinh",
+          "label": "HAS_RISK_FACTOR",
+          "id": "EVd00f9b9227"
+        },
+        {
+          "source": "Disease:tien tieu duong",
+          "target": "RiskFactor:cac nhom dan toc co nguy co cao",
+          "label": "HAS_RISK_FACTOR",
+          "id": "EV6aa063c673"
+        },
+        {
+          "source": "Disease:khang insulin",
+          "target": "Disease:benh dai thao duong type 2",
+          "label": "HAS_RISK_FACTOR",
+          "id": "EV030ede0913"
+        },
+        {
+          "source": "Disease:khang insulin",
+          "target": "Disease:benh gan nhiem mo",
+          "label": "HAS_RISK_FACTOR",
+          "id": "EVc5a8c25d3d"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "A_collaborative",
+    "case": "mmol",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 7,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.11279619999913848,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

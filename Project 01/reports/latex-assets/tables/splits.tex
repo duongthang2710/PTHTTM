@@ -1,0 +1,12 @@
+\begin{table}[htbp]\centering\small
+\caption{Vai trò của bốn phần dữ liệu sạch}\label{tab:splits}
+\begin{tabularx}{\textwidth}{p{2.5cm}rrX}
+\toprule
+\textbf{Phần} & \textbf{Số mẫu} & \textbf{Tỷ lệ xấp xỉ} & \textbf{Mục đích}\\\midrule
+{train} & {67.302} & {70,0\%} & {Fit model và tiền xử lý}\\
+{calibration} & {7.211} & {7,5\%} & {Fit sigmoid}\\
+{validation} & {7.211} & {7,5\%} & {Chọn model và ngưỡng F1}\\
+{test} & {14.422} & {15,0\%} & {Đánh giá đã giữ riêng}\\
+\bottomrule
+\end{tabularx}
+\end{table}

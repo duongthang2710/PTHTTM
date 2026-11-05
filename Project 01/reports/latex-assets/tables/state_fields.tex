@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering\small
+\caption{Các nhóm trường chính trong Case state}\label{tab:state_fields}
+\begin{tabularx}{\textwidth}{p{7.0cm}X}
+\toprule
+\textbf{Trường} & \textbf{Vai trò}\\\midrule
+{question, form, history} & {Đầu vào câu hỏi, form và hồ sơ phiên.}\\
+{profile, missing} & {Hồ sơ chuẩn hóa và trường còn thiếu.}\\
+{prediction, explanation, what\_if} & {Kết quả model, SHAP và độ nhạy.}\\
+{evidence, thresholds} & {Tập bằng chứng và kết quả so ngưỡng.}\\
+{draft, raw\_drafts, critique} & {Bản nháp, các bản đã sinh và lỗi kiểm tra.}\\
+{rounds, searches, needs\_lab} & {Bộ đếm và tín hiệu chọn nhánh.}\\
+{warnings, trace, answer} & {Cảnh báo, vết chạy và phản hồi cuối.}\\
+\bottomrule
+\end{tabularx}
+\end{table}

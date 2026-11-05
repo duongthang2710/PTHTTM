@@ -1,0 +1,85 @@
+\chapter{Dữ liệu và mô hình ML/DL}
+\section{Nguồn dữ liệu và kiểm tra ban đầu}
+CSV được nhập vào \path{data/raw/diabetes.csv} từ dữ liệu đi kèm bài tham khảo, gồm 100.000 dòng và chín cột. Tám cột đầu là đặc trưng; cột \code{diabetes} là nhãn. Danh mục nguồn của bộ dữ liệu được ghi nhận tại Kaggle \cite{dataset}, nhưng lần triển khai này dùng bản local được cung cấp, không thực hiện tải và xác minh lại CSV trực tiếp từ danh mục đó.
+
+\input{latex-assets/tables/features}
+Trước khi huấn luyện, chương trình ghi nhận số lượng dòng, số dòng trùng hoàn toàn, tỷ lệ nhãn, giá trị thiếu và phân bố giới tính. Các cột trong CSV được sử dụng không có giá trị thiếu theo thống kê lưu lại. Pipeline vẫn có bộ điền trung vị cho cột số để tách cách xử lý dữ liệu khỏi giả định rằng mọi bộ dữ liệu sau này đều đầy đủ.
+
+Có 3.854 dòng trùng được loại trước khi chia, còn 96.146 dòng sạch. Nhóm giới tính Other có 18 mẫu và được giữ lại. Lựa chọn này khác với bài tham khảo và làm tổng số mẫu test khác nhau. Giữ nhóm ít mẫu không đồng nghĩa có đủ dữ liệu để đánh giá tốt cho nhóm đó; chương trình có cảnh báo khi hồ sơ thuộc nhóm rất nhỏ.
+
+\section{Khảo sát phân bố và mối liên hệ với nhãn}
+Hình~\ref{fig:distribution} mô tả các phân bố số theo nhãn. Các biến xét nghiệm có độ phân biệt đáng chú ý hơn so với một số đặc trưng nền. Hình~\ref{fig:correlation} bổ sung góc nhìn tương quan tuyến tính, nhưng không được dùng để kết luận quan hệ nhân quả hoặc loại bỏ đặc trưng chỉ vì tương quan đơn biến thấp.
+\reportfigure{eda_distributions.png}{Phân bố các đặc trưng số theo nhãn trong dữ liệu sạch}{fig:distribution}
+\reportfigure[0.77]{eda_correlations.png}{Ma trận tương quan của các cột số}{fig:correlation}
+
+\input{latex-assets/tables/hba_groups}
+Tỷ lệ nhãn dương của nhóm HbA1c từ 6,5 đến dưới 7,0 chỉ khoảng 11,47\% trong bộ dữ liệu. Đây là đặc điểm của nhãn đang học, không phải một ước lượng do báo cáo đề xuất cho y khoa. Khi mô hình học theo CSV, nó có thể trả nhãn 0 cho hồ sơ có chỉ số đã chạm một ngưỡng nêu trong kho bằng chứng. Bài toán vì vậy cần giữ kết quả ML và phép đối chiếu tri thức thành hai loại thông tin riêng.
+
+Dự án chưa có patient ID, thời điểm đo hoặc nguồn hồ sơ ngoài tập CSV để kiểm tra tính đại diện. Loại trùng hoàn toàn làm giảm một dạng rò rỉ, nhưng chưa chứng minh không còn những dòng thuộc cùng người ở các tập khác nhau.
+
+\section{Chia dữ liệu và hai bộ đặc trưng}
+\input{latex-assets/tables/splits}
+Việc chia dùng stratification theo nhãn và seed 752. Sau khi tách 15\% test, phần còn lại được chia tiếp để có train và validation; validation ban đầu được tách đôi thành calibration và tập lựa chọn. Tỷ lệ mong muốn trên dữ liệu sạch là 70/7,5/7,5/15; số mẫu nguyên cụ thể được thể hiện ở Bảng~\ref{tab:splits}.
+
+\codefile{src/diabetes_lab/learning/data.py: splits}
+\sourcecode{split}
+
+Bộ \textbf{full} gồm đủ tám đặc trưng và chỉ được dùng khi hồ sơ có cả \code{HbA1c_level} lẫn \code{blood_glucose_level}. Bộ \textbf{screening} bỏ cả hai cột xét nghiệm. Nếu chỉ cung cấp một xét nghiệm, hệ thống vẫn chuyển sang screening thay vì tự điền xét nghiệm còn thiếu để chạy full. Quy tắc này được cài đặt tại \path{learning/predict.py}.
+
+Tập train của MLP còn được chia nội bộ 12\% để theo dõi early stopping. Phần này vẫn nằm trong train của quy trình ngoài; không được nhầm nó với tập calibration, validation chọn mô hình hoặc test. Việc tách các vai trò dữ liệu giúp đọc đúng kết quả và tránh vô tình dùng nhãn test để điều chỉnh quá trình học.
+
+\section{Tiền xử lý và cấu hình mô hình}
+\subsection{Pipeline dữ liệu}
+Với từng bộ đặc trưng, các cột số đi qua điền trung vị và \code{StandardScaler}; các cột giới tính và lịch sử hút thuốc dùng \code{OneHotEncoder}. Bộ encoder chấp nhận nhóm chưa thấy bằng cách bỏ qua nhóm không biết. Cách xử lý đó tránh lỗi kỹ thuật khi gặp đầu vào mới, nhưng không chứng minh mô hình có thể suy luận chính xác cho nhóm chưa có dữ liệu.
+
+Các phép biến đổi được đặt trong \code{Pipeline} và fit trên train. Khi dùng calibration, validation và test, cùng bộ biến đổi đã fit được áp dụng lại. Những thống kê như trung vị và trung bình/độ lệch chuẩn vì vậy không được học lại từ test.
+
+\input{latex-assets/tables/hyperparameters}
+\subsection{Cài đặt MLP và dừng sớm}
+\codefile{src/diabetes_lab/learning/neural.py}
+\sourcecode{mlp_network}
+MLP sử dụng AdamW với learning rate 0,001, weight decay 0,001 và batch size 512. Số epoch tối đa là 24; nếu loss validation nội bộ không cải thiện đủ trong bốn epoch liên tiếp thì dừng. Bộ trọng số tốt nhất được giữ lại, không mặc định dùng epoch cuối. Dropout ở mức 0,15 chỉ hoạt động lúc train, còn suy luận dùng chế độ eval.
+
+Các seed của NumPy và PyTorch được cố định trong phạm vi cài đặt, còn kết quả phụ thuộc phiên bản thư viện và nền tảng CPU được ghi trong \path{outputs/environment.json}. Không có thí nghiệm quét nhiều kiến trúc hoặc nhiều seed huấn luyện để đánh giá biến thiên; các tham số trong Bảng~\ref{tab:hyperparameters} là cấu hình khảo sát đã chạy, không phải kết quả tối ưu siêu tham số toàn diện.
+
+\section{Hiệu chỉnh, lựa chọn và lưu artifact}
+Mỗi mô hình cơ sở được huấn luyện một lần cho từng bộ đặc trưng. Sau đó, sigmoid được fit trên tập calibration. Xác suất của tập validation dùng để tìm ngưỡng trong lưới 137 giá trị từ 0,02 đến 0,70 và tính AP chọn mô hình. Cuối cùng chương trình tính các số đo test và lưu đầy đủ cả tám mô hình để kiểm tra lại.
+
+\codefile{src/diabetes_lab/learning/train.py: train_all}
+\sourcecode{calibration}
+
+Registry chọn mô hình được lưu tại \path{outputs/ml/registry.json}. Bộ full chọn XGBoost, ngưỡng 0,575; bộ screening chọn MLP, ngưỡng 0,145. Việc hai bộ có model và ngưỡng khác nhau là kết quả của lựa chọn riêng trên validation, không phải thay đổi tùy ý theo một hồ sơ người dùng.
+
+\section{Kết quả mô hình trên tập test}
+\input{latex-assets/tables/ml_metrics}
+Với full, XGBoost đạt AP 0,8788 và F1 0,7987. Precision khoảng 0,9462 cao hơn recall khoảng 0,6910 tại ngưỡng đang dùng. Vì thế F1 khá cao không có nghĩa mô hình tìm được mọi mẫu dương; bảng ma trận nhầm lẫn giúp nhìn rõ các trường hợp bị bỏ sót.
+
+Với screening, MLP có AP test 0,3225 và được registry chọn nhờ AP validation. F1 test 0,3716 không phải cao nhất tuyệt đối trong bốn mô hình screening; đó là hệ quả việc tiêu chí lựa chọn là AP validation, không phải lựa chọn lại theo F1 test. Việc báo đồng thời các chỉ số làm rõ sự khác nhau giữa khả năng xếp hạng và quyết định tại một ngưỡng.
+
+\begin{figure}[htbp]\centering
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{pr_full.png}\caption{Full}\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{pr_screening.png}\caption{Screening}\end{subfigure}
+\caption{Đường Precision--Recall trên cùng tập test cho từng bộ đặc trưng}\label{fig:pr}
+\end{figure}
+\input{latex-assets/tables/confusion}
+Khoảng cách full và screening cho thấy mức phụ thuộc đáng kể vào các biến xét nghiệm trong dataset. Điều đó không chứng minh xét nghiệm là điều kiện đủ cho mọi kết luận thực tế, mà chỉ xác nhận hai bộ đặc trưng đem lại mức tín hiệu dự đoán khác nhau trong thí nghiệm này. Giao diện cần hiển thị rõ model mode và cảnh báo khi thiếu xét nghiệm.
+
+\section{Phân tích calibration và SHAP}
+\input{latex-assets/tables/brier}
+Ở các cấu hình đã chạy, sigmoid gần như không làm Brier của Logistic Regression full thay đổi và làm Brier của nhiều cấu hình khác tăng. Ví dụ, XGBoost full có Brier thô khoảng 0,0245, sau hiệu chỉnh khoảng 0,0260. Vì vậy báo cáo chỉ xác nhận đã thực hiện và đo calibration, không kết luận rằng bước này đã cải thiện xác suất trên test.
+
+\begin{figure}[htbp]\centering
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{calibration_full.png}\caption{Full}\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{calibration_screening.png}\caption{Screening}\end{subfigure}
+\caption{Reliability diagram của các mô hình sau sigmoid calibration}\label{fig:calibration}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{shap_full.png}\caption{XGBoost full}\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{shap_screening.png}\caption{XGBoost screening}\end{subfigure}
+\caption{Độ lớn SHAP trung bình trên 200 mẫu test được lấy với seed cố định}\label{fig:shap}
+\end{figure}
+
+Các hình SHAP toàn cục được tạo từ 200 mẫu test, không phải toàn bộ 14.422 mẫu. Phần giải thích screening sử dụng XGBoost làm model đối chiếu trong khi model phục vụ được chọn là MLP. Không được gán những đóng góp đó trực tiếp cho MLP hoặc xem chúng cộng lại thành xác suất đã hiệu chỉnh của model phục vụ.
+
+Ở mức hồ sơ, chương trình trả các đóng góp có trị tuyệt đối lớn nhất và cho phép so sánh đầu ra khi thay BMI về 25. Kết quả phân tích độ nhạy được giữ riêng với cảnh báo không nhân quả. Trong báo cáo, đây là công cụ quan sát hành vi model, không phải một hướng dẫn cá nhân về giảm BMI hoặc điều trị.

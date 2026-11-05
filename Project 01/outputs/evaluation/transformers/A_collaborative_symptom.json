@@ -1,0 +1,401 @@
+{
+  "scenario": {
+    "id": "symptom",
+    "question": "Triệu chứng của bệnh tiểu đường tuýp 2 là gì?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "question": "Triệu chứng của bệnh tiểu đường tuýp 2 là gì?",
+    "form": {},
+    "history": {},
+    "intent": "ask",
+    "evidence": [
+      {
+        "id": "EV33b3f1e58a",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:met moi",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Mệt mỏi",
+        "relation": "HAS_SYMPTOM",
+        "text": "bệnh nhân bị tiểu đường tuýp 1 thường có biểu hiện mệt mỏi",
+        "title": "Những dấu hiệu và triệu chứng của bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.60536,
+        "graph_path": [
+          "Disease:dai thao duong tuyp 2",
+          "Symptom:met moi",
+          "Disease:dai thao duong"
+        ]
+      },
+      {
+        "id": "EV97136917cf",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Symptom:nhin mo",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "Nhìn mờ",
+        "relation": "HAS_SYMPTOM",
+        "text": "Nhưng đa phần các bệnh nhân tiểu đường type 2 không có các triệu chứng trên mà lại có các triệu chứng muộn của các biến chứng như: Tê hai bàn tay hay hai bàn chân, nhìn mờ,...",
+        "title": "Những dấu hiệu và triệu chứng của bệnh tiểu đường type 2",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.58782,
+        "graph_path": [
+          "Disease:dai thao duong tuyp 2",
+          "Symptom:nhin mo",
+          "Disease:dai thao duong tuyp 2"
+        ]
+      },
+      {
+        "id": "EV2b58534cae",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:tieu nhieu nhat la ban dem",
+        "head_name": "Tiểu đường",
+        "tail_name": "Tiểu nhiều (nhất là ban đêm)",
+        "relation": "HAS_SYMPTOM",
+        "text": "Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều, tiểu nhiều (nhất là ban đêm)",
+        "title": "11 triệu chứng tiểu đường giai đoạn đầu",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.58478,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Symptom:tieu nhieu nhat la ban dem"
+        ]
+      },
+      {
+        "id": "EVced1a2976f",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:khat nuoc nhieu",
+        "head_name": "Tiểu đường",
+        "tail_name": "Khát nước nhiều",
+        "relation": "HAS_SYMPTOM",
+        "text": "Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều",
+        "title": "11 triệu chứng tiểu đường giai đoạn đầu",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.58346,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Symptom:khat nuoc nhieu"
+        ]
+      },
+      {
+        "id": "EV5d8cd9ef74",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:di tieu thuong xuyen",
+        "head_name": "Tiểu đường",
+        "tail_name": "Đi tiểu thường xuyên",
+        "relation": "HAS_SYMPTOM",
+        "text": "Đi tiểu thường xuyên là triệu chứng thường gặp của bệnh tiểu đường",
+        "title": "Đi tiểu thường xuyên",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.57602,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Symptom:di tieu thuong xuyen"
+        ]
+      },
+      {
+        "id": "EV2d69eb8534",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:tieu nhieu",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Tiểu nhiều",
+        "relation": "HAS_SYMPTOM",
+        "text": "Ăn nhiều, uống nhiều, tiểu nhiều, gầy nhiều là các triệu chứng của bệnh đái tháo đường",
+        "title": "Các biểu hiện của bệnh đái tháo đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.54005,
+        "graph_path": [
+          "Disease:dai thao duong tuyp 2",
+          "Symptom:tieu nhieu",
+          "Disease:dai thao duong"
+        ]
+      }
+    ],
+    "thresholds": [],
+    "draft": "[EV33b3f1e58a] bệnh nhân bị tiểu đường tuýp 1 thường có biểu hiện mệt mỏi\n\n[EV97136917cf] Nhưng đa phần các bệnh nhân tiểu đường type 2 không có các triệu chứng trên mà lại có các triệu chứng muộn của các biến chứng như: Tê hai bàn tay hay hai bàn chân, nhìn mờ,...\n\n[EV2b58534cae] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều, tiểu nhiều (nhất là ban đêm)\n\n[EVced1a2976f] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều\n\n[EV5d8cd9ef74] Đi tiểu thường xuyên là triệu chứng thường gặp của bệnh tiểu đường",
+    "raw_drafts": [
+      "Triệu chứng của bệnh tiểu đường type 2 bao gồm:\n\n- Khát nước nhiều\n- Tiểu nhiều (nhất là ban đêm)\n- Khó thở\n- Mệt mỏi\n- Đau lưng\n- Mắt mờ\n- Tê hai bàn tay hay hai bàn chân\n\nCác triệu chứng này thường xuất hiện sớm hơn trong bệnh tiểu đường type 1 và có thể kéo dài đến giai đoạn cuối cùng của bệnh.",
+      "Triệu chứng của bệnh tiểu đường type 2 bao gồm các triệu chứng sau:\n\n- Khát nước nhiều\n- Tiểu nhiều (nhất là ban đêm)\n- Khó thở\n- Mệt mỏi\n- Đau lưng\n- Đau chân\n\nCác triệu chứng này thường xuất hiện sớm hơn trong bệnh tiểu đường type 1 và có thể kéo dài đến giai đoạn cuối cùng của bệnh."
+    ],
+    "critique": [
+      "missing citations",
+      "uncited claim"
+    ],
+    "warnings": [],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "ask",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 1,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "graph_rag",
+        "detail": {
+          "evidence": 6,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 2,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 3,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "revise",
+        "detail": [
+          "missing citations",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 3,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 2
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "extractive_fallback",
+        "detail": [
+          "missing citations",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0
+        }
+      }
+    ],
+    "rounds": 2,
+    "searches": 1,
+    "answer": "[EV33b3f1e58a] bệnh nhân bị tiểu đường tuýp 1 thường có biểu hiện mệt mỏi\n\n[EV97136917cf] Nhưng đa phần các bệnh nhân tiểu đường type 2 không có các triệu chứng trên mà lại có các triệu chứng muộn của các biến chứng như: Tê hai bàn tay hay hai bàn chân, nhìn mờ,...\n\n[EV2b58534cae] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều, tiểu nhiều (nhất là ban đêm)\n\n[EVced1a2976f] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều\n\n[EV5d8cd9ef74] Đi tiểu thường xuyên là triệu chứng thường gặp của bệnh tiểu đường\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.06238060000032419,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 4,
+      "errors": 0
+    },
+    "tool_events": [
+      {
+        "tool": "search_evidence",
+        "arguments": {
+          "query": "Vietnamese question",
+          "graph": true
+        },
+        "result": []
+      }
+    ],
+    "backend": "transformers",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "Symptom:khat nuoc nhieu",
+          "name": "Khát nước nhiều",
+          "type": "Symptom",
+          "aliases": [
+            "Khát nước nhiều"
+          ]
+        },
+        {
+          "id": "Symptom:tieu nhieu nhat la ban dem",
+          "name": "Tiểu nhiều (nhất là ban đêm)",
+          "type": "Symptom",
+          "aliases": [
+            "Tiểu nhiều (nhất là ban đêm)"
+          ]
+        },
+        {
+          "id": "Symptom:di tieu thuong xuyen",
+          "name": "Đi tiểu thường xuyên",
+          "type": "Symptom",
+          "aliases": [
+            "Đi tiểu thường xuyên"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        },
+        {
+          "id": "Symptom:nhin mo",
+          "name": "Nhìn mờ",
+          "type": "Symptom",
+          "aliases": [
+            "Nhìn mờ"
+          ]
+        },
+        {
+          "id": "Symptom:tieu nhieu",
+          "name": "Tiểu nhiều",
+          "type": "Symptom",
+          "aliases": [
+            "Tiểu nhiều"
+          ]
+        },
+        {
+          "id": "Symptom:met moi",
+          "name": "Mệt mỏi",
+          "type": "Symptom",
+          "aliases": [
+            "Mệt mỏi"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong tuyp 2",
+          "name": "Đái tháo đường tuýp 2",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường tuýp 2",
+            "Tiểu đường tuýp 2",
+            "Tiểu đường type 2"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Symptom:met moi",
+          "label": "HAS_SYMPTOM",
+          "id": "EV33b3f1e58a"
+        },
+        {
+          "source": "Disease:dai thao duong tuyp 2",
+          "target": "Symptom:nhin mo",
+          "label": "HAS_SYMPTOM",
+          "id": "EV97136917cf"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Symptom:khat nuoc nhieu",
+          "label": "HAS_SYMPTOM",
+          "id": "EVced1a2976f"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Symptom:tieu nhieu nhat la ban dem",
+          "label": "HAS_SYMPTOM",
+          "id": "EV2b58534cae"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Symptom:di tieu thuong xuyen",
+          "label": "HAS_SYMPTOM",
+          "id": "EV5d8cd9ef74"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Symptom:tieu nhieu",
+          "label": "HAS_SYMPTOM",
+          "id": "EV2d69eb8534"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "A_collaborative",
+    "case": "symptom",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 4,
+    "output_tokens": 0,
+    "seconds": 0.06238060000032419,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 1,
+    "extractive_fallback": true
+  }
+}

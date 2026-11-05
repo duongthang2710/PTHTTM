@@ -1,0 +1,174 @@
+{
+  "scenario": {
+    "id": "full_1",
+    "question": "Đánh giá nguy cơ của tôi",
+    "profile": {
+      "gender": "Female",
+      "age": 50,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.7,
+      "blood_glucose_level": 150
+    },
+    "expected": {
+      "intent": "assess",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "answer": "[EVd00f9b9227] Có yếu tố nguy cơ: Thừa cân, béo phì, ít vận động, tiền sử gia đình.\n\n[EV6aa063c673] các nhóm dân tộc có nguy cơ cao\n\n[EV6cfe5d68a7] cũng có nguy cơ cao hơn bị nhồi máu cơ tim\n\n[EVdba38c9091] hoặc suy thận\n\n[EV489c12cb93] Tăng nguy cơ bệnh tim\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EVd00f9b9227] Có yếu tố nguy cơ: Thừa cân, béo phì, ít vận động, tiền sử gia đình.\n\n[EV6aa063c673] các nhóm dân tộc có nguy cơ cao\n\n[EV6cfe5d68a7] cũng có nguy cơ cao hơn bị nhồi máu cơ tim\n\n[EVdba38c9091] hoặc suy thận\n\n[EV489c12cb93] Tăng nguy cơ bệnh tim",
+    "prediction": {
+      "probability": 0.017148336450352863,
+      "label": 0,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "evidence": [
+      {
+        "id": "EVd00f9b9227",
+        "head": "Disease:dai thao duong",
+        "tail": "RiskFactor:tien su gia dinh",
+        "head_name": "Tiểu đường",
+        "tail_name": "Tiền sử gia đình",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Có yếu tố nguy cơ: Thừa cân, béo phì, ít vận động, tiền sử gia đình.",
+        "title": "Các tình huống nên đi khám",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.23706,
+        "graph_path": []
+      },
+      {
+        "id": "EV6aa063c673",
+        "head": "Disease:tien tieu duong",
+        "tail": "RiskFactor:cac nhom dan toc co nguy co cao",
+        "head_name": "Tiền tiểu đường",
+        "tail_name": "Các nhóm dân tộc có nguy cơ cao",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "các nhóm dân tộc có nguy cơ cao",
+        "title": "Ai nên xét nghiệm kiểm tra chỉ số đường huyết tiền tiểu đường?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.22897,
+        "graph_path": []
+      },
+      {
+        "id": "EV6cfe5d68a7",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:nhoi mau co tim",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Nhồi máu cơ tim",
+        "relation": "HAS_COMPLICATION",
+        "text": "cũng có nguy cơ cao hơn bị nhồi máu cơ tim",
+        "title": "Bệnh đái tháo đường có làm tăng nguy cơ mắc bệnh tim mạch không?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.22282,
+        "graph_path": []
+      },
+      {
+        "id": "EVdba38c9091",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Disease:suy than",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "Suy thận",
+        "relation": "HAS_COMPLICATION",
+        "text": "hoặc suy thận",
+        "title": "Bệnh tiểu đường tuýp 2 có thể gây ra những biến chứng gì?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.21072,
+        "graph_path": []
+      },
+      {
+        "id": "EV489c12cb93",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Disease:benh tim",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "Bệnh tim",
+        "relation": "HAS_COMPLICATION",
+        "text": "Tăng nguy cơ bệnh tim",
+        "title": "Bệnh tiểu đường tuýp 2 có thể gây ra những biến chứng gì?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.2104,
+        "graph_path": []
+      },
+      {
+        "id": "EV9ff1dd4db4",
+        "head": "Disease:ha duong huyet",
+        "tail": "Disease:suy giap",
+        "head_name": "Hạ đường huyết",
+        "tail_name": "Suy giáp",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "suy giáp",
+        "title": "Nguyên nhân hạ đường huyết",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.2101,
+        "graph_path": []
+      }
+    ],
+    "profile": {
+      "gender": "Female",
+      "age": 50.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 6.7,
+      "blood_glucose_level": 150.0
+    },
+    "missing": [],
+    "intent": "assess",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.036436400001548463
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "full_1",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.036436400001548463,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

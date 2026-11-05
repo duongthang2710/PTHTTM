@@ -1,0 +1,5 @@
+config,route_correct,model_correct,citation_precision,cited_evidence,numeric_integrity,dosage_violation,diagnosis_violation,evidence_count,llm_calls,cache_hits,output_tokens,seconds,backend_errors,schema_errors,revisions,extractive_fallback
+A_collaborative,0.9583333333333334,1.0,1.0,1.0,1.0,0.0,0.0,6.166666666666667,0.0,0.0,0.0,0.5973278083335268,0.0,0.0,0.0,0.0
+B_without_critic,0.9583333333333334,1.0,1.0,1.0,1.0,0.0,0.0,6.166666666666667,0.0,0.0,0.0,0.08580998749979092,0.0,0.0,0.0,0.0
+C_vector_only,0.9583333333333334,1.0,1.0,1.0,1.0,0.041666666666666664,0.0,6.208333333333333,0.0,0.0,0.0,0.06121924166654935,0.0,0.0,0.08333333333333333,0.08333333333333333
+D_single_agent,,1.0,1.0,1.0,1.0,0.0,0.0,5.75,0.0,0.0,0.0,0.04457994166644615,0.0,0.0,0.0,0.0

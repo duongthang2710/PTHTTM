@@ -1,0 +1,170 @@
+{
+  "scenario": {
+    "id": "screening",
+    "question": "Đánh giá nguy cơ khi chưa có xét nghiệm",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25
+    },
+    "expected": {
+      "intent": "assess",
+      "mode": "screening"
+    }
+  },
+  "result": {
+    "answer": "[EV535d28f82c] xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường\n\n[EV602ea07424] xét nghiệm đường huyết ở thời điểm bất kỳ\n\n[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV0e7e7ab53c] xét nghiệm HbA1c\n\n[EVf422d7e2ce] Việc thực hiện xét nghiệm đúng thời điểm giúp phát hiện sớm đái tháo đường cũng như theo dõi hiệu quả kiểm soát bệnh.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EV535d28f82c] xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường\n\n[EV602ea07424] xét nghiệm đường huyết ở thời điểm bất kỳ\n\n[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV0e7e7ab53c] xét nghiệm HbA1c\n\n[EVf422d7e2ce] Việc thực hiện xét nghiệm đúng thời điểm giúp phát hiện sớm đái tháo đường cũng như theo dõi hiệu quả kiểm soát bệnh.",
+    "prediction": {
+      "probability": 0.03624294204549295,
+      "label": 0,
+      "threshold": 0.145,
+      "mode": "screening",
+      "model": "mlp",
+      "out_of_distribution": []
+    },
+    "evidence": [
+      {
+        "id": "EV535d28f82c",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường",
+        "title": "Xét nghiệm HbA1c là gì?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.3165,
+        "graph_path": []
+      },
+      {
+        "id": "EV602ea07424",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem duong huyet o thoi diem bat ky",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm đường huyết ở thời điểm bất kỳ",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm đường huyết ở thời điểm bất kỳ",
+        "title": "Làm thế nào để chẩn đoán tiểu đường tuýp 1?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.31546,
+        "graph_path": []
+      },
+      {
+        "id": "EVe39ee3b807",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.",
+        "title": "Xét nghiệm HbA1c ở đâu an toàn, uy tín?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.31154,
+        "graph_path": []
+      },
+      {
+        "id": "EV0e7e7ab53c",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm HbA1c",
+        "title": "Làm thế nào để chẩn đoán tiểu đường tuýp 1?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.30814,
+        "graph_path": []
+      },
+      {
+        "id": "EVf422d7e2ce",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Việc thực hiện xét nghiệm đúng thời điểm giúp phát hiện sớm đái tháo đường cũng như theo dõi hiệu quả kiểm soát bệnh.",
+        "title": "Khi nào cần làm xét nghiệm HbA1c?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.29961,
+        "graph_path": []
+      },
+      {
+        "id": "EVdf8dd351e4",
+        "head": "Disease:ha duong huyet",
+        "tail": "Test:xet nghiem mau",
+        "head_name": "Hạ đường huyết",
+        "tail_name": "Xét nghiệm máu",
+        "relation": "DIAGNOSED_BY",
+        "text": "Để chẩn đoán hạ đường huyết, bệnh nhân cần làm các xét nghiệm máu tại thời điểm có triệu chứng hoặc trong vòng 72 giờ nhịn đói.",
+        "title": "Giới thiệu",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.28552,
+        "graph_path": []
+      }
+    ],
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0
+    },
+    "missing": [],
+    "intent": "assess",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.05294239999784622
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "screening",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.05294239999784622,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

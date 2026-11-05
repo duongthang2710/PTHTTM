@@ -1,0 +1,904 @@
+[
+  {
+    "id": "EVb89e40a55b",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet bat ky",
+    "head_name": "Đái tháo đường",
+    "tail_name": "Đường huyết bất kỳ",
+    "relation": "DIAGNOSED_BY",
+    "text": "Đường huyết bất kỳ ≥ 200 mg/dL (11,1 mmol/L) kết hợp với các triệu chứng tăng đường huyết.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVa6566b6494",
+    "head": "Disease:roi loan duong huyet luc doi",
+    "tail": "Test:duong huyet luc doi",
+    "head_name": "Rối loạn đường huyết lúc đói",
+    "tail_name": "Đường huyết lúc đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "• ≥100 mg/dL và <126 mg/dL (nhưng nghiệm pháp dung nạp glucose bình thường): Rối loạn đường huyết lúc đói.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 100.0,
+      "value_max": 126.0,
+      "unit": "mg/dL",
+      "max_exclusive": true
+    }
+  },
+  {
+    "id": "EV30c969ec86",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet luc doi",
+    "head_name": "Đái tháo đường",
+    "tail_name": "Đường huyết lúc đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "• ≥126 mg/dL (7,0 mmol/L): Đái tháo đường.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 126.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVf8af01f979",
+    "head": "Disease:dung nap binh thuong",
+    "tail": "Test:nghiem phap dung nap glucose",
+    "head_name": "Dung nạp bình thường",
+    "tail_name": "Nghiệm pháp dung nạp glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "• <140 mg/dL (7,8 mmol/L): Dung nạp bình thường.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 140.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVa7b293b5ee",
+    "head": "Disease:roi loan dung nap glucose",
+    "tail": "Test:nghiem phap dung nap glucose",
+    "head_name": "Rối loạn dung nạp glucose",
+    "tail_name": "Nghiệm pháp dung nạp glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "• ≥140 mg/dL và <200 mg/dL: Rối loạn dung nạp glucose.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 140.0,
+      "value_max": 200.0,
+      "unit": "mg/dL",
+      "max_exclusive": true
+    }
+  },
+  {
+    "id": "EV6f0911bc3a",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:nghiem phap dung nap glucose",
+    "head_name": "Đái tháo đường",
+    "tail_name": "Nghiệm pháp dung nạp glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "• ≥200 mg/dL ( 11,1 mmol/L): Đái tháo đường.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV68dcfdee28",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:hba1c",
+    "head_name": "Đái tháo đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "• HbA1c ≥ 6,5%: Đái tháo đường.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV52c47fe38c",
+    "head": "Disease:tien dai thao duong hoac nguy co dai thao duong",
+    "tail": "Test:hba1c",
+    "head_name": "Tiền đái tháo đường hoặc nguy cơ đái tháo đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "• HbA1c 5,7 đến 6,4%: Tiền đái tháo đường hoặc nguy cơ đái tháo đường.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 5.7,
+      "value_max": 6.4,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV1534793afa",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet luc doi",
+    "head_name": "Tiểu đường",
+    "tail_name": "Đường huyết lúc đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "tiểu đường được chẩn đoán khi chỉ số đường huyết ≥ 126mg/dL",
+    "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 126.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVbee512a043",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet luc doi",
+    "head_name": "Tiểu đường",
+    "tail_name": "Đường huyết lúc đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "tiểu đường được chẩn đoán khi chỉ số đường huyết ≥ 126mg/dL (7,0 mmol/L)",
+    "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 7.0,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EVda443776e1",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:glucose huyet tuong sau 2 gio lam nghiem phap dung nap glucose duong uong",
+    "head_name": "Tiểu đường",
+    "tail_name": "Glucose huyết tương sau 2 giờ làm nghiệm pháp dung nạp glucose đường uống",
+    "relation": "DIAGNOSED_BY",
+    "text": "Tiểu đường được chẩn đoán nếu sau 2 giờ chỉ số glucose ghi nhận ≥ 200mg/dL",
+    "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV8fd89090be",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:glucose huyet tuong sau 2 gio lam nghiem phap dung nap glucose duong uong",
+    "head_name": "Tiểu đường",
+    "tail_name": "Glucose huyết tương sau 2 giờ làm nghiệm pháp dung nạp glucose đường uống",
+    "relation": "DIAGNOSED_BY",
+    "text": "Tiểu đường được chẩn đoán nếu sau 2 giờ chỉ số glucose ghi nhận ≥ 200mg/dL (11,1 mmol/L)",
+    "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 11.1,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV8a094d1ce0",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:hba1c",
+    "head_name": "Tiểu đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "Tiểu đường được chẩn đoán khi HbA1c ≥ 6,5%",
+    "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV20bf664c8d",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet o thoi diem bat ky",
+    "head_name": "Tiểu đường",
+    "tail_name": "Đường huyết ở thời điểm bất kỳ",
+    "relation": "DIAGNOSED_BY",
+    "text": "Tiểu đường được chẩn đoán nếu đường huyết bất kỳ ≥ 200mg/dL",
+    "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVc21ac744e3",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet o thoi diem bat ky",
+    "head_name": "Tiểu đường",
+    "tail_name": "Đường huyết ở thời điểm bất kỳ",
+    "relation": "DIAGNOSED_BY",
+    "text": "Tiểu đường được chẩn đoán nếu đường huyết bất kỳ ≥ 200mg/dL (11,1 mmol/L)",
+    "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 11.1,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV676d94a821",
+    "head": "Disease:dai thao duong tuyp 2",
+    "tail": "Test:duong huyet doi",
+    "head_name": "Tiểu đường type 2",
+    "tail_name": "Đường huyết đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "Đường huyết đói: Lớn hơn hoặc bằng 126mg/dL (hay 7.0 mmol/L).",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường type 2",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 126.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV544437e228",
+    "head": "Disease:dai thao duong tuyp 2",
+    "tail": "Test:duong huyet sau dung nap 75g duong",
+    "head_name": "Tiểu đường type 2",
+    "tail_name": "Đường huyết sau dung nạp 75g đường",
+    "relation": "DIAGNOSED_BY",
+    "text": "Đường huyết sau dung nạp 75g đường: Lớn hơn hoặc bằng 200mg/dL (hay 11.1 mmol/L).",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường type 2",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVb789c595d0",
+    "head": "Disease:dai thao duong tuyp 2",
+    "tail": "Test:hba1c",
+    "head_name": "Tiểu đường type 2",
+    "tail_name": "HbA1C",
+    "relation": "DIAGNOSED_BY",
+    "text": "HbA1C: Lớn hơn hoặc bằng 6.5%.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường type 2",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV6f18749435",
+    "head": "Disease:dai thao duong tuyp 2",
+    "tail": "Test:duong huyet bat ky",
+    "head_name": "Tiểu đường type 2",
+    "tail_name": "Đường huyết bất kỳ",
+    "relation": "DIAGNOSED_BY",
+    "text": "Đường huyết bất kỳ: Lớn hơn hoặc bằng 200mg/dL (hay 11.1 mmol/L) và triệu chứng tăng đường huyết nghiêm trọng.",
+    "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường type 2",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV7d16f91ce1",
+    "head": "Disease:ha duong huyet",
+    "tail": "Test:duong huyet",
+    "head_name": "Hạ đường huyết",
+    "tail_name": "Đường huyết",
+    "relation": "DIAGNOSED_BY",
+    "text": "Hạ đường huyết là tình trạng đường huyết hạ thấp < 70mg/dL",
+    "title": "Tìm hiểu chung hạ đường huyết",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 70.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVc75bd345a5",
+    "head": "Disease:ha duong huyet co trieu chung lam sang kem theo",
+    "tail": "Test:duong huyet",
+    "head_name": "Hạ đường huyết có triệu chứng lâm sàng kèm theo",
+    "tail_name": "Đường huyết",
+    "relation": "DIAGNOSED_BY",
+    "text": "hạ đường huyết có triệu chứng lâm sàng kèm theo thường xảy ra khi đường huyết nằm trong khoảng 45 – 50mg/dL",
+    "title": "Tìm hiểu chung hạ đường huyết",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 45.0,
+      "value_max": 50.0,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV59db2d59f5",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet luc doi fpg",
+    "head_name": "Tiểu đường",
+    "tail_name": "Đường huyết lúc đói (FPG)",
+    "relation": "DIAGNOSED_BY",
+    "text": "Đường huyết lúc đói (FPG): ≥ 7,0 mmol/L (126 mg/dL) là chẩn đoán tiểu đường.",
+    "title": "Các xét nghiệm cần thực hiện",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 7.0,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV3a1097c28a",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:hba1c",
+    "head_name": "Tiểu đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "HbA1c: ≥ 6,5% cho thấy kiểm soát đường huyết kém trong 2 - 3 tháng gần đây.",
+    "title": "Các xét nghiệm cần thực hiện",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV3a6d5f5b9b",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:nghiem phap dung nap glucose ogtt",
+    "head_name": "Tiểu đường",
+    "tail_name": "Nghiệm pháp dung nạp glucose (OGTT)",
+    "relation": "DIAGNOSED_BY",
+    "text": "Nghiệm pháp dung nạp glucose (OGTT): Đường huyết 2 giờ ≥ 11,1 mmol/L (200 mg/dL) xác định tiểu đường.",
+    "title": "Các xét nghiệm cần thực hiện",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 11.1,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV132f765927",
+    "head": "Disease:tien tieu duong",
+    "tail": "Test:hba1c",
+    "head_name": "Tiền tiểu đường",
+    "tail_name": "HbA1C",
+    "relation": "DIAGNOSED_BY",
+    "text": "Chỉ số đường huyết của bệnh tiền tiểu đường trong xét nghiệm này là 5,7% đến 6,4%.",
+    "title": "Xét nghiệm huyết sắc tố HbA1C",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 5.7,
+      "value_max": 6.4,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EVa11e6ba66c",
+    "head": "Disease:binh thuong",
+    "tail": "Test:hba1c",
+    "head_name": "Bình thường",
+    "tail_name": "HbA1C",
+    "relation": "DIAGNOSED_BY",
+    "text": "Nếu kết quả chỉ số HbA1c dưới 5,7% được coi là bình thường",
+    "title": "Xét nghiệm huyết sắc tố HbA1C",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 5.7,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV0f6e9324ad",
+    "head": "Disease:dai thao duong tuyp 2",
+    "tail": "Test:hba1c",
+    "head_name": "Tiểu đường tuýp 2",
+    "tail_name": "HbA1C",
+    "relation": "DIAGNOSED_BY",
+    "text": "còn nếu từ 6,5% trở lên thì bệnh nhân sẽ được chẩn đoán mắc bệnh tiểu đường tuýp 2",
+    "title": "Xét nghiệm huyết sắc tố HbA1C",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV262d31aac3",
+    "head": "Disease:binh thuong",
+    "tail": "Test:duong huyet 2 gio sau khi uong 75 gam duong",
+    "head_name": "Bình thường",
+    "tail_name": "Đường huyết 2 giờ sau khi uống 75 gam đường",
+    "relation": "DIAGNOSED_BY",
+    "text": "Dưới 140 mg/dL (7,8 mmol/L) là trong phạm vi bình thường",
+    "title": "Xét nghiệm dung nạp glucose đường uống",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 140.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EVdd41778be1",
+    "head": "Disease:tien tieu duong",
+    "tail": "Test:duong huyet 2 gio sau khi uong 75 gam duong",
+    "head_name": "Tiền tiểu đường",
+    "tail_name": "Đường huyết 2 giờ sau khi uống 75 gam đường",
+    "relation": "DIAGNOSED_BY",
+    "text": "Tiền tiểu đường được chẩn đoán ở mức từ 140 đến 199 mg/dL (7,8 đến 11,0 mmol/L).",
+    "title": "Xét nghiệm dung nạp glucose đường uống",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 140.0,
+      "value_max": 199.0,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV0055ba097d",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:duong huyet 2 gio sau khi uong 75 gam duong",
+    "head_name": "Tiểu đường",
+    "tail_name": "Đường huyết 2 giờ sau khi uống 75 gam đường",
+    "relation": "DIAGNOSED_BY",
+    "text": "200 mg/dL (11,1 mmol/L) trở lên là dấu hiệu chỉ số của bệnh tiểu đường .",
+    "title": "Xét nghiệm dung nạp glucose đường uống",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV6cc4184788",
+    "head": "Disease:hba1c binh thuong",
+    "tail": "Test:hba1c",
+    "head_name": "HbA1c bình thường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "Ở người khỏe mạnh, HbA1c thường dao động trong khoảng 4 - 6% tổng lượng hemoglobin.",
+    "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 4.0,
+      "value_max": 6.0,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EVfed3a53be3",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:hba1c",
+    "head_name": "Đái tháo đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.",
+    "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EVa46ffa901b",
+    "head": "Disease:ha duong huyet",
+    "tail": "Test:hba1c",
+    "head_name": "Hạ đường huyết",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.",
+    "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 4.0,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EVa207a80415",
+    "head": "Disease:muc binh thuong",
+    "tail": "Test:hba1c",
+    "head_name": "Mức bình thường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "HbA1c dưới 5,7%: Mức bình thường, cho thấy đường huyết đang được kiểm soát tốt.",
+    "title": "Giá trị HbA1c bình thường là bao nhiêu?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 5.7,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV773363ea50",
+    "head": "Disease:tien tieu duong",
+    "tail": "Test:hba1c",
+    "head_name": "Tiền tiểu đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "HbA1c từ 5,7% – 6,4%: Giai đoạn tiền tiểu đường, có nguy cơ tiến triển thành tiểu đường type 2.",
+    "title": "Giá trị HbA1c bình thường là bao nhiêu?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 5.7,
+      "value_max": 6.4,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV2a38e217ba",
+    "head": "Disease:dai thao duong tuyp 2",
+    "tail": "Test:hba1c",
+    "head_name": "Tiểu đường type 2",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "HbA1c từ 6,5% trở lên: Thường được sử dụng làm tiêu chí chẩn đoán bệnh tiểu đường.",
+    "title": "Giá trị HbA1c bình thường là bao nhiêu?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV22d057988e",
+    "head": "Disease:muc duong huyet binh thuong khi doi",
+    "tail": "Test:duong huyet luc doi",
+    "head_name": "Mức đường huyết bình thường khi đói",
+    "tail_name": "Đường huyết lúc đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "Mức đường huyết bình thường giao động: 70-99 mg/dL khi đói",
+    "title": "Chỉ số đường huyết là gì?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 70.0,
+      "value_max": 99.0,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV5311dcfde4",
+    "head": "Disease:muc duong huyet binh thuong sau an",
+    "tail": "Test:duong huyet sau an",
+    "head_name": "Mức đường huyết bình thường sau ăn",
+    "tail_name": "Đường huyết sau ăn",
+    "relation": "DIAGNOSED_BY",
+    "text": "dưới 180 mg/dL sau ăn",
+    "title": "Chỉ số đường huyết là gì?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 180.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV3a74d81b83",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:glucose",
+    "head_name": "Tiểu đường",
+    "tail_name": "Glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "Glucose ≥ 11.1 mmol/L kèm theo triệu chứng tiểu đường (như khát nước liên tục, đi tiểu nhiều lần, mệt mỏi): Chẩn đoán ngay lập tức là tiểu đường.",
+    "title": "Xét nghiệm đường máu ngẫu nhiên",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 11.1,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EVcb3a4a2896",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:glucose",
+    "head_name": "Tiểu đường",
+    "tail_name": "Glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "Glucose ≥ 11.1 mmol/L nhưng không có triệu chứng: Cần thực hiện xét nghiệm lại để xác định, nếu kết quả vẫn cao thì bạn được chẩn đoán mắc bệnh.",
+    "title": "Xét nghiệm đường máu ngẫu nhiên",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 11.1,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV94f1ac6b41",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:glucose luc doi",
+    "head_name": "Đái tháo đường",
+    "tail_name": "Glucose lúc đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "Glucose ≥ 7.0 mmol/L trong cả hai lần: Xác nhận bạn mắc bệnh tiểu đường.",
+    "title": "Xét nghiệm đường máu lúc đói",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 7.0,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV7dc49a9c53",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:glucose",
+    "head_name": "Tiểu đường",
+    "tail_name": "Glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "Glucose ≥ 11.1 mmol/L: Bạn bị tiểu đường.",
+    "title": "Nghiệm pháp dung nạp Glucose",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 11.1,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV114c694e9a",
+    "head": "Disease:roi loan dung nap glucose",
+    "tail": "Test:glucose",
+    "head_name": "Rối loạn dung nạp glucose",
+    "tail_name": "Glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "Glucose từ 7.8 đến 11.0 mmol/L: Bạn bị rối loạn dung nạp glucose, cần theo dõi sát sao hơn.",
+    "title": "Nghiệm pháp dung nạp Glucose",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 7.8,
+      "value_max": 11.0,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV36cd5e4110",
+    "head": "Disease:binh thuong",
+    "tail": "Test:glucose",
+    "head_name": "Bình thường",
+    "tail_name": "Glucose",
+    "relation": "DIAGNOSED_BY",
+    "text": "Glucose < 7.8 mmol/L: Kết quả bình thường.",
+    "title": "Nghiệm pháp dung nạp Glucose",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 7.8,
+      "value_max": null,
+      "unit": "mmol/L"
+    }
+  },
+  {
+    "id": "EV8df0da335b",
+    "head": "Disease:dai thao duong",
+    "tail": "Test:hba1c",
+    "head_name": "Tiểu đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.",
+    "title": "Đọc chỉ số HbA1c",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">=",
+      "value": 6.5,
+      "value_max": null,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EV174c7239df",
+    "head": "Disease:tien tieu duong",
+    "tail": "Test:hba1c",
+    "head_name": "Tiền tiểu đường",
+    "tail_name": "HbA1c",
+    "relation": "DIAGNOSED_BY",
+    "text": "HbA1c từ 5.7% đến 6.4%: Được xem là tiền tiểu đường",
+    "title": "Đọc chỉ số HbA1c",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 5.7,
+      "value_max": 6.4,
+      "unit": "%"
+    }
+  },
+  {
+    "id": "EVfa504ee3db",
+    "head": "Disease:duong huyet binh thuong luc doi",
+    "tail": "Test:duong huyet luc doi",
+    "head_name": "Đường huyết bình thường lúc đói",
+    "tail_name": "Đường huyết lúc đói",
+    "relation": "DIAGNOSED_BY",
+    "text": "chỉ số đường huyết lúc đói thường dao động từ 70 - 99 mg/dL",
+    "title": "Chỉ số đường huyết bình thường là bao nhiêu?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "range",
+      "value": 70.0,
+      "value_max": 99.0,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV9c3a1fc677",
+    "head": "Disease:duong huyet binh thuong sau an 2 gio",
+    "tail": "Test:duong huyet sau an 2 gio",
+    "head_name": "Đường huyết bình thường sau ăn 2 giờ",
+    "tail_name": "Đường huyết sau ăn 2 giờ",
+    "relation": "DIAGNOSED_BY",
+    "text": "dưới 140 mg/dL sau khi ăn 2 giờ",
+    "title": "Chỉ số đường huyết bình thường là bao nhiêu?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 140.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV5680f5d088",
+    "head": "Disease:duong huyet qua cao",
+    "tail": "Test:duong huyet",
+    "head_name": "Đường huyết quá cao",
+    "tail_name": "Đường huyết",
+    "relation": "DIAGNOSED_BY",
+    "text": "vượt quá 180 mg/dL sau khi ăn",
+    "title": "Cách xử lý khi chỉ số đường huyết quá cao hoặc quá thấp?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": ">",
+      "value": 180.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  },
+  {
+    "id": "EV3755be2f1d",
+    "head": "Disease:ha duong huyet",
+    "tail": "Test:duong huyet",
+    "head_name": "Hạ đường huyết",
+    "tail_name": "Đường huyết",
+    "relation": "DIAGNOSED_BY",
+    "text": "dưới 70 mg/dL",
+    "title": "Cách xử lý khi chỉ số đường huyết quá cao hoặc quá thấp?",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+    "origin": "reference_machine_extraction",
+    "props": {
+      "op": "<",
+      "value": 70.0,
+      "value_max": null,
+      "unit": "mg/dL"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "profile": {
+    "gender": "Female",
+    "age": 46.0,
+    "hypertension": 0.0,
+    "heart_disease": 0.0,
+    "smoking_history": "never",
+    "bmi": 25.0,
+    "HbA1c_level": 6.6,
+    "blood_glucose_level": 85.0
+  },
+  "prediction": {
+    "probability": 0.010635201983880894,
+    "label": 0,
+    "threshold": 0.575,
+    "mode": "full",
+    "model": "xgboost",
+    "out_of_distribution": []
+  },
+  "warnings": [
+    "Intake bỏ trường LLM không có bằng chứng trong câu hỏi.",
+    "Có xét nghiệm đạt ngưỡng trong tri thức nguồn; cần bác sĩ xác nhận. Không dùng điểm ML thấp để phủ nhận xét nghiệm.",
+    "Chưa rõ thời điểm đo glucose; không tự giả định đo lúc đói hoặc sau nghiệm pháp."
+  ],
+  "critique": [
+    "missing citations",
+    "uncited claim"
+  ],
+  "final_action": "extractive_fallback"
+}

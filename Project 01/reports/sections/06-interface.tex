@@ -1,0 +1,75 @@
+\chapter{Giao diện, triển khai và khả năng tái lập}
+\section{Tổ chức ứng dụng và điểm chạy chung}
+Điểm chạy của dự án là \code{run.py}. Từ đây người dùng có thể nhập dữ liệu, EDA, huấn luyện, tạo SHAP, tải model, xây tri thức, đánh giá, chạy demo hoặc khởi động giao diện. Việc giữ một điểm chạy chung giúp các bước trong báo cáo có cùng cách xác định thư mục gốc và cùng cấu hình.
+
+Giao diện dùng Flask cho API, HTML/CSS và JavaScript cho trình duyệt. Bên trái là form hồ sơ; bên phải là bàn phân tích có bốn tab. Thiết kế ưu tiên cho người trình bày nhìn thấy kết quả và đường đi của các agent, thay vì chỉ hiển thị một hộp thoại không có thông tin kiểm tra.
+
+\begin{Code}
+cd 'D:\Code\PTHTTM\Project 01'
+.\.venv\Scripts\python.exe run.py doctor
+.\.venv\Scripts\python.exe run.py serve
+\end{Code}
+Ứng dụng phục vụ tại \url{http://127.0.0.1:8051}. Có thể dùng script \code{start.ps1} để chạy trong đúng thư mục. Đây là địa chỉ local của bản demo; không phải một dịch vụ đã triển khai công khai hoặc máy chủ production.
+
+\section{Các trạng thái trên giao diện}
+\subsection{Nhập hồ sơ và phản hồi}
+Form có các trường ứng với dataset, thêm đơn vị và thời điểm đo glucose. Ô xét nghiệm có thể bỏ trống để chạy screening. Nút điền mẫu cung cấp hồ sơ minh họa; các trường không được điền không tự trở thành giá trị 0. Khi câu hỏi chỉ cần tri thức, người dùng có thể gửi mà không nhập đủ hồ sơ.
+
+Tab phản hồi thể hiện nội dung cuối, cảnh báo và danh sách bước thực hiện. Những trường hợp model hoặc LLM không đủ thông tin được trình bày như giới hạn, không diễn giải như đã hoàn thành một đánh giá y khoa. Hình~\ref{fig:ui_response} là ảnh chụp kiểm tra giao diện với backend offline; nó minh họa cách bố trí, không được dùng làm bằng chứng rằng đoạn chữ trong ảnh là LLM đã sinh.
+\reportfigure[0.98]{ui_desktop.png}{Bàn phân tích và phản hồi trong lượt kiểm tra giao diện offline}{fig:ui_response}
+
+\subsection{Mô hình, SHAP và what-if}
+Tab mô hình hiển thị xác suất với nhãn và ngưỡng; ngay dưới là các thanh SHAP và kết quả thử BMI. Bảng so sánh các mô hình được đọc từ artifact thực nghiệm, không tính lại theo các giá trị của form. Điều này phân biệt đánh giá trên test với kết quả cho một hồ sơ.
+
+Mô hình full của hồ sơ minh họa có thể cho xác suất nhãn dương thấp trong khi một record HbA1c ở kho tri thức đã đạt điều kiện số. Giao diện giữ cả hai thông tin, nêu cảnh báo cần xác nhận, không đổi nhãn ML để làm cho hai nhánh trông giống nhau. Phân tích tình huống cụ thể được trình bày trong Chương~\ref{ch:evaluation}.
+\reportfigure[0.98]{ui_shap.png}{Tab mô hình với xác suất, SHAP XGBoost và phân tích độ nhạy}{fig:ui_shap}
+
+\subsection{Đồ thị con và bảng xét nghiệm}
+Tab tri thức chỉ hiển thị các thực thể và quan hệ của evidence đã chọn, không vẽ toàn bộ 905 thực thể trong một hình khó đọc. Người dùng có thể chọn node để xem tên, loại và ID. Các cạnh có nhãn quan hệ; bảng dưới graph hiển thị điều kiện nguồn và kết quả đối chiếu với giá trị nhập.
+
+Đồ thị con giúp kiểm tra mối liên hệ đã dùng, nhưng không chứng minh các cạnh đã đúng lâm sàng. Những quan hệ và ngưỡng có cùng ý nghĩa ở nhiều nguồn vẫn có thể xuất hiện thành nhiều bằng chứng. Bảng dùng cơ chế bỏ dòng hiển thị lặp theo điều kiện để bớt rối, còn các record gốc vẫn nằm trong kết quả JSON.
+\reportfigure[0.95]{ui_graph.png}{Đồ thị con và các điều kiện xét nghiệm được truy xuất trong lượt demo}{fig:ui_graph}
+
+\subsection{Bằng chứng, JSON và bố cục điện thoại}
+Tab bằng chứng hiển thị ID, tiêu đề mục, câu trích, URL và quan hệ. Phần JSON cho phép đối chiếu với artifact mà không phải suy đoán từ cách bố trí giao diện. JavaScript gán văn bản bằng \code{textContent}; nội dung model/nguồn không được đưa trực tiếp vào HTML để render như mã.
+
+Bố cục chuyển form lên trên và kết quả xuống dưới khi màn hình hẹp. Lần kiểm tra trình duyệt đã chạy cả desktop và viewport điện thoại, xác nhận các tab có dữ liệu, graph có node, SHAP có thanh và không có lỗi JavaScript hoặc tràn ngang. Đây là kiểm tra giao diện và khả năng vận hành; chưa phải đánh giá khả dụng với người dùng độc lập.
+
+\section{Truyền tiến trình và sinh chữ từng phần}
+API \path{/api/chat} trả dữ liệu theo NDJSON. Mỗi dòng JSON có loại event để phía trình duyệt nhận state, thông báo kết thúc hoặc lỗi. Các state sau mỗi agent được gửi ngay khi có, giúp người dùng phân biệt nạp model, dự đoán, truy xuất và soạn phản hồi.
+
+Với backend Transformers, \code{TextIteratorStreamer} hỗ trợ nhận phần chữ đang sinh trong một thread tính toán, rồi gửi custom event qua LangGraph. Bản preview chỉ là bản nháp; sau Critic và Finalize, nội dung cuối có thể được thay bằng evidence trích xuất. Một smoke check không dùng cache đã ghi nhận 10 output token và 11 preview event, xác nhận đường sinh local có hoạt động; phép kiểm tra ngắn này không đại diện cho độ trễ của mọi câu hỏi.
+
+\section{Cài đặt và tái tạo các artifact}
+Một môi trường Python mới có thể được tạo từ \code{pyproject.toml}; file \code{requirements-lock.txt} ghi các phiên bản phụ thuộc trực tiếp đã dùng. Toàn bộ bước tái tạo chạy từ thư mục Project 01:
+\begin{Code}
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe run.py prepare
+.\.venv\Scripts\python.exe run.py download-models
+.\.venv\Scripts\python.exe run.py eda
+.\.venv\Scripts\python.exe run.py train
+.\.venv\Scripts\python.exe run.py explain
+.\.venv\Scripts\python.exe run.py knowledge
+\end{Code}
+Lệnh prepare cần nguồn tham khảo hoặc đường dẫn \code{--reference} tương ứng. Khi đã có \path{data/raw/}, không cần nhập lại chỉ để chạy giao diện. Các lệnh train/build tạo lại artifact tương ứng; không được hiểu việc mở notebook là bắt buộc huấn luyện lại mọi mô hình.
+
+Notebook 02 mặc định đọc kết quả đã lưu, có biến \code{RETRAIN} để chạy lại. Notebook 04 có chế độ demo offline và biến \code{RUN_LIVE} khi muốn gọi LLM. Metadata và output của sáu notebook được lưu sau lần thực thi thành công. Cách tách này giúp mở lại bài trình bày nhanh và vẫn có đường tái tạo rõ ràng.
+
+\section{Chạy Neo4j và backend ngôn ngữ}
+Neo4j Community portable nằm riêng trong \path{runtime/}; script cấu hình dùng Java hiện có và không cài Windows service. Cổng HTTP/Bolt lần lượt là 17474 và 17687 để tách với cấu hình mặc định của hệ thống khác. Bản demo chỉ bind loopback và chứa dữ liệu minh họa; không được mở cấu hình tắt auth này ra mạng.
+\begin{Code}
+# Giu cua so nay chay Neo4j
+.\tools\start_neo4j.ps1
+# Cua so khac: nap projection cua project
+$env:NEO4J_LOCAL_DEMO='1'
+$env:NEO4J_URI='bolt://127.0.0.1:17687'
+.\.venv\Scripts\python.exe run.py neo4j
+\end{Code}
+
+Backend mặc định dùng model Qwen local trong \path{models/language/}; model embedding nằm ở \path{models/embedding/}. Các revision được ghi trong manifest. Ollama là đường tích hợp khác, cần dịch vụ và model của người dùng cấu hình; không được gộp nó vào kết quả đo của backend Transformers nếu chưa chạy một thí nghiệm riêng.
+
+\section{Cache, ghi nhận nguồn và triển khai local}
+Cache giúp tái sử dụng phản hồi cho cùng đầu vào và giảm số lần suy luận khi làm lại các bước kiểm tra. Vì thí nghiệm đã được chạy lại trong quá trình hoàn thiện, bảng thời gian cuối có nhiều cache hit. Các giá trị đó mô tả lần thực thi có cache, không phải thời gian cold inference và không được dùng để kết luận cấu hình nào hiệu quả tính toán hơn.
+
+Khi thay model, cần dùng cache riêng hoặc bỏ cache cũ để không trộn các lần thực nghiệm. Bộ nhớ hồ sơ phiên trong SQLite cũng được tách khỏi artifact benchmark. Với dữ liệu thật, cần bổ sung chính sách lưu giữ, bảo vệ và phân quyền; những việc đó nằm ngoài phạm vi ứng dụng local của báo cáo.

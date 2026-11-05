@@ -1,0 +1,14 @@
+\begin{table}[htbp]\centering\small
+\caption{Ngân sách hữu hạn của các vòng xử lý}\label{tab:budgets}
+\begin{tabularx}{\textwidth}{p{5.2cm}X}
+\toprule
+\textbf{Thành phần} & \textbf{Giới hạn hiện tại}\\\midrule
+{Đồ thị LangGraph} & {recursion\_limit=24.}\\
+{Knowledge} & {Tối đa hai lần hoạt hóa khi chưa có bằng chứng.}\\
+{Advisor / Critic} & {Tối đa hai bản nháp; không phải hai lần sửa sau bản đầu.}\\
+{Risk / Knowledge tool planner} & {Mỗi nút một bước protocol theo tham số gọi.}\\
+{Single agent} & {Tối đa bốn bước tool protocol.}\\
+{Truy xuất và evidence} & {Mặc định sáu kết quả search; Knowledge giữ tối đa tám evidence.}\\
+\bottomrule
+\end{tabularx}
+\end{table}

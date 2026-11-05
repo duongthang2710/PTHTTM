@@ -1,0 +1,124 @@
+{
+  "full": {
+    "sample_size": 200,
+    "importance": [
+      {
+        "feature": "age",
+        "mean_abs_shap": 0.7302112579345703
+      },
+      {
+        "feature": "hypertension",
+        "mean_abs_shap": 0.09620597958564758
+      },
+      {
+        "feature": "heart_disease",
+        "mean_abs_shap": 0.07022314518690109
+      },
+      {
+        "feature": "bmi",
+        "mean_abs_shap": 0.3318009078502655
+      },
+      {
+        "feature": "HbA1c_level",
+        "mean_abs_shap": 2.7239315509796143
+      },
+      {
+        "feature": "blood_glucose_level",
+        "mean_abs_shap": 1.8710074424743652
+      },
+      {
+        "feature": "gender_Female",
+        "mean_abs_shap": 0.005471806041896343
+      },
+      {
+        "feature": "gender_Male",
+        "mean_abs_shap": 0.1165023148059845
+      },
+      {
+        "feature": "gender_Other",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "feature": "smoking_history_No Info",
+        "mean_abs_shap": 0.12329035997390747
+      },
+      {
+        "feature": "smoking_history_current",
+        "mean_abs_shap": 0.007107837125658989
+      },
+      {
+        "feature": "smoking_history_ever",
+        "mean_abs_shap": 0.004523844923824072
+      },
+      {
+        "feature": "smoking_history_former",
+        "mean_abs_shap": 0.014509405940771103
+      },
+      {
+        "feature": "smoking_history_never",
+        "mean_abs_shap": 0.002027467591688037
+      },
+      {
+        "feature": "smoking_history_not current",
+        "mean_abs_shap": 0.005357558839023113
+      }
+    ]
+  },
+  "screening": {
+    "sample_size": 200,
+    "importance": [
+      {
+        "feature": "age",
+        "mean_abs_shap": 1.2686303853988647
+      },
+      {
+        "feature": "hypertension",
+        "mean_abs_shap": 0.14499878883361816
+      },
+      {
+        "feature": "heart_disease",
+        "mean_abs_shap": 0.08798094838857651
+      },
+      {
+        "feature": "bmi",
+        "mean_abs_shap": 0.4313807189464569
+      },
+      {
+        "feature": "gender_Female",
+        "mean_abs_shap": 0.028364069759845734
+      },
+      {
+        "feature": "gender_Male",
+        "mean_abs_shap": 0.09361949563026428
+      },
+      {
+        "feature": "gender_Other",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "feature": "smoking_history_No Info",
+        "mean_abs_shap": 0.1941167116165161
+      },
+      {
+        "feature": "smoking_history_current",
+        "mean_abs_shap": 0.03595329076051712
+      },
+      {
+        "feature": "smoking_history_ever",
+        "mean_abs_shap": 0.004371870309114456
+      },
+      {
+        "feature": "smoking_history_former",
+        "mean_abs_shap": 0.00738669466227293
+      },
+      {
+        "feature": "smoking_history_never",
+        "mean_abs_shap": 0.014173534698784351
+      },
+      {
+        "feature": "smoking_history_not current",
+        "mean_abs_shap": 0.009756716899573803
+      }
+    ]
+  }
+}

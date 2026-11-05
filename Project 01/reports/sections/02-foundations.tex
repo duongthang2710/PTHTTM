@@ -1,0 +1,85 @@
+\chapter{Cơ sở lý thuyết}
+\section{Bài toán phân loại và ý nghĩa xác suất}
+Gọi một hồ sơ đầu vào là $\mathbf{x}=(x_1,\ldots,x_d)$, với nhãn $y\in\{0,1\}$. Mục tiêu học có giám sát là tìm hàm $f_\theta$ từ tập huấn luyện sao cho $p=f_\theta(\mathbf{x})$ xấp xỉ khả năng nhãn bằng 1 trong phân phối dữ liệu đang khảo sát. Nhãn phân loại được suy ra bằng ngưỡng $\tau$:
+\begin{equation}
+\hat y=\mathbb{I}\{p\geq\tau\}.
+\end{equation}
+Xác suất và nhãn là hai đầu ra khác nhau. Khi đổi $\tau$, nhãn có thể thay đổi dù $p$ giữ nguyên. Vì vậy giao diện hiển thị đồng thời xác suất, ngưỡng và nhãn, tránh cách trình bày chỉ có từ ``cao'' hoặc ``thấp'' nhưng không biết ngưỡng được chọn như thế nào.
+
+Trong Project 01, $y$ là nhãn \code{diabetes} của CSV. Dữ liệu không cung cấp khoảng theo dõi để học xác suất phát bệnh sau một số năm. Do đó, cách gọi ``nguy cơ'' trong công cụ \code{predict_risk} được hiểu ở mức chức năng của ứng dụng; kết luận báo cáo được giới hạn ở phân loại nhãn, không xem đó là một mô hình dự báo diễn tiến bệnh theo thời gian.
+
+\section{Các mô hình dùng trong thực nghiệm}
+\subsection{Logistic Regression}
+Logistic Regression biến đổi tổ hợp tuyến tính của đặc trưng qua hàm sigmoid:
+\begin{equation}
+z=\mathbf{w}^{\mathsf T}\mathbf{x}+b,\qquad
+p=\sigma(z)=\frac{1}{1+\exp(-z)}.
+\end{equation}
+Mô hình phù hợp làm đối chứng vì cấu trúc đơn giản, chi phí huấn luyện thấp và cho biết mức hiệu quả có thể đạt được bằng ranh giới tuyến tính sau tiền xử lý. Đặc trưng số được chuẩn hóa; giới tính và lịch sử hút thuốc được chuyển thành các biến one-hot.
+
+Logistic Regression không tự biểu diễn đầy đủ tương tác phi tuyến giữa tuổi, BMI và xét nghiệm. Tuy nhiên, nếu các đặc trưng đã tạo được độ tách lớp lớn, một mô hình đơn giản vẫn có thể đạt kết quả hữu ích. Việc so sánh với mô hình cây và MLP giúp đánh giá lợi ích thực nghiệm của độ phức tạp bổ sung.
+
+\subsection{Random Forest và XGBoost}
+Random Forest tổng hợp dự đoán từ nhiều cây quyết định được huấn luyện với yếu tố ngẫu nhiên. Kết quả trung bình có thể giảm biến thiên của một cây đơn, đồng thời biểu diễn được các tương tác và ngưỡng phi tuyến. Tham số kích thước lá tối thiểu được sử dụng trong cài đặt để hạn chế việc cây khớp quá sát các nhóm nhỏ.
+
+XGBoost là một hệ cây tăng cường gradient \cite{xgboost}. Các cây được thêm lần lượt để bổ sung cho mô hình hiện tại, thay vì huấn luyện độc lập rồi lấy trung bình như Random Forest. Có thể biểu diễn đầu ra cộng dồn dưới dạng:
+\begin{equation}
+F_M(\mathbf{x})=\sum_{m=1}^{M}\eta\,h_m(\mathbf{x}),
+\end{equation}
+trong đó $h_m$ là cây thành phần và $\eta$ là hệ số học. Với phân loại nhị phân, đầu ra thô được chuyển qua sigmoid để có giá trị trong khoảng $[0,1]$. Số cây, độ sâu và lấy mẫu hàng/cột là các tham số cần ghi rõ khi tái lập kết quả.
+
+\subsection{MLP trên dữ liệu bảng}
+Mạng MLP trong dự án nhận vector sau tiền xử lý và đi qua hai lớp ẩn:
+\begin{equation}
+\mathbf{h}_1=\operatorname{ReLU}(W_1\mathbf{x}+\mathbf{b}_1),\quad
+\mathbf{h}_2=\operatorname{ReLU}(W_2\mathbf{h}_1+\mathbf{b}_2),\quad
+p=\sigma(W_3\mathbf{h}_2+b_3).
+\end{equation}
+Số phần tử ở hai lớp ẩn lần lượt là 48 và 24. Dropout được đặt sau lớp ẩn đầu; đầu ra là một logit. Hàm mất mát nhị phân được tính trực tiếp từ logit bằng \code{BCEWithLogitsLoss}, tránh phải tự ghép sigmoid và log trong bước tính loss.
+
+Việc có thêm MLP không bảo đảm kết quả sẽ tốt hơn mô hình cây. Dữ liệu bảng có thể phù hợp với cấu trúc phân hoạch của cây; ngược lại, bộ screening có tín hiệu yếu hơn có thể cho thứ hạng mô hình khác. Báo cáo vì vậy chọn mô hình bằng số đo validation riêng cho từng bộ đặc trưng.
+
+\section{Đánh giá dữ liệu mất cân bằng}
+Đặt $TP,FP,TN,FN$ là các phần tử của ma trận nhầm lẫn. Các chỉ số chính là:
+\begin{align}
+\operatorname{Precision}&=\frac{TP}{TP+FP},&
+\operatorname{Recall}&=\frac{TP}{TP+FN},\\
+F_1&=\frac{2\operatorname{Precision}\operatorname{Recall}}{\operatorname{Precision}+\operatorname{Recall}}.
+\end{align}
+Accuracy có thể cao khi mô hình chỉ ưu tiên lớp chiếm đa số. Trong dữ liệu sạch của dự án, tỷ lệ nhãn dương khoảng 8,82\%; một bộ phân loại luôn trả nhãn 0 đã có accuracy xấp xỉ 91,18\%. Điều đó giải thích vì sao accuracy không được chọn làm tiêu chí chính.
+
+PR-AUC trong mã được tính bằng \code{average_precision_score}, tức average precision (AP). Đây không phải phép tích phân hình thang bất kỳ của các điểm PR. Trong báo cáo, ký hiệu PR-AUC/AP được dùng nhất quán với hàm tính thực tế. ROC-AUC bổ sung thông tin về khả năng xếp hạng, còn F1, precision và recall phụ thuộc vào ngưỡng đã chọn.
+
+\section{Hiệu chỉnh xác suất và lựa chọn ngưỡng}
+Khả năng phân biệt tốt không đồng nghĩa xác suất đã phù hợp. Brier score đo sai số bình phương giữa xác suất và nhãn:
+\begin{equation}
+\operatorname{BS}=\frac{1}{N}\sum_{i=1}^{N}(p_i-y_i)^2.
+\end{equation}
+Giá trị thấp hơn là tốt hơn theo tiêu chí này. Reliability diagram so sánh xác suất dự đoán trung bình trong một nhóm với tỷ lệ nhãn dương quan sát được của nhóm đó.
+
+Project 01 dùng hiệu chỉnh sigmoid qua \code{CalibratedClassifierCV} và \code{FrozenEstimator} \cite{sklearncalibration}. Mô hình cơ sở đã được fit chỉ trên train; tập calibration dùng để học phép biến đổi xác suất. Một tập validation khác dùng để so sánh AP và chọn ngưỡng F1. Cách chia này tách hai quyết định vốn dễ bị gộp vào cùng một tập nhỏ.
+
+Hiệu chỉnh không phải một bước tự động làm tăng chất lượng trên mọi tập test. Brier thô và Brier sau hiệu chỉnh đều được lưu, kể cả khi kết quả sau hiệu chỉnh xấu hơn. Xác suất cũng chỉ được kiểm tra trên phân phối dữ liệu hiện có; không có bằng chứng rằng nó đã được hiệu chỉnh cho một quần thể lâm sàng bên ngoài.
+
+\section{Giải thích SHAP và phân tích what-if}
+SHAP mô tả dự đoán bằng các đóng góp cộng tính của đặc trưng \cite{shap}:
+\begin{equation}
+f(\mathbf{x})=\phi_0+\sum_{j=1}^{d}\phi_j.
+\end{equation}
+Trong dự án, \code{TreeExplainer} được áp dụng cho XGBoost thô. Vì thế giá trị SHAP nằm trên thang log-odds, không phải trực tiếp là phần trăm xác suất của bộ phân loại đã hiệu chỉnh. Biểu đồ cục bộ thể hiện những đặc trưng đóng góp lớn trong một hồ sơ; biểu đồ toàn cục tổng hợp trung bình trị tuyệt đối trên mẫu test đã chọn.
+
+What-if thay một số giá trị đầu vào trong khi giữ các giá trị khác rồi tính lại đầu ra. Chẳng hạn, thay BMI hiện tại bằng 25 cho phép quan sát độ nhạy của mô hình. Phép tính này không mô phỏng được toàn bộ thay đổi sinh lý, không kiểm soát các yếu tố gây nhiễu và không phải bằng chứng về hiệu quả điều trị.
+
+\section{Knowledge Graph, embedding và GraphRAG}
+Knowledge Graph có thể được mô tả bằng đồ thị $G=(V,E)$; một cạnh ngữ nghĩa liên kết chủ thể, quan hệ và đối tượng. Khác với lưu một câu trả lời không có nguồn, dự án gắn câu bằng chứng và URL với từng quan hệ. Nhờ vậy, kết quả truy xuất có thể đi ngược về dữ liệu được cung cấp.
+
+Embedding ánh xạ câu thành vector để so sánh ngữ nghĩa. Dự án dùng model MiniLM đa ngôn ngữ \cite{minilm}, đồng thời giữ TF-IDF từ và ký tự để tận dụng tín hiệu khớp tên, chỉ số và thuật ngữ. Các vector được chuẩn hóa để tích vô hướng tương ứng với độ tương đồng cosine.
+
+RAG đưa thông tin truy xuất vào ngữ cảnh sinh văn bản \cite{rag}. Trong Project 01, nhánh GraphRAG bổ sung entity linking và duyệt lân cận tối đa hai bước trước khi chọn bằng chứng. Đây là một cách kết hợp cấu trúc đồ thị vào truy xuất; hệ thống không triển khai quy trình gom cộng đồng và tóm tắt toàn cục của một số kiến trúc GraphRAG khác. Phạm vi thực hiện là các câu bằng chứng và quan hệ cục bộ của miền dữ liệu được khảo sát.
+
+\section{Agent, công cụ và kiểm soát luồng}
+Một agent dùng LLM có thể lựa chọn công cụ, nhận kết quả thực thi rồi tiếp tục xử lý. Tư tưởng kết hợp suy luận với hành động qua công cụ được thảo luận trong ReAct \cite{react}. Tuy nhiên, trong ứng dụng cần kiểm soát đầu ra, không nhất thiết mọi bước đều giao hoàn toàn cho model quyết định.
+
+Project 01 sử dụng kiến trúc lai: các vai trò có prompt và công cụ, nhưng các ràng buộc như miền dữ liệu, lựa chọn full/screening, tính xác suất và giới hạn số vòng được code kiểm soát. Sáu vai trò cùng sử dụng một backend LLM local, không có nghĩa dự án huấn luyện sáu model ngôn ngữ riêng.
+
+LangGraph biểu diễn trạng thái chung và cạnh điều kiện \cite{langgraph}. Điểm cần khảo sát là luồng có thật sự thay đổi theo hồ sơ thiếu, bằng chứng không đủ hoặc bản nháp bị bác hay không. Số vòng bị chặn để việc sửa lỗi không trở thành vòng lặp vô hạn. Các quy tắc kiểm tra tự động chỉ cung cấp một lớp kiểm soát cấu trúc; chúng không đủ để xác nhận tính đúng y khoa của toàn bộ phản hồi.

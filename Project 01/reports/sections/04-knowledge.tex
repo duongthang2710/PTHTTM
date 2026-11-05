@@ -1,0 +1,95 @@
+\chapter{Xây dựng Knowledge Graph và truy xuất bằng chứng}
+\section{Nguồn bằng chứng và phạm vi xử lý}
+Dữ liệu tri thức ban đầu gồm \code{evidence_records.jsonl} và \code{source_urls.csv}, nhập từ bài tham khảo. Mỗi record chứa tên thực thể đầu/cuối, loại thực thể, quan hệ, câu bằng chứng, tiêu đề mục và URL. Một số record có thêm thuộc tính ngưỡng như phép so sánh, cận và đơn vị.
+
+Nguồn URL thuộc 20 trang Nhà thuốc Long Châu \cite{longchau}. Tuy nhiên, dữ liệu nhập vào dự án là các record đã được trích xuất, không phải toàn văn HTML đã lưu của 20 trang. Do đó, lần dựng KG hiện tại kiểm tra cấu trúc của record và xây lại chỉ mục, nhưng không thể tự xác minh từng câu trích có còn đúng nguyên văn trong trang gốc hay không. Việc phân biệt hai mức kiểm tra này tránh nhận nhầm kết quả nhập dữ liệu thành kết quả tự thu thập và thẩm định.
+
+\begin{table}[htbp]\centering\caption{Các lớp dữ liệu của nhánh tri thức}\label{tab:knowledge_layers}
+\begin{tabularx}{\textwidth}{p{3.6cm}X}\toprule
+\textbf{Lớp} & \textbf{Vai trò trong Project 01}\\\midrule
+Raw records và URLs & Giữ dữ liệu đầu vào cùng manifest nguồn; không sửa trực tiếp.\\
+Evidence đã chuẩn hóa & Record được kiểm tra ontology, loại trùng và gắn định danh.\\
+Đồ thị thực thể & Lưu hướng quan hệ, loại thực thể và danh sách alias.\\
+Chỉ mục truy xuất & TF-IDF từ/ký tự và vector embedding của câu bằng chứng.\\
+Ngưỡng xét nghiệm & Tách các record có thuộc tính số để đối chiếu bằng code.\\
+Projection Neo4j & Biểu diễn đồ thị có bằng chứng và tạo index riêng của project.\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{Ontology và kiểm tra record}
+Ontology định nghĩa chín loại quan hệ ngữ nghĩa và miền loại thực thể của mỗi đầu. Ví dụ, một quan hệ \code{HAS_SYMPTOM} phải có đầu Disease và cuối Symptom. Cùng một từ không được coi là tương đương chỉ dựa vào cách viết nếu nó được gán các loại khác nhau.
+\input{latex-assets/tables/ontology}
+
+\codefile{src/diabetes_lab/knowledge/schema.py}
+\sourcecode{ontology_validation}
+
+Pydantic kiểm tra các trường và giới hạn độ dài chuỗi; hàm kiểm tra tiếp miền đầu/cuối, loại quan hệ và địa chỉ nguồn. Các điều kiện này phát hiện record sai hình thức hoặc sai ontology đã định nghĩa. Chúng chưa đủ để phát hiện một quan hệ hợp lệ về kiểu nhưng sai ý nghĩa, chẳng hạn gắn nhầm một bệnh làm nguyên nhân của bệnh khác.
+
+\section{Quy trình dựng lại đồ thị}
+\subsection{Loại trùng, định danh và chuẩn hóa tên}
+Pipeline đọc records, loại những record không qua kiểm tra và tạo khóa kết hợp từ nguồn, thực thể, quan hệ, câu bằng chứng và thuộc tính ngưỡng. Các record trùng hoàn toàn theo khóa được giữ một lần. Việc đưa thuộc tính ngưỡng vào khóa ngăn trường hợp hai record khác cận bị gộp chỉ vì cùng câu trích.
+
+Mỗi bằng chứng có ID bắt đầu bằng \code{EV}, phần còn lại lấy từ hash của nội dung khóa. ID được dùng nhất quán ở đồ thị, phản hồi và phép kiểm tra trích dẫn. Khóa thực thể kết hợp loại với tên đã chuẩn hóa không dấu. Một từ điển alias nhỏ xử lý các trường hợp đã quy định như ``tiểu đường'' và ``đái tháo đường''.
+
+Các cặp tên gần nhau được tìm bằng cosine trên TF-IDF ký tự, cùng loại và vượt mức 0,88. Danh sách này chỉ là đề xuất để duyệt, không phải kết quả đồng nhất thực thể. Hàm \code{apply_reviewed_merges} chỉ áp dụng các dòng được đánh dấu đồng ý, kiểm tra loại và chu trình gộp, đồng thời giữ snapshot trước gộp. Trong lần dựng báo cáo, chưa có quyết định chấm/gộp do con người được điền vào biểu mẫu.
+
+\subsection{Đồ thị có hướng và bằng chứng}
+Đồ thị cục bộ dùng \code{NetworkX.MultiDiGraph}. Hai thực thể có thể được nối bởi nhiều cạnh khi có nhiều quan hệ hoặc bằng chứng khác nhau. Record evidence giữ tên hiển thị, URL, nguồn gốc và thuộc tính số; cạnh graph giữ định danh để tra về record.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[box/.style={draw,rounded corners,align=center,text width=3.3cm,font=\small,minimum height=1.1cm},arr/.style={-{Stealth},thick}]
+\node[box] (h) {Thực thể chủ thể\\\code{Project01Entity}};
+\node[box,right=1.0cm of h] (e) {Bằng chứng\\\code{Project01Evidence}};
+\node[box,right=1.0cm of e] (t) {Thực thể đối tượng\\\code{Project01Entity}};
+\draw[arr] (h)--node[above,font=\scriptsize]{HEAD}(e);
+\draw[arr] (e)--node[above,font=\scriptsize]{TAIL}(t);
+\node[below=0.6cm of e,align=center,font=\small,text width=11.5cm] {Node bằng chứng chứa câu trích, URL và loại quan hệ.\\Mỗi quan hệ ngữ nghĩa được projection bằng hai cạnh cấu trúc.};
+\end{tikzpicture}\caption{Biểu diễn có node bằng chứng trong projection Neo4j}\label{fig:neo4j_model}\end{figure}
+
+Thiết kế Neo4j ở Hình~\ref{fig:neo4j_model} làm bằng chứng thành một đối tượng có thể tra cứu riêng. Do đó, số node/cạnh vật lý trong Neo4j không được đồng nhất với số thực thể/quan hệ ngữ nghĩa của \code{MultiDiGraph}. Báo cáo dùng 905 thực thể và 1.197 quan hệ/bằng chứng để mô tả lớp ngữ nghĩa, không gọi 905 là toàn bộ node vật lý của Neo4j.
+
+\section{Nhập tài liệu mới và trích xuất bằng LLM}
+Ngoài records có sẵn, module \path{knowledge/documents.py} hỗ trợ nhập HTML, PDF và văn bản local. Với HTML, chương trình bỏ các khối như script, style, điều hướng và footer, rồi đọc tiêu đề và các đoạn trong phần nội dung. Với PDF, nội dung được tách theo trang bằng pypdf. Văn bản được chia theo bước 900 ký tự với cửa sổ tối đa 1.100 ký tự, nên các cửa sổ có phần chồng lấp.
+
+Các mục có tiêu đề liều dùng/cách dùng/quá liều được bỏ qua trong bộ đọc HTML/text có cấu trúc tương ứng. Bước extraction gửi chunk tới LLM và yêu cầu danh sách bộ ba theo ontology. Một record trích mới chỉ được chấp nhận nếu câu evidence xuất hiện nguyên văn trong chunk và qua kiểm tra schema/ontology. URL của tài liệu local được lưu dưới dạng URI tệp để giữ nguồn.
+
+Chức năng này là đường mở rộng của bản triển khai. Thống kê KG trong báo cáo đến từ dữ liệu tham khảo đã nhập; không phải kết quả một lần crawl lại web hoặc một đợt LLM trích mới toàn bộ 20 trang. Bộ kiểm thử có kiểm tra parser và loại phần liều dùng; điều đó không thay thế đánh giá chất lượng extraction trên một corpus tài liệu mới.
+
+\section{Chỉ mục embedding và công thức truy xuất}
+Các câu bằng chứng được mã hóa bằng MiniLM đa ngôn ngữ, vector 384 chiều và chuẩn hóa. Bên cạnh đó, chỉ mục TF-IDF dùng n-gram từ 1--2 và n-gram ký tự trong từ 3--5. Cách kết hợp cho phép nhận diện cả thuật ngữ gần đúng và tín hiệu ngữ nghĩa, trong khi vẫn giữ một cổng từ khóa để giảm trường hợp chuỗi không liên quan được dense retrieval kéo về tài liệu bất kỳ.
+
+Đặt $s_w,s_c,s_d$ lần lượt là điểm từ, ký tự và tích vô hướng embedding chuẩn hóa. Khi có dense index, điểm cơ sở trong code là:
+\begin{equation}
+s_{\mathrm{base}}=0{,}6(0{,}6s_w+0{,}4s_c)+0{,}4\max(0,s_d).
+\end{equation}
+Trước bước dense, nếu điểm kết hợp lexical lớn nhất dưới 0,065 hoặc điểm từ lớn nhất dưới 0,02 thì trả tập rỗng. Đây là các tham số heuristic được cài đặt, chưa qua một thí nghiệm tối ưu ngưỡng truy xuất độc lập.
+
+Khi bật graph, hệ thống liên kết tối đa sáu thực thể theo tên/alias, ưu tiên tên khớp dài hơn. Đồ thị được duyệt tối đa hai tầng; nếu câu hỏi gợi một loại quan hệ như triệu chứng, biến chứng hoặc phòng ngừa thì lọc theo loại đó. Một bằng chứng được tìm thấy trên đường graph được cộng điểm:
+\begin{equation}
+s=s_{\mathrm{base}}+\frac{0{,}12}{\ell},\qquad \ell\in\{1,2\}.
+\end{equation}
+Ở đây $\ell$ là độ dài đường được lưu cho bằng chứng trong quá trình duyệt, không được diễn giải như khoảng cách ngắn nhất luôn được tối ưu. Frontier mở rộng được giới hạn để kiểm soát chi phí.
+
+\codefile{src/diabetes_lab/knowledge/search.py: search}
+\sourcecode{retrieval_score}
+
+Kết quả cuối được loại lặp câu bằng chứng, giới hạn tối đa ba câu trên một URL và bỏ một số ngữ cảnh thai kỳ khi truy vấn không đề cập tới thai. Mặc định công cụ tìm sáu evidence; Knowledge Agent có thể bổ sung kết quả công cụ và ngưỡng liên quan, sau đó giữ tối đa tám record. Các quy tắc đa dạng hóa không bảo đảm mọi câu đều phù hợp, nên tập truy xuất vẫn cần được xem và đánh giá.
+
+\section{Cầu nối đặc trưng và đối chiếu xét nghiệm}
+Tool \code{explain_feature} ánh xạ tên cột sang thuật ngữ tri thức, ví dụ \code{bmi} sang ``béo phì'' hoặc \code{HbA1c_level} sang ``HbA1c'', rồi thực hiện truy xuất. Đây là cầu nối bằng hàm ánh xạ trong code; bản này không khai báo thêm tám node Feature với cạnh \code{MAPS_TO} giống bài tham khảo.
+
+Các ngưỡng xét nghiệm được giữ với phép $>,\geq,<,\leq$ hoặc khoảng. Khi record có \code{max_exclusive}, cận trên của khoảng được xử lý mở. Glucose chỉ được so với ngưỡng lúc đói khi hồ sơ có context fasting và với ngưỡng bất kỳ khi context random. Nếu chưa biết thời điểm đo, hệ thống nêu giới hạn và không tự giả định là glucose đói hoặc xét nghiệm sau nghiệm pháp.
+
+HbA1c có thể được đối chiếu dù hồ sơ chưa đủ hai xét nghiệm để chạy full. Như vậy một cột xét nghiệm không được đưa vào model screening vẫn có thể hữu ích cho nhánh tri thức. Các record ngưỡng và điều kiện nguồn được hiển thị riêng; chương trình không biến việc đạt một điều kiện số thành chẩn đoán cá nhân.
+
+\section{Projection Neo4j và kiểm tra dữ liệu}
+Module Neo4j dùng nhãn riêng \code{Project01Entity}, \code{Project01Evidence} cùng các constraint ID. Bước publish dùng \code{MERGE}, không xóa các nhãn hay dữ liệu khác. Hai index văn bản/vector được tạo trên node bằng chứng. Đồ thị cục bộ phục vụ xếp hạng đường đi; công cụ lấy lân cận có thể đọc Neo4j khi cấu hình \code{GRAPH_STORE=neo4j}.
+
+\input{latex-assets/tables/kg_stats}
+\input{latex-assets/tables/kg_relations}
+Lần chạy đã kiểm tra kết nối Neo4j, số node thực thể/evidence và trạng thái ONLINE của bốn index gồm hai RANGE phục vụ constraint, một FULLTEXT và một VECTOR. Có 1.202 raw records; sau kiểm tra ontology và loại lặp còn 1.197. Bốn record bị validator loại và một record trùng bị bỏ. Đây là thống kê xử lý dữ liệu, không phải precision y khoa của graph.
+
+\FloatBarrier
+\section{Đánh giá precision và giới hạn của nguồn}
+Biểu mẫu \path{kg_precision_review.csv} chứa 50 mẫu được lấy có seed. Các cột \code{correct} và \code{reason} để người đánh giá điền; hàm tổng hợp chỉ tính precision trên những dòng được chấm 0/1. Khi chưa chấm, kết quả precision là chưa xác định. Do đó, báo cáo không sử dụng điểm 0,94 hoặc danh sách 48 quyết định gộp của bài tham khảo như kết quả của bản triển khai này.
+
+Ontology đúng không bảo đảm quan hệ đúng; câu trích có thể thiếu ngữ cảnh, source có thể thay đổi và bước trích máy ban đầu có thể phân loại sai. Việc đánh giá tiếp theo cần đối chiếu tài liệu gốc và người có chuyên môn, đặc biệt với các record ngưỡng, quan hệ thuốc và các thực thể có tên gần nhau.

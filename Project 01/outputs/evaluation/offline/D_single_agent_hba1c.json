@@ -1,0 +1,205 @@
+{
+  "scenario": {
+    "id": "hba1c",
+    "question": "HbA1c có ý nghĩa gì?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "answer": "[EVa46ffa901b] Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.\n\n[EV6cc4184788] Ở người khỏe mạnh, HbA1c thường dao động trong khoảng 4 - 6% tổng lượng hemoglobin.\n\n[EV8df0da335b] HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.\n\n[EVfed3a53be3] Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.\n\n[EVde3956def2] • HbA1C: HbA1C được hiểu là phần trăm Hemoglobin (Hb) có gắn đường.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EVa46ffa901b] Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.\n\n[EV6cc4184788] Ở người khỏe mạnh, HbA1c thường dao động trong khoảng 4 - 6% tổng lượng hemoglobin.\n\n[EV8df0da335b] HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.\n\n[EVfed3a53be3] Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.\n\n[EVde3956def2] • HbA1C: HbA1C được hiểu là phần trăm Hemoglobin (Hb) có gắn đường.",
+    "prediction": null,
+    "evidence": [
+      {
+        "id": "EVa46ffa901b",
+        "head": "Disease:ha duong huyet",
+        "tail": "Test:hba1c",
+        "head_name": "Hạ đường huyết",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.",
+        "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": "<",
+          "value": 4.0,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.50748,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:ha duong huyet",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EV6cc4184788",
+        "head": "Disease:hba1c binh thuong",
+        "tail": "Test:hba1c",
+        "head_name": "HbA1c bình thường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Ở người khỏe mạnh, HbA1c thường dao động trong khoảng 4 - 6% tổng lượng hemoglobin.",
+        "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": "range",
+          "value": 4.0,
+          "value_max": 6.0,
+          "unit": "%"
+        },
+        "score": 0.50113,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:hba1c binh thuong",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EV8df0da335b",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Tiểu đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.",
+        "title": "Đọc chỉ số HbA1c",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.4793,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EVfed3a53be3",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.",
+        "title": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.47605,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EVde3956def2",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "HbA1C",
+        "relation": "DIAGNOSED_BY",
+        "text": "• HbA1C: HbA1C được hiểu là phần trăm Hemoglobin (Hb) có gắn đường.",
+        "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường type 2",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.47192,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong tuyp 2",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EV174c7239df",
+        "head": "Disease:tien tieu duong",
+        "tail": "Test:hba1c",
+        "head_name": "Tiền tiểu đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "HbA1c từ 5.7% đến 6.4%: Được xem là tiền tiểu đường",
+        "title": "Đọc chỉ số HbA1c",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "score": 0.46721,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:tien tieu duong",
+          "Test:hba1c"
+        ]
+      }
+    ],
+    "profile": {},
+    "missing": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "smoking_history",
+      "bmi"
+    ],
+    "intent": "ask",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.038700500001141336
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "hba1c",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.038700500001141336,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

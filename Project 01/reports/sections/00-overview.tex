@@ -1,0 +1,18 @@
+\chapter*{Thông tin dự án}
+\addcontentsline{toc}{chapter}{Thông tin dự án}
+\noindent\textbf{Tên dự án:} Dương Diabetes Lab -- Project 01.\\
+\textbf{GitHub:} \url{https://github.com/duongthang2710/PTHTTM}.\\
+\textbf{Thư mục thực hiện:} \path{Project 01/}.\\
+\textbf{Thời điểm ghi nhận thực nghiệm:} ngày 05 tháng 11 năm 2026.
+
+Báo cáo trình bày việc xây dựng một hệ thống kết hợp hai nhánh xử lý: mô hình ML/DL khai thác dữ liệu bảng để phân loại nhãn \code{diabetes}, còn nhánh Knowledge Graph và GraphRAG truy xuất bằng chứng có nguồn. Các agent phối hợp qua trạng thái chung để tiếp nhận hồ sơ, gọi công cụ, tổng hợp bản nháp và kiểm tra trước khi trả kết quả.
+
+Phạm vi được thực hiện là Project 01 theo sơ đồ giảng viên trình bày trên lớp. Phần tiểu luận cuối kỳ không thuộc báo cáo này. Dự án dùng lại CSV và dữ liệu bằng chứng được cung cấp trong bài tham khảo của Phan Văn Khôi \cite{reference}; các module xử lý, quy trình huấn luyện, đồ thị, chỉ mục, giao diện và bộ đánh giá được xây dựng trong thư mục dự án mới. Nguồn và dấu kiểm tra SHA-256 được lưu để phân biệt dữ liệu tái sử dụng với kết quả thực nghiệm của bản triển khai hiện tại.
+
+Nội dung báo cáo được tổ chức theo tiến trình từ bài toán, cơ sở lý thuyết, ML/DL, tri thức, agent đến triển khai và đánh giá. Các phần lý thuyết đều được liên hệ với vị trí cài đặt và đầu ra đã lưu. Bảng số liệu được tạo từ các tệp trong \path{outputs/}, không lấy lại điểm số của bài tham khảo. Các hình phân bố dữ liệu, đường PR, calibration, SHAP và giao diện thuộc lần chạy của Project 01.
+
+\section*{Nguyên tắc diễn giải kết quả}
+Xác suất đầu ra phản ánh nhãn trong bộ dữ liệu, không phải xác suất một người sẽ mắc bệnh trong tương lai. Tương tự, một trích dẫn đúng định danh chỉ xác nhận nó nằm trong tập bằng chứng, chưa chứng minh toàn bộ phát biểu được nguồn hỗ trợ. Hệ thống được xây dựng để học tập và khảo sát kiến trúc; không thay thế chẩn đoán hoặc chỉ định của bác sĩ.
+
+Một kết quả quan trọng cần nêu ngay từ đầu là model ngôn ngữ local 0.5B còn hạn chế trong việc sinh câu trả lời đúng quy cách trích dẫn. Ở cấu hình đa agent đầy đủ, cả 24 tình huống của đợt đánh giá đều kết thúc bằng cơ chế quay về bằng chứng trích xuất sau kiểm duyệt. Báo cáo phân biệt rõ khả năng vận hành của hệ thống với chất lượng sinh ngôn ngữ của model, và không dùng tỷ lệ trích dẫn cao của bản cuối để suy ra model đã giải thích tốt.
+\clearpage

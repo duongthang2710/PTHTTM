@@ -1,0 +1,39 @@
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {1.1}{\ignorespaces Thành phần đề bài và vị trí cài đặt}}{4}{table.caption.6}%
+\contentsline {table}{\numberline {1.2}{\ignorespaces Môi trường và thư viện đã ghi nhận}}{4}{table.caption.7}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Các cột của CSV phân loại}}{9}{table.caption.8}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Tỷ lệ nhãn dương theo nhóm HbA1c trong dữ liệu sạch}}{10}{table.caption.11}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Vai trò của bốn phần dữ liệu sạch}}{11}{table.caption.12}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces Cấu hình các mô hình đã chạy}}{12}{table.caption.13}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces Kết quả tám cấu hình trên 14.422 mẫu test}}{14}{table.caption.14}%
+\contentsline {table}{\numberline {3.6}{\ignorespaces Ma trận nhầm lẫn của model được chọn cho từng bộ}}{14}{table.caption.16}%
+\contentsline {table}{\numberline {3.7}{\ignorespaces Brier trước và sau sigmoid calibration trên test}}{15}{table.caption.17}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Các lớp dữ liệu của nhánh tri thức}}{17}{table.caption.20}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Các quan hệ và ràng buộc kiểu thực thể}}{18}{table.caption.21}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Thống kê dựng lại Knowledge Graph}}{21}{table.caption.23}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces Số bằng chứng theo loại quan hệ}}{22}{table.caption.24}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Vai trò, đầu vào và đầu ra của các agent}}{23}{table.caption.25}%
+\contentsline {table}{\numberline {5.2}{\ignorespaces Các nhóm trường chính trong Case state}}{25}{table.caption.27}%
+\contentsline {table}{\numberline {5.3}{\ignorespaces Danh mục công cụ được đăng ký}}{26}{table.caption.28}%
+\contentsline {table}{\numberline {5.4}{\ignorespaces Ngân sách hữu hạn của các vòng xử lý}}{28}{table.caption.29}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {7.1}{\ignorespaces Nhóm tình huống được phân loại không trùng trong bộ 24 câu}}{36}{table.caption.33}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces Ý nghĩa và giới hạn của các chỉ số hệ thống}}{37}{table.caption.34}%
+\contentsline {table}{\numberline {7.3}{\ignorespaces Kết quả cấu trúc trên 24 tình huống -- offline}}{38}{table.caption.35}%
+\contentsline {table}{\numberline {7.4}{\ignorespaces Kết quả cấu trúc trên 24 tình huống -- Transformers local}}{39}{table.caption.36}%
+\contentsline {table}{\numberline {7.5}{\ignorespaces Chi phí ghi nhận ở lần tổng hợp có nhiều cache hit}}{41}{table.caption.38}%
+\contentsline {table}{\numberline {7.6}{\ignorespaces Một số hành động quan sát trong trace cấu hình A}}{41}{table.caption.39}%
+\contentsline {table}{\numberline {7.7}{\ignorespaces Các tình huống cấu hình A có intent lệch kỳ vọng}}{42}{table.caption.40}%
+\contentsline {table}{\numberline {7.8}{\ignorespaces Kết quả kiểm thử và kiểm tra artifact}}{43}{table.caption.41}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{\ignorespaces Các artifact chính dùng để kiểm tra số liệu báo cáo}}{47}{table.caption.42}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces Thứ tự đọc notebook và mục đích}}{48}{table.A.2}%
+\contentsline {table}{\numberline {A.3}{\ignorespaces Tệp raw được tái sử dụng và kích thước}}{48}{table.caption.43}%
+\contentsline {table}{\numberline {A.4}{\ignorespaces Model và revision đã tải xuống}}{48}{table.caption.44}%
+\addvspace {10\p@ }

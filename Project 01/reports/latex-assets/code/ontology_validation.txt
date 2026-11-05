@@ -1,0 +1,10 @@
+def validate_record(row):
+    t = Triple.model_validate(row)
+    if t.relation not in DOMAINS:
+        raise ValueError("unknown relation")
+    head, tail = DOMAINS[t.relation]
+    if t.head_type not in head or t.tail_type not in tail:
+        raise ValueError("ontology domain/range mismatch")
+    if not str(row.get("source_url", "")).startswith(("https://", "http://", "file:")):
+        raise ValueError("missing source")
+    return t

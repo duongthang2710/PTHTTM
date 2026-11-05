@@ -1,0 +1,335 @@
+{
+  "scenario": {
+    "id": "smoking",
+    "question": "Hút thuốc liên quan đến tiểu đường như thế nào?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "question": "Hút thuốc liên quan đến tiểu đường như thế nào?",
+    "form": {},
+    "history": {},
+    "intent": "ask",
+    "evidence": [
+      {
+        "id": "EVabe68d60cd",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:bien chung lien quan den tieu duong",
+        "head_name": "Tiểu đường",
+        "tail_name": "Biến chứng liên quan đến tiểu đường",
+        "relation": "HAS_COMPLICATION",
+        "text": "HbA1c > 7.0%: Cho thấy nguy cơ cao của các biến chứng liên quan đến tiểu đường",
+        "title": "Đọc chỉ số HbA1c",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.62559,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:bien chung lien quan den tieu duong"
+        ]
+      },
+      {
+        "id": "EV5b45cc242c",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:xo vua dong mach",
+        "head_name": "Bệnh tiểu đường",
+        "tail_name": "Xơ vữa động mạch",
+        "relation": "HAS_COMPLICATION",
+        "text": "Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch",
+        "title": "Bệnh tiểu đường khó kiểm soát hơn nếu hút thuốc lá",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/benh-tieu-duong-co-lien-quan-den-hut-thuoc-la-khong-50643.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.59697,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:xo vua dong mach"
+        ]
+      },
+      {
+        "id": "EV2362bcfa33",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:tang huyet ap",
+        "head_name": "Bệnh tiểu đường",
+        "tail_name": "Tăng huyết áp",
+        "relation": "HAS_COMPLICATION",
+        "text": "Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch , tăng huyết áp, bệnh thận mạn, bệnh lý mắt/bệnh lý thần kinh ngoại biên do đái tháo đường cũng như bệnh lý nhiễm trùng cao hơn so với người không hút thuốc lá.",
+        "title": "Bệnh tiểu đường khó kiểm soát hơn nếu hút thuốc lá",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/benh-tieu-duong-co-lien-quan-den-hut-thuoc-la-khong-50643.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.56494,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:tang huyet ap"
+        ]
+      },
+      {
+        "id": "EV03b6402150",
+        "head": "Disease:dai thao duong",
+        "tail": "RiskFactor:hut thuoc la",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Hút thuốc lá",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "• Hút thuốc lá;",
+        "title": "Một số yếu tố làm tăng nguy cơ mắc bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.55472,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "RiskFactor:hut thuoc la"
+        ]
+      },
+      {
+        "id": "EV7a9224435e",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:bien chung lien quan den benh tieu duong",
+        "head_name": "Tiểu đường",
+        "tail_name": "Biến chứng liên quan đến bệnh tiểu đường",
+        "relation": "HAS_COMPLICATION",
+        "text": "Một chỉ số đường huyết ổn định không chỉ giúp giảm thiểu các biến chứng liên quan đến bệnh tiểu đường",
+        "title": "Cách duy trì chỉ số đường huyết ổn định cho người tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.53916,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:bien chung lien quan den benh tieu duong"
+        ]
+      },
+      {
+        "id": "EVe4665ba6d2",
+        "head": "Disease:benh tim mach",
+        "tail": "RiskFactor:hut thuoc",
+        "head_name": "Bệnh tim mạch",
+        "tail_name": "Hút thuốc",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Nguy cơ mắc một số bệnh tim có thể tăng lên do hút thuốc",
+        "title": "Giới thiệu",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.51492,
+        "graph_path": [
+          "RiskFactor:hut thuoc",
+          "Disease:benh tim mach"
+        ]
+      }
+    ],
+    "thresholds": [],
+    "draft": "[EVabe68d60cd] HbA1c > 7.0%: Cho thấy nguy cơ cao của các biến chứng liên quan đến tiểu đường\n\n[EV5b45cc242c] Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch\n\n[EV2362bcfa33] Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch , tăng huyết áp, bệnh thận mạn, bệnh lý mắt/bệnh lý thần kinh ngoại biên do đái tháo đường cũng như bệnh lý nhiễm trùng cao hơn so với người không hút thuốc lá.\n\n[EV03b6402150] • Hút thuốc lá;\n\n[EV7a9224435e] Một chỉ số đường huyết ổn định không chỉ giúp giảm thiểu các biến chứng liên quan đến bệnh tiểu đường",
+    "raw_drafts": [
+      "[EVabe68d60cd] HbA1c > 7.0%: Cho thấy nguy cơ cao của các biến chứng liên quan đến tiểu đường\n\n[EV5b45cc242c] Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch\n\n[EV2362bcfa33] Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch , tăng huyết áp, bệnh thận mạn, bệnh lý mắt/bệnh lý thần kinh ngoại biên do đái tháo đường cũng như bệnh lý nhiễm trùng cao hơn so với người không hút thuốc lá.\n\n[EV03b6402150] • Hút thuốc lá;\n\n[EV7a9224435e] Một chỉ số đường huyết ổn định không chỉ giúp giảm thiểu các biến chứng liên quan đến bệnh tiểu đường"
+    ],
+    "warnings": [],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "ask",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "graph_rag",
+        "detail": {
+          "evidence": 6,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      }
+    ],
+    "rounds": 1,
+    "searches": 1,
+    "answer": "[EVabe68d60cd] HbA1c > 7.0%: Cho thấy nguy cơ cao của các biến chứng liên quan đến tiểu đường\n\n[EV5b45cc242c] Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch\n\n[EV2362bcfa33] Người hút thuốc lá còn có nguy cơ bị các biến chứng của bệnh đái tháo đường như xơ vữa động mạch , tăng huyết áp, bệnh thận mạn, bệnh lý mắt/bệnh lý thần kinh ngoại biên do đái tháo đường cũng như bệnh lý nhiễm trùng cao hơn so với người không hút thuốc lá.\n\n[EV03b6402150] • Hút thuốc lá;\n\n[EV7a9224435e] Một chỉ số đường huyết ổn định không chỉ giúp giảm thiểu các biến chứng liên quan đến bệnh tiểu đường\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.06234029999905033,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "backend": "offline",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "RiskFactor:hut thuoc",
+          "name": "Hút thuốc",
+          "type": "RiskFactor",
+          "aliases": [
+            "Hút thuốc"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:benh tim mach",
+          "name": "Bệnh tim mạch",
+          "type": "Disease",
+          "aliases": [
+            "Bệnh tim mạch"
+          ]
+        },
+        {
+          "id": "Disease:xo vua dong mach",
+          "name": "Xơ vữa động mạch",
+          "type": "Disease",
+          "aliases": [
+            "Xơ vữa động mạch"
+          ]
+        },
+        {
+          "id": "RiskFactor:hut thuoc la",
+          "name": "Hút thuốc lá",
+          "type": "RiskFactor",
+          "aliases": [
+            "Hút thuốc lá"
+          ]
+        },
+        {
+          "id": "Disease:tang huyet ap",
+          "name": "Tăng huyết áp",
+          "type": "Disease",
+          "aliases": [
+            "Tăng huyết áp"
+          ]
+        },
+        {
+          "id": "Disease:bien chung lien quan den benh tieu duong",
+          "name": "Biến chứng liên quan đến bệnh tiểu đường",
+          "type": "Disease",
+          "aliases": [
+            "Biến chứng liên quan đến bệnh tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:bien chung lien quan den tieu duong",
+          "name": "Biến chứng liên quan đến tiểu đường",
+          "type": "Disease",
+          "aliases": [
+            "Biến chứng liên quan đến tiểu đường"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:dai thao duong",
+          "target": "RiskFactor:hut thuoc la",
+          "label": "HAS_RISK_FACTOR",
+          "id": "EV03b6402150"
+        },
+        {
+          "source": "Disease:benh tim mach",
+          "target": "RiskFactor:hut thuoc",
+          "label": "HAS_RISK_FACTOR",
+          "id": "EVe4665ba6d2"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:bien chung lien quan den tieu duong",
+          "label": "HAS_COMPLICATION",
+          "id": "EVabe68d60cd"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:bien chung lien quan den benh tieu duong",
+          "label": "HAS_COMPLICATION",
+          "id": "EV7a9224435e"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:xo vua dong mach",
+          "label": "HAS_COMPLICATION",
+          "id": "EV5b45cc242c"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:tang huyet ap",
+          "label": "HAS_COMPLICATION",
+          "id": "EV2362bcfa33"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "B_without_critic",
+    "case": "smoking",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.06234029999905033,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

@@ -1,0 +1,9 @@
+01. Supervisor: route
+02. Intake: collect
+03. Risk: predict_explain_whatif
+04. Knowledge: graph_rag
+05. Advisor: compose
+06. Critic: revise
+07. Advisor: compose
+08. Critic: extractive_fallback
+09. Finalize: publish

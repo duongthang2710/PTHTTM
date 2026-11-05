@@ -1,0 +1,174 @@
+{
+  "scenario": {
+    "id": "both",
+    "question": "Đánh giá và giải thích các chỉ số xét nghiệm",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.8,
+      "blood_glucose_level": 125
+    },
+    "expected": {
+      "intent": "both",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "answer": "[EV535d28f82c] xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường\n\n[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV602ea07424] xét nghiệm đường huyết ở thời điểm bất kỳ\n\n[EV69cc1c5deb] Nhờ đó, xét nghiệm này đóng vai trò quan trọng trong chẩn đoán và quản lý bệnh tiểu đường.\n\n[EV8cf5912e05] Chỉ số đường huyết tiền tiểu đường sẽ được đo bằng xét nghiệm đường huyết lúc đói.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EV535d28f82c] xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường\n\n[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV602ea07424] xét nghiệm đường huyết ở thời điểm bất kỳ\n\n[EV69cc1c5deb] Nhờ đó, xét nghiệm này đóng vai trò quan trọng trong chẩn đoán và quản lý bệnh tiểu đường.\n\n[EV8cf5912e05] Chỉ số đường huyết tiền tiểu đường sẽ được đo bằng xét nghiệm đường huyết lúc đói.",
+    "prediction": {
+      "probability": 0.9981586319444029,
+      "label": 1,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "evidence": [
+      {
+        "id": "EV535d28f82c",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm này thường được sử dụng để chẩn đoán đái tháo đường",
+        "title": "Xét nghiệm HbA1c là gì?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.34061,
+        "graph_path": []
+      },
+      {
+        "id": "EVe39ee3b807",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.",
+        "title": "Xét nghiệm HbA1c ở đâu an toàn, uy tín?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.33479,
+        "graph_path": []
+      },
+      {
+        "id": "EV602ea07424",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem duong huyet o thoi diem bat ky",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm đường huyết ở thời điểm bất kỳ",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm đường huyết ở thời điểm bất kỳ",
+        "title": "Làm thế nào để chẩn đoán tiểu đường tuýp 1?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.32156,
+        "graph_path": []
+      },
+      {
+        "id": "EV69cc1c5deb",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Nhờ đó, xét nghiệm này đóng vai trò quan trọng trong chẩn đoán và quản lý bệnh tiểu đường.",
+        "title": "Giới thiệu",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.32106,
+        "graph_path": []
+      },
+      {
+        "id": "EV8cf5912e05",
+        "head": "Disease:tien tieu duong",
+        "tail": "Test:duong huyet luc doi",
+        "head_name": "Tiền tiểu đường",
+        "tail_name": "Đường huyết lúc đói",
+        "relation": "DIAGNOSED_BY",
+        "text": "Chỉ số đường huyết tiền tiểu đường sẽ được đo bằng xét nghiệm đường huyết lúc đói.",
+        "title": "Chỉ số đường huyết tiền tiểu đường trong xét nghiệm đường huyết lúc đói (FPG)",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.31068,
+        "graph_path": []
+      },
+      {
+        "id": "EV0e7e7ab53c",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "xét nghiệm HbA1c",
+        "title": "Làm thế nào để chẩn đoán tiểu đường tuýp 1?",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.3021,
+        "graph_path": []
+      }
+    ],
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 6.8,
+      "blood_glucose_level": 125.0
+    },
+    "missing": [],
+    "intent": "both",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.04773809999824152
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "both",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.04773809999824152,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

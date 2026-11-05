@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "duong-diabetes-lab"
+version = "2.0.0"
+description = "Project 01: calibrated ML/DL, evidence graphs, and collaborating tool-using agents"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2,<3", "pandas>=2.2,<3", "scikit-learn>=1.7,<1.8",
+  "xgboost>=3,<4", "torch>=2.6,<3", "shap>=0.50,<0.55",
+  "matplotlib>=3.9", "networkx>=3.4", "langgraph>=1.0,<2",
+  "neo4j>=6,<7", "sentence-transformers>=5,<7", "transformers>=5,<6",
+  "beautifulsoup4>=4.12", "pypdf>=5", "flask>=3", "python-dotenv>=1",
+  "nbformat>=5", "nbclient>=0.10", "pytest>=8", "pydantic>=2,<3", "joblib>=1.4"
+]
+[project.optional-dependencies]
+dev = ["playwright>=1.50", "ipykernel>=6", "jupyterlab>=4"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: requires built artifacts", "live: requires downloaded neural model"]

@@ -1,0 +1,62 @@
+\chapter{Giới thiệu bài toán và thiết kế tổng thể}
+\section{Bối cảnh xây dựng hệ thống}
+Một hệ thống thông minh làm việc với dữ liệu bảng thường được đánh giá qua nhãn hoặc xác suất dự đoán. Tuy nhiên, khi chuyển kết quả đó thành lời giải thích cho người dùng, cần biết mô hình đã học từ loại dữ liệu nào, bằng chứng nào liên quan và điều gì nằm ngoài khả năng kết luận của chương trình. Việc trả một con số rồi ghép thêm văn bản chung không giải quyết được yêu cầu truy vết nguồn.
+
+Project 01 xem xét vấn đề này trong miền dữ liệu tiểu đường. Đầu vào có thể là một câu hỏi kiến thức hoặc hồ sơ gồm tuổi, giới tính, BMI, tiền sử bệnh, hút thuốc và các xét nghiệm. Đầu ra cần tách bạch ba lớp thông tin: kết quả phân loại do mô hình tính, nội dung bằng chứng đã truy xuất và các giới hạn khi diễn giải. Hai nhánh dữ liệu và tri thức vì vậy có vai trò bổ sung, nhưng không được dùng để tự động xác nhận chẩn đoán cá nhân.
+
+Bài tham khảo \cite{reference} gợi ý tổ chức hệ thống theo các vai trò chuyên trách và đánh giá bằng cách bỏ lần lượt một thành phần. Bản triển khai này kế thừa hướng tiếp cận đó ở mức thiết kế chức năng, đồng thời lựa chọn cấu trúc thư mục, giao diện và cách lưu đồ thị phù hợp với môi trường Windows đang sử dụng.
+
+\section{Mục tiêu và yêu cầu chức năng}
+Các mục tiêu chính gồm:
+\begin{enumerate}
+\item Tổ chức được quy trình phân tích dữ liệu, huấn luyện và đánh giá bốn mô hình ML/DL trên hai bộ đặc trưng.
+\item Tách dữ liệu hiệu chỉnh xác suất khỏi dữ liệu chọn mô hình và ngưỡng, đồng thời giữ tập test cho đánh giá.
+\item Xây dựng lại Knowledge Graph từ bằng chứng có nguồn, hỗ trợ cả lưu cục bộ và projection sang Neo4j.
+\item Kết hợp truy xuất từ khóa, embedding và lân cận đồ thị; trả lại câu bằng chứng, URL và đường đi liên quan.
+\item Điều phối các agent có công cụ và vòng phản hồi hữu hạn, kiểm tra hồ sơ trước khi dự đoán.
+\item Cung cấp giao diện thể hiện phản hồi, SHAP, what-if, đồ thị con, bằng chứng và vết thực hiện.
+\item Đánh giá bốn cấu hình trên cùng bộ tình huống, lưu cả bản nháp bị loại và các trường hợp fallback.
+\end{enumerate}
+
+\section{Ánh xạ yêu cầu trên bảng vào hệ thống}
+Sơ đồ tổng thể ở Hình~\ref{fig:architecture} giữ đúng hai nhánh của đề bài. Nhánh trên chuyển dữ liệu CSV thành dự đoán; nhánh dưới chuyển dữ liệu bằng chứng thành tập tri thức có thể truy xuất. Điểm hợp nhất là trạng thái chung của hệ agent, chứ không phải thao tác nối trực tiếp hai chuỗi văn bản.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[box/.style={draw,rounded corners,align=center,font=\small,minimum height=1.05cm,text width=3.0cm},arr/.style={-{Stealth},thick}]
+\node[box] (db) {Dữ liệu CSV\\100.000 dòng};
+\node[box,right=1cm of db] (ml) {ML/DL\\full và screening};
+\node[box,right=1cm of ml] (pr) {Dự đoán\\SHAP và what-if};
+\node[box,below=1.2cm of db] (source) {Bằng chứng có URL\\20 nguồn Long Châu};
+\node[box,right=1cm of source] (kg) {Knowledge Graph\\và chỉ mục truy xuất};
+\node[box,right=1cm of kg] (rag) {GraphRAG\\và đối chiếu ngưỡng};
+\node[box,below=1.3cm of kg,text width=5.1cm] (ag) {Sáu vai trò agent trên LangGraph\\kiểm tra hồ sơ, công cụ, bản nháp};
+\node[box,below=0.7cm of ag,text width=5.1cm] (ans) {Phản hồi + nguồn + cảnh báo\\giao diện và vết thực hiện};
+\draw[arr] (db)--(ml);\draw[arr] (ml)--(pr);\draw[arr] (source)--(kg);\draw[arr] (kg)--(rag);
+\draw[arr] (pr.east)--++(0.4,0)|-(ag.east);\draw[arr] (rag.south)|-(ag.east);
+\draw[arr] (ag)--(ans);
+\end{tikzpicture}\caption{Kiến trúc hai nhánh dữ liệu và tri thức của Project 01}\label{fig:architecture}\end{figure}
+
+\begin{table}[htbp]\centering\caption{Thành phần đề bài và vị trí cài đặt}\label{tab:mapping}
+\begin{tabularx}{\textwidth}{p{2.5cm}Xp{4.7cm}}\toprule
+\textbf{Thành phần} & \textbf{Cách thực hiện} & \textbf{Thư mục/module}\\\midrule
+DB & CSV nguyên bản, manifest nguồn, loại trùng. & \path{data/raw/}, \path{provenance.py}\\
+ML/DL & Tiền xử lý, huấn luyện, calibration, lựa chọn. & \path{learning/}\\
+Prediction & Xác suất, nhãn, ngưỡng, SHAP và độ nhạy. & \path{learning/predict.py}\\
+KB & Ontology, thực thể, quan hệ, câu bằng chứng. & \path{knowledge/pipeline.py}\\
+RAG & Xếp hạng văn bản và mở rộng bằng graph. & \path{knowledge/search.py}\\
+Agent & Trạng thái, định tuyến, công cụ, kiểm duyệt. & \path{agents/}\\
+Ứng dụng & Giao diện và API truyền trạng thái. & \path{interface/}, \path{apps/web/}\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{Phạm vi tái sử dụng và phần xây dựng mới}
+Ba tệp được nhập từ thư mục tham khảo: CSV phân loại, records bằng chứng và danh sách URL. Việc tái sử dụng này giúp tập trung vào triển khai hệ thống và thực nghiệm trên cùng miền dữ liệu. Tuy nhiên, kết quả nhập không đồng nghĩa đã tự thu thập lại nội dung 20 trang hoặc đã kiểm tra lâm sàng các quan hệ.
+
+Các thành phần được xây dựng trong Project 01 gồm pipeline tiền xử lý và chia dữ liệu, bốn mô hình ML/DL, hiệu chỉnh sigmoid, lựa chọn mô hình/ngưỡng, chỉ mục embedding, đồ thị cục bộ và Neo4j, cơ chế gọi công cụ, workflow agent, giao diện Flask, notebook và đánh giá. Các mô hình, đồ thị và kết quả có sẵn của người tham khảo không được dùng làm artifact thực nghiệm của bản mới.
+
+So với bài tham khảo, bản này giữ nhóm chức năng chính nhưng có một số lựa chọn khác: MLP 48--24, embedding MiniLM đa ngôn ngữ, LLM Qwen 0.5B trên CPU, cấu trúc quan hệ có node bằng chứng ở Neo4j và giao diện web riêng. Những khác biệt đó phải được tính đến khi đọc số liệu; không thể suy ra kết quả tương đương chỉ vì cùng tên các agent.
+
+\section{Môi trường thực nghiệm và tổ chức mã nguồn}
+\input{latex-assets/tables/environment}
+Thực nghiệm chạy trên Windows 11, Python 3.13.5 và PyTorch CPU. Artifact không xác nhận cấu hình CPU/RAM hoặc kết quả đo GPU. Model và revision được ghi trong manifest; suy luận dùng tệp đã tải về máy.
+
+Mã nguồn được chia theo chức năng trong \path{src/diabetes_lab/}, đi kèm sáu notebook thực nghiệm. Phụ lục~\ref{app:reproduce} trình bày cấu trúc thư mục và lệnh tái tạo.

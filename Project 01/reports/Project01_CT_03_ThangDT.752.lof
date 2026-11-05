@@ -1,0 +1,22 @@
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {1.1}{\ignorespaces Kiến trúc hai nhánh dữ liệu và tri thức của Project 01}}{3}{figure.caption.5}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Phân bố các đặc trưng số theo nhãn trong dữ liệu sạch}}{10}{figure.caption.9}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Ma trận tương quan của các cột số}}{11}{figure.caption.10}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Đường Precision--Recall trên cùng tập test cho từng bộ đặc trưng}}{14}{figure.caption.15}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Reliability diagram của các mô hình sau sigmoid calibration}}{15}{figure.caption.18}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Độ lớn SHAP trung bình trên 200 mẫu test được lấy với seed cố định}}{16}{figure.caption.19}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Biểu diễn có node bằng chứng trong projection Neo4j}}{19}{figure.caption.22}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Các nhánh chính của đồ thị agent; cấu hình bỏ Critic đi từ Advisor tới Finalize}}{24}{figure.caption.26}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Bàn phân tích và phản hồi trong lượt kiểm tra giao diện offline}}{31}{figure.caption.30}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces Tab mô hình với xác suất, SHAP XGBoost và phân tích độ nhạy}}{32}{figure.caption.31}%
+\contentsline {figure}{\numberline {6.3}{\ignorespaces Đồ thị con và các điều kiện xét nghiệm được truy xuất trong lượt demo}}{33}{figure.caption.32}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {7.1}{\ignorespaces Một số metric cấu trúc của bốn cấu hình trên backend Transformers}}{39}{figure.caption.37}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }

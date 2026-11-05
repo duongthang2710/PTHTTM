@@ -1,0 +1,23 @@
+model = Pipeline(
+    [("preprocess", preprocessor(features)), ("classifier", estimator)]
+)
+model.fit(
+    df.iloc[parts["train"]][features], df.iloc[parts["train"]].diabetes
+)
+calibrated = CalibratedClassifierCV(
+    FrozenEstimator(model), method="sigmoid"
+)
+calibrated.fit(
+    df.iloc[parts["calibration"]][features],
+    df.iloc[parts["calibration"]].diabetes,
+)
+p = calibrated.predict_proba(df.iloc[parts["validation"]][features])[:, 1]
+t = float(
+    max(
+        np.linspace(0.02, 0.7, 137),
+        key=lambda t: f1_score(
+            df.iloc[parts["validation"]].diabetes, p >= t
+        ),
+    )
+)
+val = score(df.iloc[parts["validation"]].diabetes, p, t)

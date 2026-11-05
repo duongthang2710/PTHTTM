@@ -1,0 +1,91 @@
+\contentsline {chapter}{Thông tin dự án}{1}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}Giới thiệu bài toán và thiết kế tổng thể}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Bối cảnh xây dựng hệ thống}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Mục tiêu và yêu cầu chức năng}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Ánh xạ yêu cầu trên bảng vào hệ thống}{3}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Phạm vi tái sử dụng và phần xây dựng mới}{3}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Môi trường thực nghiệm và tổ chức mã nguồn}{4}{section.1.5}%
+\contentsline {chapter}{\numberline {2}Cơ sở lý thuyết}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Bài toán phân loại và ý nghĩa xác suất}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Các mô hình dùng trong thực nghiệm}{5}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Logistic Regression}{5}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Random Forest và XGBoost}{6}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}MLP trên dữ liệu bảng}{6}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}Đánh giá dữ liệu mất cân bằng}{6}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Hiệu chỉnh xác suất và lựa chọn ngưỡng}{7}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Giải thích SHAP và phân tích what-if}{7}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Knowledge Graph, embedding và GraphRAG}{8}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Agent, công cụ và kiểm soát luồng}{8}{section.2.7}%
+\contentsline {chapter}{\numberline {3}Dữ liệu và mô hình ML/DL}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Nguồn dữ liệu và kiểm tra ban đầu}{9}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Khảo sát phân bố và mối liên hệ với nhãn}{10}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Chia dữ liệu và hai bộ đặc trưng}{11}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Tiền xử lý và cấu hình mô hình}{12}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Pipeline dữ liệu}{12}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Cài đặt MLP và dừng sớm}{12}{subsection.3.4.2}%
+\contentsline {section}{\numberline {3.5}Hiệu chỉnh, lựa chọn và lưu artifact}{13}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Kết quả mô hình trên tập test}{14}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Phân tích calibration và SHAP}{15}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Xây dựng Knowledge Graph và truy xuất bằng chứng}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Nguồn bằng chứng và phạm vi xử lý}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Ontology và kiểm tra record}{17}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Quy trình dựng lại đồ thị}{18}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Loại trùng, định danh và chuẩn hóa tên}{18}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Đồ thị có hướng và bằng chứng}{19}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}Nhập tài liệu mới và trích xuất bằng LLM}{19}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Chỉ mục embedding và công thức truy xuất}{20}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Cầu nối đặc trưng và đối chiếu xét nghiệm}{21}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Projection Neo4j và kiểm tra dữ liệu}{21}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Đánh giá precision và giới hạn của nguồn}{22}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Hệ agent và cơ chế kiểm duyệt}{23}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Phân công vai trò và mức độ tự chủ}{23}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Đồ thị trạng thái và các nhánh điều kiện}{24}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Trạng thái chung và vết thực hiện}{25}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Supervisor và Intake}{26}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Risk và bộ công cụ ML}{26}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Gọi LLM có cấu trúc và thực thi công cụ}{27}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Advisor, Critic và cơ chế fallback}{28}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Bộ nhớ phiên và giới hạn hội thoại}{29}{section.5.8}%
+\contentsline {chapter}{\numberline {6}Giao diện, triển khai và khả năng tái lập}{30}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Tổ chức ứng dụng và điểm chạy chung}{30}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Các trạng thái trên giao diện}{30}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Nhập hồ sơ và phản hồi}{30}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Mô hình, SHAP và what-if}{31}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Đồ thị con và bảng xét nghiệm}{32}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}Bằng chứng, JSON và bố cục điện thoại}{34}{subsection.6.2.4}%
+\contentsline {section}{\numberline {6.3}Truyền tiến trình và sinh chữ từng phần}{34}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Cài đặt và tái tạo các artifact}{34}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Chạy Neo4j và backend ngôn ngữ}{35}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Cache, ghi nhận nguồn và triển khai local}{35}{section.6.6}%
+\contentsline {chapter}{\numberline {7}Thiết kế đánh giá và phân tích kết quả}{36}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Câu hỏi thực nghiệm}{36}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Bộ 24 tình huống và bốn cấu hình}{36}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Định nghĩa các chỉ số tự động}{37}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Kết quả chạy offline}{38}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Kết quả với LLM local}{38}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Tác động của Critic và tỷ lệ fallback}{40}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}GraphRAG so với bỏ graph expansion}{40}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}Một agent và vấn đề số liệu}{40}{subsection.7.5.3}%
+\contentsline {section}{\numberline {7.6}Chi phí và ảnh hưởng của cache}{41}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Đường đi thực tế và các lỗi định tuyến}{41}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Tình huống mâu thuẫn giữa model và tri thức}{42}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Kiểm thử, kiểm tra giao diện và tính tái lập}{43}{section.7.9}%
+\contentsline {chapter}{\numberline {8}Kết luận và hướng phát triển}{44}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Kết quả thực hiện}{44}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Những giới hạn rút ra từ thực nghiệm}{44}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Dữ liệu và khả năng áp dụng model}{44}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}Chất lượng kho bằng chứng}{45}{subsection.8.2.2}%
+\contentsline {subsection}{\numberline {8.2.3}LLM, fallback và cách đọc metric}{45}{subsection.8.2.3}%
+\contentsline {section}{\numberline {8.3}Hướng phát triển có thể kiểm chứng}{45}{section.8.3}%
+\contentsline {chapter}{\numberline {A}Hướng dẫn tái tạo và danh mục artifact}{46}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Thứ tự thực hiện từ thư mục dự án}{46}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Sơ đồ thư mục}{47}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Các notebook đã thực thi}{47}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Nguồn dữ liệu và model tải xuống}{48}{section.A.4}%
+\contentsline {chapter}{\numberline {B}Một số đoạn mã phục vụ đối chiếu}{49}{appendix.B}%
+\contentsline {section}{\numberline {B.1}Dự đoán và chọn full/screening}{49}{section.B.1}%
+\contentsline {section}{\numberline {B.2}Early stopping và lưu trọng số MLP}{49}{section.B.2}%
+\contentsline {section}{\numberline {B.3}Kiểm tra ngưỡng theo context}{50}{section.B.3}%
+\contentsline {section}{\numberline {B.4}Định nghĩa metric của hệ thống}{51}{section.B.4}%
+\contentsline {section}{\numberline {B.5}Đối chiếu trace của tình huống minh họa}{52}{section.B.5}%
+\contentsline {chapter}{Tài liệu tham khảo}{53}{appendix*.45}%

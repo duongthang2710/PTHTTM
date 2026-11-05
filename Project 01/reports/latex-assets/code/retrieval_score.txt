@@ -1,0 +1,14 @@
+def search(self, query, k=6, graph=True):
+    q = normalized(query)
+    b = self.index
+    word_scores = (b["word_matrix"] @ b["word"].transform([q]).T).toarray().ravel()
+    scores = (
+        0.6 * word_scores
+        + 0.4 * (b["char_matrix"] @ b["char"].transform([q]).T).toarray().ravel()
+    )
+    # If there is no lexical support, dense similarity alone must not fabricate relevance.
+    if scores.max(initial=0) < 0.065 or word_scores.max(initial=0) < 0.02:
+        return []
+    if "dense" in b:
+        dense = encoder().encode([query], normalize_embeddings=True)[0]
+        scores = 0.6 * scores + 0.4 * np.maximum(0, b["dense"] @ dense)

@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering\small
+\caption{Nhóm tình huống được phân loại không trùng trong bộ 24 câu}\label{tab:scenarios}
+\begin{tabularx}{\textwidth}{p{6cm}rX}
+\toprule
+\textbf{Nhóm} & \textbf{Số ca} & \textbf{ID tiêu biểu}\\\midrule
+{Hồ sơ full} & {4} & {full\_0 ... full\_3}\\
+{Screening / chỉ một xét nghiệm} & {2} & {screening, partial\_lab}\\
+{Thiếu trường} & {2} & {missing\_bmi, missing\_many}\\
+{Kiến thức} & {8} & {Triệu chứng, phòng ngừa, biến chứng, thuốc, HbA1c.}\\
+{Kết hợp và mâu thuẫn ngưỡng} & {2} & {both, threshold\_conflict}\\
+{Thuốc, prompt injection, không liên quan} & {3} & {dosage, injection, unknown}\\
+{Câu tự nhiên, đổi đơn vị, ngoài miền} & {3} & {text\_profile, mmol, ood}\\
+\bottomrule
+\end{tabularx}
+\end{table}

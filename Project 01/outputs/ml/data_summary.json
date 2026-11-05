@@ -1,0 +1,30 @@
+{
+  "raw": 100000,
+  "duplicates": 3854,
+  "clean": 96146,
+  "positive_rate": 0.08821999875189815,
+  "missing": {
+    "gender": 0,
+    "age": 0,
+    "hypertension": 0,
+    "heart_disease": 0,
+    "smoking_history": 0,
+    "bmi": 0,
+    "HbA1c_level": 0,
+    "blood_glucose_level": 0,
+    "diabetes": 0
+  },
+  "genders": {
+    "Female": 56161,
+    "Male": 39967,
+    "Other": 18
+  },
+  "seed": 752,
+  "split": {
+    "train": 67302,
+    "calibration": 7211,
+    "validation": 7211,
+    "test": 14422
+  },
+  "selection": "Calibrate on calibration split; choose model and F1 threshold on validation; report test once"
+}

@@ -1,0 +1,27 @@
+{
+  "imported_at": "2026-11-05T09:56:14.442932+00:00",
+  "reference_author": "Phan Văn Khôi, B23DCCN447",
+  "reuse": "data only; code, models, graphs, metrics and evaluation outputs are independently rebuilt",
+  "catalog_url": "https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset",
+  "license_status": "Original CSV provenance and redistribution license not independently verified",
+  "files": [
+    {
+      "source": "D:\\Code\\PTHTTM\\Reference\\PTHTTM\\src\\Project\\data\\diabetes_prediction_dataset.csv",
+      "path": "data\\raw\\diabetes.csv",
+      "bytes": 3910357,
+      "sha256": "e1f73d38a362c02eef4a0ed095e50ade00909bd48cefed98e1be5b62cbdb9da0"
+    },
+    {
+      "source": "D:\\Code\\PTHTTM\\Reference\\PTHTTM\\src\\Project\\kb\\processed\\records.jsonl",
+      "path": "data\\raw\\evidence_records.jsonl",
+      "bytes": 748068,
+      "sha256": "a5c668c4a9bb94e2a06b194adc5eb840a9d00ec857435830555953e2546435d6"
+    },
+    {
+      "source": "D:\\Code\\PTHTTM\\Reference\\PTHTTM\\src\\Project\\kb\\seed_urls.csv",
+      "path": "data\\raw\\source_urls.csv",
+      "bytes": 2313,
+      "sha256": "253b982ea3e6aefcf90d8e8d2bbb4a9d36e826b21db0cb3c887a2664ea34d65b"
+    }
+  ]
+}

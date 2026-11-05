@@ -1,0 +1,387 @@
+{
+  "scenario": {
+    "id": "prevention",
+    "question": "Có những cách phòng ngừa đái tháo đường nào?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "question": "Có những cách phòng ngừa đái tháo đường nào?",
+    "form": {},
+    "history": {},
+    "intent": "ask",
+    "evidence": [
+      {
+        "id": "EV290777709c",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:chat beo lanh manh",
+        "head_name": "Tiểu đường",
+        "tail_name": "Chất béo lành mạnh",
+        "relation": "PREVENTED_BY",
+        "text": "Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.",
+        "title": "Xây dựng chế độ dinh dưỡng phù hợp",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.42416,
+        "graph_path": []
+      },
+      {
+        "id": "EV78ba006ac1",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:thay doi hanh vi",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Thay đổi hành vi",
+        "relation": "PREVENTED_BY",
+        "text": "Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi",
+        "title": "2. Lời khuyên từ chuyên gia",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/bac-si-chi-ra-cac-nhom-thuoc-ha-duong-huyet-42130.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.42261,
+        "graph_path": []
+      },
+      {
+        "id": "EVf88908dedf",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Lifestyle:kiem soat can nang",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "Kiểm soát cân nặng",
+        "relation": "PREVENTED_BY",
+        "text": "Kiểm soát cân nặng\nKiểm soát trọng lượng cơ thể ở giới hạn cho phép giúp giảm nguy cơ mắc bệnh tiểu đường ở những người bị tiền đái tháo đường",
+        "title": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.41569,
+        "graph_path": []
+      },
+      {
+        "id": "EV687eaa0cb4",
+        "head": "Disease:benh tim mach",
+        "tail": "Disease:dai thao duong",
+        "head_name": "Bệnh tim mạch",
+        "tail_name": "Bệnh đái tháo đường",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "• Bệnh đái tháo đường;",
+        "title": "Nguyên nhân bệnh tim mạch",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.40745,
+        "graph_path": []
+      },
+      {
+        "id": "EVc6bbcb3f9c",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:benh mach mau",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Bệnh mạch máu",
+        "relation": "HAS_COMPLICATION",
+        "text": "Cần thiết để ngăn chặn các bệnh thần kinh và mạch máu liên quan đến đái tháo đường.",
+        "title": "2. Lời khuyên từ chuyên gia",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/bac-si-chi-ra-cac-nhom-thuoc-ha-duong-huyet-42130.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.40304,
+        "graph_path": []
+      },
+      {
+        "id": "EV68fcb2c388",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:tap the duc thuong xuyen",
+        "head_name": "Tiểu đường",
+        "tail_name": "Tập thể dục thường xuyên",
+        "relation": "PREVENTED_BY",
+        "text": "Tập thể dục thường xuyên là cách phòng bệnh tiểu đường",
+        "title": "Thực hiện chế độ sinh hoạt lành mạnh",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.39727,
+        "graph_path": []
+      }
+    ],
+    "thresholds": [],
+    "draft": "[EV290777709c] Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.\n\n[EV78ba006ac1] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi\n\n[EVf88908dedf] Kiểm soát cân nặng\nKiểm soát trọng lượng cơ thể ở giới hạn cho phép giúp giảm nguy cơ mắc bệnh tiểu đường ở những người bị tiền đái tháo đường\n\n[EV687eaa0cb4] • Bệnh đái tháo đường;\n\n[EVc6bbcb3f9c] Cần thiết để ngăn chặn các bệnh thần kinh và mạch máu liên quan đến đái tháo đường.",
+    "raw_drafts": [
+      "Có nhiều phương pháp để phòng ngừa đái tháo đường, bao gồm chế độ ăn uống lành mạnh, kiểm soát cân nặng và điều trị nếu đã phát hiện ra các dấu hiệu của bệnh. Các phương pháp này đều được đề cập trong bài viết này.",
+      "Có một số phương pháp phòng ngừa đái tháo đường được đề cập trong các nghiên cứu và thông tin phổ biến:\n\n- Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.\n\n- Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi.\n\n- Kiểm soát cân nặng và kiểm soát trọng lượng cơ thể ở giới hạn cho phép giúp giảm nguy cơ mắc bệnh tiểu đường ở những người bị tiền đái tháo đường.\n\n- Các nghiên cứu cũng đề cập đến việc sử dụng các loại thuốc điều trị phù hợp để ngăn chặn sự phát triển của bệnh tiểu đường."
+    ],
+    "critique": [
+      "missing citations",
+      "uncited claim"
+    ],
+    "warnings": [],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "ask",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 1,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "vector_rag",
+        "detail": {
+          "evidence": 6,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 2,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 3,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "revise",
+        "detail": [
+          "missing citations",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 3,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 2
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "extractive_fallback",
+        "detail": [
+          "missing citations",
+          "uncited claim"
+        ],
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 4,
+          "errors": 0,
+          "schema_errors": 1
+        }
+      }
+    ],
+    "rounds": 2,
+    "searches": 1,
+    "answer": "[EV290777709c] Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.\n\n[EV78ba006ac1] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi\n\n[EVf88908dedf] Kiểm soát cân nặng\nKiểm soát trọng lượng cơ thể ở giới hạn cho phép giúp giảm nguy cơ mắc bệnh tiểu đường ở những người bị tiền đái tháo đường\n\n[EV687eaa0cb4] • Bệnh đái tháo đường;\n\n[EVc6bbcb3f9c] Cần thiết để ngăn chặn các bệnh thần kinh và mạch máu liên quan đến đái tháo đường.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.034046000000671484,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 4,
+      "errors": 0,
+      "schema_errors": 1
+    },
+    "tool_events": [
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      }
+    ],
+    "backend": "transformers",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "Lifestyle:kiem soat can nang",
+          "name": "Kiểm soát cân nặng",
+          "type": "Lifestyle",
+          "aliases": [
+            "Kiểm soát cân nặng"
+          ]
+        },
+        {
+          "id": "Lifestyle:thay doi hanh vi",
+          "name": "Thay đổi hành vi",
+          "type": "Lifestyle",
+          "aliases": [
+            "Thay đổi hành vi"
+          ]
+        },
+        {
+          "id": "Lifestyle:chat beo lanh manh",
+          "name": "Chất béo lành mạnh",
+          "type": "Lifestyle",
+          "aliases": [
+            "Chất béo lành mạnh"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:benh mach mau",
+          "name": "Bệnh mạch máu",
+          "type": "Disease",
+          "aliases": [
+            "Bệnh mạch máu"
+          ]
+        },
+        {
+          "id": "Lifestyle:tap the duc thuong xuyen",
+          "name": "Tập thể dục thường xuyên",
+          "type": "Lifestyle",
+          "aliases": [
+            "Tập thể dục thường xuyên"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong tuyp 2",
+          "name": "Đái tháo đường tuýp 2",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường tuýp 2",
+            "Tiểu đường tuýp 2",
+            "Tiểu đường type 2"
+          ]
+        },
+        {
+          "id": "Disease:benh tim mach",
+          "name": "Bệnh tim mạch",
+          "type": "Disease",
+          "aliases": [
+            "Bệnh tim mạch"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:dai thao duong tuyp 2",
+          "target": "Lifestyle:kiem soat can nang",
+          "label": "PREVENTED_BY",
+          "id": "EVf88908dedf"
+        },
+        {
+          "source": "Disease:benh tim mach",
+          "target": "Disease:dai thao duong",
+          "label": "HAS_RISK_FACTOR",
+          "id": "EV687eaa0cb4"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:tap the duc thuong xuyen",
+          "label": "PREVENTED_BY",
+          "id": "EV68fcb2c388"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:chat beo lanh manh",
+          "label": "PREVENTED_BY",
+          "id": "EV290777709c"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:benh mach mau",
+          "label": "HAS_COMPLICATION",
+          "id": "EVc6bbcb3f9c"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:thay doi hanh vi",
+          "label": "PREVENTED_BY",
+          "id": "EV78ba006ac1"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "C_vector_only",
+    "case": "prevention",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 4,
+    "output_tokens": 0,
+    "seconds": 0.034046000000671484,
+    "backend_errors": 0,
+    "schema_errors": 1,
+    "revisions": 1,
+    "extractive_fallback": true
+  }
+}

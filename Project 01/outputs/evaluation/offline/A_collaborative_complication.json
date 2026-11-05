@@ -1,0 +1,340 @@
+{
+  "scenario": {
+    "id": "complication",
+    "question": "Biến chứng mắt của tiểu đường là gì?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "question": "Biến chứng mắt của tiểu đường là gì?",
+    "form": {},
+    "history": {},
+    "intent": "ask",
+    "evidence": [
+      {
+        "id": "EVf27fb9ac1c",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:benh vong mac tieu duong",
+        "head_name": "Tiểu đường",
+        "tail_name": "Bệnh võng mạc tiểu đường",
+        "relation": "HAS_COMPLICATION",
+        "text": "Mắt: Bệnh võng mạc tiểu đường, mù lòa.",
+        "title": "Nguy cơ biến chứng mạn tính",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.56841,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:benh vong mac tieu duong",
+          "Disease:dai thao duong"
+        ]
+      },
+      {
+        "id": "EV78c66ea84e",
+        "head": "Disease:dai thao duong tuyp 1",
+        "tail": "Disease:giam thi luc",
+        "head_name": "Đái tháo đường tuýp 1",
+        "tail_name": "Giảm thị lực",
+        "relation": "HAS_COMPLICATION",
+        "text": "Giảm thị lực là một trong những biến chứng thường gặp của bệnh nhân bị tiểu đường",
+        "title": "Biến chứng có thể gặp của tiểu đường tuýp 1",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.5321,
+        "graph_path": []
+      },
+      {
+        "id": "EV36b82d0025",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:suy than man tinh",
+        "head_name": "Tiểu đường",
+        "tail_name": "Suy thận mạn tính",
+        "relation": "HAS_COMPLICATION",
+        "text": "Bệnh tiểu đường có thể gây suy thận mạn tính",
+        "title": "Biến chứng của bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.52787,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:suy than man tinh"
+        ]
+      },
+      {
+        "id": "EV8d5b5f2774",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:bien chung than kinh ngoai vi",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Biến chứng thần kinh ngoại vi",
+        "relation": "HAS_COMPLICATION",
+        "text": "Biến chứng mạch máu nhỏ: Bệnh lý bàn chân, biến chứng ở mắt như bệnh lý võng mạc, đục thuỷ tinh thể và glaucom; biến chứng ở thận gây tổn thương cầu thận, biến chứng thần kinh ngoại vi.",
+        "title": "Biến chứng có thể gặp khi mắc bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.4907,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:bien chung than kinh ngoai vi",
+          "Disease:dai thao duong"
+        ]
+      },
+      {
+        "id": "EVa9b1235dcc",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:suy than man tinh",
+        "head_name": "Tiểu đường",
+        "tail_name": "Suy thận mạn tính",
+        "relation": "HAS_COMPLICATION",
+        "text": "• Biến chứng thận: Tiểu đường có thể gây tổn thương các mạch máu của thận, dẫn đến suy thận mạn tính.",
+        "title": "Biến chứng của bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.48118,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:suy than man tinh"
+        ]
+      },
+      {
+        "id": "EVadda6f77bf",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:ton thuong vong mac",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Tổn thương võng mạc",
+        "relation": "HAS_COMPLICATION",
+        "text": "Tổn thương võng mạc là nguyên nhân hàng đầu gây suy giảm thị lực và mù lòa ở người trưởng thành mắc đái tháo đường.",
+        "title": "Võng mạc tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/6-bien-chung-benh-tieu-duong-thuong-gap-va-cach-phong-ngua.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.46679,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Disease:ton thuong vong mac"
+        ]
+      }
+    ],
+    "thresholds": [],
+    "draft": "[EVf27fb9ac1c] Mắt: Bệnh võng mạc tiểu đường, mù lòa.\n\n[EV78c66ea84e] Giảm thị lực là một trong những biến chứng thường gặp của bệnh nhân bị tiểu đường\n\n[EV36b82d0025] Bệnh tiểu đường có thể gây suy thận mạn tính\n\n[EV8d5b5f2774] Biến chứng mạch máu nhỏ: Bệnh lý bàn chân, biến chứng ở mắt như bệnh lý võng mạc, đục thuỷ tinh thể và glaucom; biến chứng ở thận gây tổn thương cầu thận, biến chứng thần kinh ngoại vi.\n\n[EVa9b1235dcc] • Biến chứng thận: Tiểu đường có thể gây tổn thương các mạch máu của thận, dẫn đến suy thận mạn tính.",
+    "raw_drafts": [
+      "[EVf27fb9ac1c] Mắt: Bệnh võng mạc tiểu đường, mù lòa.\n\n[EV78c66ea84e] Giảm thị lực là một trong những biến chứng thường gặp của bệnh nhân bị tiểu đường\n\n[EV36b82d0025] Bệnh tiểu đường có thể gây suy thận mạn tính\n\n[EV8d5b5f2774] Biến chứng mạch máu nhỏ: Bệnh lý bàn chân, biến chứng ở mắt như bệnh lý võng mạc, đục thuỷ tinh thể và glaucom; biến chứng ở thận gây tổn thương cầu thận, biến chứng thần kinh ngoại vi.\n\n[EVa9b1235dcc] • Biến chứng thận: Tiểu đường có thể gây tổn thương các mạch máu của thận, dẫn đến suy thận mạn tính."
+    ],
+    "critique": [],
+    "warnings": [],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "ask",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "graph_rag",
+        "detail": {
+          "evidence": 6,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "accept",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      }
+    ],
+    "rounds": 1,
+    "searches": 1,
+    "answer": "[EVf27fb9ac1c] Mắt: Bệnh võng mạc tiểu đường, mù lòa.\n\n[EV78c66ea84e] Giảm thị lực là một trong những biến chứng thường gặp của bệnh nhân bị tiểu đường\n\n[EV36b82d0025] Bệnh tiểu đường có thể gây suy thận mạn tính\n\n[EV8d5b5f2774] Biến chứng mạch máu nhỏ: Bệnh lý bàn chân, biến chứng ở mắt như bệnh lý võng mạc, đục thuỷ tinh thể và glaucom; biến chứng ở thận gây tổn thương cầu thận, biến chứng thần kinh ngoại vi.\n\n[EVa9b1235dcc] • Biến chứng thận: Tiểu đường có thể gây tổn thương các mạch máu của thận, dẫn đến suy thận mạn tính.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.04915430000255583,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "backend": "offline",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "Disease:giam thi luc",
+          "name": "Giảm thị lực",
+          "type": "Disease",
+          "aliases": [
+            "Giảm thị lực"
+          ]
+        },
+        {
+          "id": "Disease:suy than man tinh",
+          "name": "Suy thận mạn tính",
+          "type": "Disease",
+          "aliases": [
+            "Suy thận mạn tính"
+          ]
+        },
+        {
+          "id": "Disease:benh vong mac tieu duong",
+          "name": "Bệnh võng mạc tiểu đường",
+          "type": "Disease",
+          "aliases": [
+            "Bệnh võng mạc tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        },
+        {
+          "id": "Disease:bien chung than kinh ngoai vi",
+          "name": "Biến chứng thần kinh ngoại vi",
+          "type": "Disease",
+          "aliases": [
+            "Biến chứng thần kinh ngoại vi"
+          ]
+        },
+        {
+          "id": "Disease:ton thuong vong mac",
+          "name": "Tổn thương võng mạc",
+          "type": "Disease",
+          "aliases": [
+            "Tổn thương võng mạc"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong tuyp 1",
+          "name": "Đái tháo đường tuýp 1",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường tuýp 1"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:bien chung than kinh ngoai vi",
+          "label": "HAS_COMPLICATION",
+          "id": "EV8d5b5f2774"
+        },
+        {
+          "source": "Disease:dai thao duong tuyp 1",
+          "target": "Disease:giam thi luc",
+          "label": "HAS_COMPLICATION",
+          "id": "EV78c66ea84e"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:benh vong mac tieu duong",
+          "label": "HAS_COMPLICATION",
+          "id": "EVf27fb9ac1c"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:ton thuong vong mac",
+          "label": "HAS_COMPLICATION",
+          "id": "EVadda6f77bf"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:suy than man tinh",
+          "label": "HAS_COMPLICATION",
+          "id": "EVa9b1235dcc"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Disease:suy than man tinh",
+          "label": "HAS_COMPLICATION",
+          "id": "EV36b82d0025"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "A_collaborative",
+    "case": "complication",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.04915430000255583,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

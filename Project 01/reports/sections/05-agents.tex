@@ -1,0 +1,105 @@
+\chapter{Hệ agent và cơ chế kiểm duyệt}
+\section{Phân công vai trò và mức độ tự chủ}
+Hệ thống gồm sáu vai trò được điều phối bởi lớp \code{Coordinator}. Mỗi vai trò đọc và cập nhật một phần trạng thái chung, nhưng cùng dùng một \code{LanguageClient}. Thuật ngữ đa agent ở đây mô tả sự phân công prompt/công cụ và luồng phối hợp; không mô tả sáu model được huấn luyện độc lập hoặc sáu tiến trình LLM chạy đồng thời.
+
+Thiết kế giữ các phép tính cần chính xác dưới quyền code: kiểm tra hồ sơ, gọi mô hình phục vụ, chọn full/screening, đối chiếu ngưỡng và giới hạn vòng lặp. LLM tham gia phân loại ý định trong phạm vi được cho phép, trích dữ liệu từ câu hỏi, lựa chọn công cụ, soạn bản nháp và hỗ trợ kiểm tra nội dung. Cách tổ chức này giúp nhìn rõ phần do model quyết định và phần là ràng buộc của ứng dụng.
+
+\begin{table}[htbp]\centering\caption{Vai trò, đầu vào và đầu ra của các agent}\label{tab:agents}
+\begin{tabularx}{\textwidth}{p{2.4cm}XX}\toprule
+\textbf{Vai trò} & \textbf{Trách nhiệm} & \textbf{Đầu ra quan trọng}\\\midrule
+Supervisor & Phân loại ask/assess/both, áp dụng guard theo form và ý định rõ. & Intent và mục trace định tuyến.\\
+Intake & Ghép hồ sơ phiên, câu hỏi và form; kiểm tra đơn vị, BMI và dữ liệu thiếu. & Profile chuẩn hóa, missing, warnings.\\
+Risk & Tính dự đoán, SHAP và what-if; công cụ ML cho LLM lựa chọn bổ sung. & Prediction, explanation, what-if.\\
+Knowledge & Truy xuất, công cụ graph, so ngưỡng và chọn evidence. & Evidence, thresholds, cảnh báo.\\
+Advisor & Soạn giải thích dựa trên evidence; nhận phản hồi sửa. & Draft và danh sách raw drafts.\\
+Critic & Kiểm tra cấu trúc, số, trích dẫn và một số mẫu phát biểu không phù hợp. & Danh sách lỗi; sửa hoặc fallback.\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{Đồ thị trạng thái và các nhánh điều kiện}
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[box/.style={draw,rounded corners,text width=2.4cm,minimum height=0.8cm,align=center,font=\small},arr/.style={-{Stealth},thick},lab/.style={font=\scriptsize,fill=white,inner sep=1pt}]
+\node[box] (sup) {Supervisor};
+\node[box,below=0.8cm of sup] (in) {Intake};
+\node[box,below=0.8cm of in] (risk) {Risk};
+\node[box,right=2.5cm of in] (know) {Knowledge};
+\node[box,below=0.8cm of know] (adv) {Advisor};
+\node[box,below=0.8cm of adv] (crit) {Critic};
+\node[box,below=0.8cm of crit] (fin) {Finalize};
+\draw[arr] (sup)--node[lab,left]{assess/both}(in);
+\draw[arr] (sup.east)-|node[lab,near start,above]{ask}(know.north);
+\draw[arr] (in)--node[lab,left]{đủ dữ liệu}(risk);
+\draw[arr] (in)--node[lab,above]{thiếu hoặc đã có prediction}(know);
+\draw[arr] (risk.east)--++(0.7,0)|-node[lab,near end,below]{full}(know.west);
+\draw[arr] (risk.west)--++(-0.7,0)|-node[lab,near end,above]{screening: xin xét nghiệm}(in.west);
+\draw[arr] (know)--(adv);\draw[arr] (adv)--(crit);\draw[arr] (crit)--(fin);
+\draw[arr] (know.east)--++(1.0,0)|-([yshift=0.5cm]know.north)-|node[lab,near start,above]{chưa có evidence, tối đa 2 lượt}(know.north);
+\draw[arr] (crit.east)--++(1.0,0)|-node[lab,near end,above]{bản nháp chưa đạt}(adv.east);
+\end{tikzpicture}\caption{Các nhánh chính của đồ thị agent; cấu hình bỏ Critic đi từ Advisor tới Finalize}\label{fig:workflow}\end{figure}
+
+Đồ thị không giữ một thứ tự duy nhất cho mọi yêu cầu. Câu hỏi kiến thức có thể đi thẳng từ Supervisor sang Knowledge. Hồ sơ thiếu vẫn đi qua nhánh tri thức để có phản hồi phù hợp, nhưng không chạy dự đoán thiếu trường bắt buộc. Khi Risk đã dùng screening, một lượt Intake bổ sung yêu cầu xét nghiệm rồi tiếp tục sang Knowledge, không tự tạo giá trị xét nghiệm.
+
+Knowledge có thể lặp khi chưa tìm được bằng chứng. Chỉ khi query đã liên kết được thực thể thì lần sau mới được mở rộng bằng thuật ngữ miền; một chuỗi không liên quan không mặc nhiên được đổi thành câu hỏi tiểu đường chung. Critic có thể trả bản nháp cho Advisor, nhưng sau tối đa hai bản nháp sẽ chọn bằng chứng trích xuất nếu vẫn có lỗi. Các lựa chọn trên vừa tạo nhánh phản hồi vừa giới hạn chi phí.
+
+\codefile{src/diabetes_lab/agents/workflow.py: _build}
+\sourcecode{workflow_edges}
+
+\section{Trạng thái chung và vết thực hiện}
+\input{latex-assets/tables/state_fields}
+State được khai báo bằng \code{TypedDict}. Trong cài đặt hiện tại, trace được nối bằng hàm của lớp Coordinator, trả danh sách cũ cộng mục mới. Không dùng reducer cộng dồn \code{Annotated} như trong một số ví dụ LangGraph khác. Mỗi mục trace giữ vai trò, hành động, chi tiết và snapshot usage tại thời điểm ghi.
+
+Usage ở các mục trace là giá trị tích lũy của yêu cầu. Nếu cộng trực tiếp các snapshot theo từng dòng sẽ đếm trùng. Đánh giá lấy usage cuối của tình huống để tổng hợp số call, token, cache hit và lỗi. Đối với giao diện, đây là dữ liệu để theo dõi tiến độ và giải thích cách tạo phản hồi.
+
+\section{Supervisor và Intake}
+Supervisor kết hợp guard và đề xuất của LLM. Form là tín hiệu rõ cần đánh giá hồ sơ. Với câu hỏi không có thông tin cá nhân, chương trình tránh chuyển sang Intake chỉ vì model nhỏ đề xuất nhầm. Ở một số câu hỏi ngôi thứ nhất chưa rõ, LLM vẫn có thể quyết định tuyến; các sai lệch này được ghi nhận ở chương đánh giá, không coi guard đã giải quyết mọi trường hợp.
+
+Intake có ba nguồn: hồ sơ đã nhớ trong phiên, dữ liệu trích từ câu hỏi và form hiện tại. Form có quyền ưu tiên; bộ trích regex giúp nhận trực tiếp các chỉ số phổ biến. Các đề xuất LLM được kiểm tra neo trong câu hỏi để bỏ trường không được nêu; số liệu không được tạo ra chỉ để làm đủ hồ sơ.
+
+Việc chuẩn hóa bao gồm dấu phẩy thập phân, đổi glucose mmol/L sang mg/dL với hệ số 18,0182 và tính BMI từ chiều cao/cân nặng khi đủ dữ liệu. Các số NaN, vô hạn, miền không hợp lệ hoặc biến nhị phân không phải 0/1 đều bị từ chối. Chỉ số ngoài miền train nhưng vẫn nằm trong miền đầu vào được cảnh báo, thay vì xem đó là dữ liệu đã đại diện tốt trong model.
+
+\section{Risk và bộ công cụ ML}
+Risk luôn tính kết quả chuẩn bằng các hàm ML của chương trình khi hồ sơ đủ điều kiện. Sau đó LLM được cung cấp các tool ML để lựa chọn trong ngân sách đã quy định. Vì vậy, bản này không giao hoàn toàn việc có dự đoán hay không cho LLM. Cách làm bảo đảm phần kết quả số luôn có đường thực thi xác định trong cấu hình đa agent đầy đủ.
+
+\begin{table}[htbp]\centering\caption{Danh mục công cụ được đăng ký}\label{tab:tools}
+\begin{tabularx}{\textwidth}{p{4.6cm}X}\toprule
+\textbf{Công cụ} & \textbf{Chức năng và giới hạn}\\\midrule
+\code{predict_risk} & Gọi model full/screening cho hồ sơ đã kiểm tra.\\
+\code{explain_risk} & Tạo SHAP của XGBoost thô; ghi rõ thang log-odds.\\
+\code{what_if} & Đổi các trường trong whitelist; trả trước/sau và cảnh báo không nhân quả.\\
+\code{search_evidence} & Truy xuất bằng chứng, có thể bật/tắt graph expansion.\\
+\code{link_entities} & Tìm ID thực thể từ tên và alias.\\
+\code{graph_neighbors} & Lấy quan hệ lân cận kèm evidence.\\
+\code{compare_tests} & Đối chiếu ngưỡng xét nghiệm có xét context đo.\\
+\code{drug_info} & Truy xuất thông tin thuốc từ graph, không dùng để kê đơn.\\
+\code{explain_feature} & Kết nối tên cột dữ liệu với thuật ngữ tri thức.\\\bottomrule
+\end{tabularx}\end{table}
+
+What-if tự động của Risk thử BMI bằng 25 khi BMI hiện tại lớn hơn 25; thay đổi này không được ghi đè vào hồ sơ phiên. Kết quả được trình bày như một thí nghiệm độ nhạy. Phần SHAP và what-if không được dùng để suy ra cần chỉ định một biện pháp điều trị cho người dùng.
+
+\section{Gọi LLM có cấu trúc và thực thi công cụ}
+Backend Transformers dùng model local và chat template; backend Ollama gọi dịch vụ cấu hình. Đường đã chạy trong thí nghiệm là Transformers với Qwen 0.5B. Backend offline không gọi LLM và chỉ phục vụ regression test; không được tính là model ngôn ngữ đã xử lý câu hỏi.
+
+Đầu ra có cấu trúc được yêu cầu bằng JSON. Các phần có schema Pydantic được kiểm tra lại sau khi parse. Vòng công cụ nhận \code{tool} và \code{arguments}, tìm tên trong registry rồi gọi hàm Python tương ứng. Nếu JSON lỗi, một observation lỗi protocol được đưa trở lại context trong phạm vi số bước cho phép; nếu tool không tồn tại hoặc tham số không hợp lệ, lỗi thực thi cũng được trả thành observation. Không thực thi Python hoặc Cypher do LLM tự sinh.
+
+\codefile{src/diabetes_lab/agents/language.py: tools}
+\sourcecode{tool_protocol}
+
+Registry dùng chung giúp cấu hình một agent có cùng nhóm khả năng công cụ để so sánh. Tuy nhiên, ở cấu hình một agent, model phải tự lựa chọn và kết hợp các tool; không có các nút Risk/Knowledge bảo đảm từng phần theo thứ tự. Sự khác nhau này là đối tượng của ablation, không phải một cách thay kết quả ML cho baseline.
+
+\input{latex-assets/tables/budgets}
+
+\section{Advisor, Critic và cơ chế fallback}
+Advisor nhận câu hỏi, evidence và danh sách lỗi cần sửa. Bản nháp không được dùng làm nơi quyết định lại xác suất mô hình: phần xác suất, nhãn, ngưỡng và các cảnh báo được Finalize ghép từ state do code tính. Trong khi model sinh, phần chữ xem trước có thể được gửi qua custom stream, nhưng bản xem trước chưa phải kết quả đã qua kiểm tra cuối.
+
+Critic kiểm các ID trích dẫn, sự tồn tại của trích dẫn khi có evidence, một số mẫu liều thuốc/chẩn đoán cá nhân, các số không nằm trong văn bản nguồn và những câu dài không có trích dẫn. Quy tắc về liều phân biệt \code{mg/dL} của xét nghiệm với \code{mg} của thuốc. Khi luật chưa phát hiện lỗi, một lượt LLM có thể hỗ trợ xem xét phát biểu có nguồn hay không; kết quả này không thay thế thẩm định chuyên môn.
+
+\codefile{src/diabetes_lab/agents/critic.py: inspect_draft}
+\sourcecode{critic_rules}
+
+Nếu bản nháp không đạt, Critic cho Advisor sửa; tổng số bản nháp tối đa là hai. Sau đó, nếu còn lỗi, code dùng các câu evidence trích xuất để kết thúc lượt. Cơ chế này giữ được nguồn gốc của đầu ra, nhưng không tự sửa mọi lỗi trong chính nguồn. Ví dụ, một record có ý nghĩa sai vẫn có thể được trích lại; một tên thuốc chứa hàm lượng có thể bị heuristic đánh dấu dù không phải lời kê đơn cá nhân.
+
+Do đó, trạng thái ``có bản trả lời'' phải được phân biệt với ``LLM sinh đạt yêu cầu''. Tệp kết quả giữ cả \code{raw_drafts}, \code{critique} và hành động \code{extractive_fallback}. Việc công bố các trường này là điều kiện để đọc đúng số đo trích dẫn của cấu hình A và C.
+
+\section{Bộ nhớ phiên và giới hạn hội thoại}
+Ứng dụng lưu hồ sơ và một số cặp hỏi/đáp gần nhất trong SQLite theo định danh phiên ngẫu nhiên. Khi xử lý lượt sau, phần được đưa vào Intake là hồ sơ đã lưu để người dùng có thể bổ sung chỉ số. Bản hiện tại không đưa toàn bộ chuỗi tin nhắn đã lưu làm memory ngữ nghĩa cho mọi agent; do đó không được mô tả như một chatbot hiểu đầy đủ mọi tham chiếu của hội thoại dài.
+
+Cookie phiên được đặt HttpOnly, SameSite Strict; hồ sơ có thể xóa qua giao diện. Dữ liệu phiên không được đưa vào bộ đánh giá synthetic, và tệp SQLite được loại khỏi danh sách commit bằng ignore. Mô hình triển khai của báo cáo là ứng dụng local để trình bày, chưa có các thành phần xác thực và phân quyền cho dịch vụ y tế nhiều người dùng.

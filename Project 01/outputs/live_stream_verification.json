@@ -1,0 +1,12 @@
+{
+  "response": "Hello! How can I assist you today?",
+  "preview_events": 11,
+  "usage": {
+    "calls": 1,
+    "input_tokens": 21,
+    "output_tokens": 10,
+    "seconds": 29.832446999997046,
+    "cache_hits": 0,
+    "errors": 0
+  }
+}

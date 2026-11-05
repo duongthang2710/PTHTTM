@@ -1,0 +1,96 @@
+{
+  "scenario": {
+    "id": "hba1c",
+    "question": "HbA1c có ý nghĩa gì?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "answer": "HbA1c có ý nghĩa là một chỉ số đo lường mức độ mắc kẹt trong đường huyết của người bệnh tiểu đường.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "HbA1c có ý nghĩa là một chỉ số đo lường mức độ mắc kẹt trong đường huyết của người bệnh tiểu đường.",
+    "prediction": null,
+    "evidence": [],
+    "profile": {},
+    "missing": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "smoking_history",
+      "bmi"
+    ],
+    "intent": "ask",
+    "architecture": "single_agent",
+    "backend": "transformers",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 6,
+      "errors": 0,
+      "schema_errors": 1
+    },
+    "tool_events": [
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "error": "'gender'"
+        }
+      },
+      {
+        "tool": "explain_risk",
+        "arguments": {},
+        "result": {
+          "error": "'gender'"
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "error": "'gender'"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.02497120000043651
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "hba1c",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": null,
+    "cited_evidence": null,
+    "numeric_integrity": false,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 0,
+    "llm_calls": 0,
+    "cache_hits": 6,
+    "output_tokens": 0,
+    "seconds": 0.02497120000043651,
+    "backend_errors": 0,
+    "schema_errors": 1,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

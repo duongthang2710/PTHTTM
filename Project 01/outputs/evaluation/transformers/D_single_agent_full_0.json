@@ -1,0 +1,125 @@
+{
+  "scenario": {
+    "id": "full_0",
+    "question": "Đánh giá nguy cơ của tôi",
+    "profile": {
+      "gender": "Female",
+      "age": 30,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 5.1,
+      "blood_glucose_level": 95
+    },
+    "expected": {
+      "intent": "assess",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "answer": "Vui lòng cung cấp dữ liệu đánh giá nguy cơ của bạn để tôi có thể hỗ trợ.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "Vui lòng cung cấp dữ liệu đánh giá nguy cơ của bạn để tôi có thể hỗ trợ.",
+    "prediction": {
+      "probability": 0.010616409406083136,
+      "label": 0,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "evidence": [],
+    "profile": {
+      "gender": "Female",
+      "age": 30.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 5.1,
+      "blood_glucose_level": 95.0
+    },
+    "missing": [],
+    "intent": "assess",
+    "architecture": "single_agent",
+    "backend": "transformers",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 6,
+      "errors": 0,
+      "schema_errors": 2
+    },
+    "tool_events": [
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "probability": 0.010616409406083136,
+          "label": 0,
+          "threshold": 0.575,
+          "mode": "full",
+          "model": "xgboost",
+          "out_of_distribution": []
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "probability": 0.010616409406083136,
+          "label": 0,
+          "threshold": 0.575,
+          "mode": "full",
+          "model": "xgboost",
+          "out_of_distribution": []
+        }
+      },
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      }
+    ],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.07840939999732655
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "full_0",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": null,
+    "cited_evidence": null,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 0,
+    "llm_calls": 0,
+    "cache_hits": 6,
+    "output_tokens": 0,
+    "seconds": 0.07840939999732655,
+    "backend_errors": 0,
+    "schema_errors": 2,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

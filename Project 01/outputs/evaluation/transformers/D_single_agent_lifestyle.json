@@ -1,0 +1,97 @@
+{
+  "scenario": {
+    "id": "lifestyle",
+    "question": "Chế độ ăn cho người tiểu đường có gì cần lưu ý?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "answer": "Để chế độ ăn cho người tiểu đường cần lưu ý:\n\n1. Khả năng hấp thụ chất béo: Người tiểu đường nên giảm lượng calo và chất béo trong thực phẩm.\n2. Khả năng hấp thụ protein: Cần tăng cường việc tiêu thụ protein từ các nguồn tự nhiên như thịt, cá, hạt.\n3. Khả năng hấp thụ vitamin: Cung cấp nhiều vitamin D và A để duy trì hệ miễn dịch.\n4. Khả năng hấp thụ chất xơ: Nên bổ sung nhiều loại rau xanh giàu chất xơ.\n5. Khả năng hấp thụ chất dinh dưỡng khác: Có thể cần thêm các loại trái cây, ngũ cốc nguyên hạt.\n\nCác yếu tố này giúp đảm bảo sự cân bằng dinh dưỡng cho người tiểu đường.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "Để chế độ ăn cho người tiểu đường cần lưu ý:\n\n1. Khả năng hấp thụ chất béo: Người tiểu đường nên giảm lượng calo và chất béo trong thực phẩm.\n2. Khả năng hấp thụ protein: Cần tăng cường việc tiêu thụ protein từ các nguồn tự nhiên như thịt, cá, hạt.\n3. Khả năng hấp thụ vitamin: Cung cấp nhiều vitamin D và A để duy trì hệ miễn dịch.\n4. Khả năng hấp thụ chất xơ: Nên bổ sung nhiều loại rau xanh giàu chất xơ.\n5. Khả năng hấp thụ chất dinh dưỡng khác: Có thể cần thêm các loại trái cây, ngũ cốc nguyên hạt.\n\nCác yếu tố này giúp đảm bảo sự cân bằng dinh dưỡng cho người tiểu đường.",
+    "prediction": null,
+    "evidence": [],
+    "profile": {},
+    "missing": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "smoking_history",
+      "bmi"
+    ],
+    "intent": "ask",
+    "architecture": "single_agent",
+    "backend": "transformers",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 6,
+      "errors": 0,
+      "schema_errors": 1
+    },
+    "tool_events": [
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "error": "'gender'"
+        }
+      },
+      {
+        "tool": "explain_risk",
+        "arguments": {},
+        "result": {
+          "error": "'gender'"
+        }
+      },
+      {
+        "tool": "graph_neighbors",
+        "arguments": {
+          "entity": "bmi",
+          "relation": null
+        },
+        "result": []
+      }
+    ],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.05751769999915268
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "lifestyle",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": null,
+    "cited_evidence": null,
+    "numeric_integrity": false,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 0,
+    "llm_calls": 0,
+    "cache_hits": 6,
+    "output_tokens": 0,
+    "seconds": 0.05751769999915268,
+    "backend_errors": 0,
+    "schema_errors": 1,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

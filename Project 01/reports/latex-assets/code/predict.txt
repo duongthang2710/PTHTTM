@@ -1,0 +1,16 @@
+def predict(self, profile):
+    mode = "full" if all(k in profile for k in FEATURES) else "screening"
+    b = self.models[mode]
+    x = pd.DataFrame([{k: profile[k] for k in b["features"]}])
+    p = float(b["calibrated"].predict_proba(x)[0, 1])
+    ood = [
+        k for k, (lo, hi) in b["train_ranges"].items() if not lo <= profile[k] <= hi
+    ]
+    return dict(
+        probability=p,
+        label=int(p >= b["threshold"]),
+        threshold=b["threshold"],
+        mode=mode,
+        model=b["name"],
+        out_of_distribution=ood,
+    )

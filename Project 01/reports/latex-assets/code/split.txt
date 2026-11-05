@@ -1,0 +1,12 @@
+def splits(df):
+    idx = np.arange(len(df))
+    y = df.diabetes
+    tr, te = train_test_split(idx, test_size=0.15, stratify=y, random_state=SEED)
+    tr, va = train_test_split(
+        tr, test_size=0.15 / 0.85, stratify=y.iloc[tr], random_state=SEED
+    )
+    # Calibration and threshold/model selection use disjoint validation partitions.
+    ca, va = train_test_split(va, test_size=0.5, stratify=y.iloc[va], random_state=SEED)
+    parts = dict(train=tr, calibration=ca, validation=va, test=te)
+    np.savez_compressed(OUT / "ml/splits.npz", **parts)
+    return parts

@@ -1,0 +1,187 @@
+{
+  "scenario": {
+    "id": "text_profile",
+    "question": "Tôi nữ 41 tuổi, BMI 26, không tăng huyết áp, không bệnh tim, không hút thuốc. Đánh giá nguy cơ.",
+    "profile": {},
+    "expected": {
+      "intent": "assess",
+      "mode": "screening"
+    }
+  },
+  "result": {
+    "answer": "[EV0a111344e6] không hút thuốc\n\n[EV179120f43e] Không làm gia tăng nguy cơ mắc các bệnh lý như tăng huyết áp, rối loạn chuyển hóa lipid máu.\n\n[EV321c1906bd] Không hút thuốc\n\n[EV915c4ca29a] Nguy cơ mắc một số bệnh tim có thể tăng lên do hút thuốc, huyết áp cao, cholesterol cao, chế độ ăn uống không lành mạnh, lười vận động và béo phì.\n\n[EV4d8d1854e5] đặc biệt khi kèm tăng huyết áp hoặc béo phì\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EV0a111344e6] không hút thuốc\n\n[EV179120f43e] Không làm gia tăng nguy cơ mắc các bệnh lý như tăng huyết áp, rối loạn chuyển hóa lipid máu.\n\n[EV321c1906bd] Không hút thuốc\n\n[EV915c4ca29a] Nguy cơ mắc một số bệnh tim có thể tăng lên do hút thuốc, huyết áp cao, cholesterol cao, chế độ ăn uống không lành mạnh, lười vận động và béo phì.\n\n[EV4d8d1854e5] đặc biệt khi kèm tăng huyết áp hoặc béo phì",
+    "prediction": {
+      "probability": 0.03453544230545795,
+      "label": 0,
+      "threshold": 0.145,
+      "mode": "screening",
+      "model": "mlp",
+      "out_of_distribution": []
+    },
+    "evidence": [
+      {
+        "id": "EV0a111344e6",
+        "head": "Disease:benh tim mach",
+        "tail": "Lifestyle:khong hut thuoc",
+        "head_name": "Bệnh tim mạch",
+        "tail_name": "Không hút thuốc",
+        "relation": "TREATED_BY",
+        "text": "không hút thuốc",
+        "title": "Phương pháp điều trị bệnh tim mạch hiệu quả",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.45255,
+        "graph_path": [
+          "Lifestyle:khong hut thuoc",
+          "Disease:benh tim mach",
+          "Lifestyle:khong hut thuoc"
+        ]
+      },
+      {
+        "id": "EV179120f43e",
+        "head": "Disease:dai thao duong",
+        "tail": "Disease:tang huyet ap",
+        "head_name": "Tiểu đường",
+        "tail_name": "Tăng huyết áp",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Không làm gia tăng nguy cơ mắc các bệnh lý như tăng huyết áp, rối loạn chuyển hóa lipid máu.",
+        "title": "Nguyên tắc cơ bản trong chế độ ăn cho người tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.44353,
+        "graph_path": [
+          "RiskFactor:tang huyet ap",
+          "Disease:dai thao duong",
+          "Disease:tang huyet ap"
+        ]
+      },
+      {
+        "id": "EV321c1906bd",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Lifestyle:khong hut thuoc",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "Không hút thuốc",
+        "relation": "PREVENTED_BY",
+        "text": "Không hút thuốc",
+        "title": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.43784,
+        "graph_path": [
+          "RiskFactor:tang huyet ap",
+          "Disease:dai thao duong tuyp 2",
+          "Lifestyle:khong hut thuoc"
+        ]
+      },
+      {
+        "id": "EV915c4ca29a",
+        "head": "Disease:benh tim mach",
+        "tail": "RiskFactor:huyet ap cao",
+        "head_name": "Bệnh tim mạch",
+        "tail_name": "Huyết áp cao",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Nguy cơ mắc một số bệnh tim có thể tăng lên do hút thuốc, huyết áp cao, cholesterol cao, chế độ ăn uống không lành mạnh, lười vận động và béo phì.",
+        "title": "Giới thiệu",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.42344,
+        "graph_path": [
+          "Lifestyle:khong hut thuoc",
+          "Disease:benh tim mach",
+          "RiskFactor:huyet ap cao"
+        ]
+      },
+      {
+        "id": "EV4d8d1854e5",
+        "head": "Disease:benh co tim",
+        "tail": "RiskFactor:tang huyet ap",
+        "head_name": "Bệnh cơ tim",
+        "tail_name": "Tăng huyết áp",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "đặc biệt khi kèm tăng huyết áp hoặc béo phì",
+        "title": "Bệnh cơ tim do đái tháo đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/6-bien-chung-benh-tieu-duong-thuong-gap-va-cach-phong-ngua.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.41213,
+        "graph_path": [
+          "RiskFactor:tang huyet ap",
+          "Disease:benh co tim",
+          "RiskFactor:tang huyet ap"
+        ]
+      },
+      {
+        "id": "EV90419fa133",
+        "head": "Disease:dai thao duong type 2",
+        "tail": "RiskFactor:hut thuoc",
+        "head_name": "Đái tháo đường type 2",
+        "tail_name": "Hút thuốc",
+        "relation": "HAS_RISK_FACTOR",
+        "text": "Bên cạnh đó, một số yếu tố khác như hút thuốc, tuổi cao, tăng huyết áp, rối loạn dung nạp glucose… cũng làm tăng nguy cơ mắc bệnh đái tháo đường type 2.",
+        "title": "Yếu tố nguy cơ đái tháo đường type 2",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.41128,
+        "graph_path": [
+          "RiskFactor:tang huyet ap",
+          "Disease:dai thao duong type 2",
+          "RiskFactor:hut thuoc"
+        ]
+      }
+    ],
+    "profile": {
+      "gender": "Female",
+      "age": 41.0,
+      "bmi": 26.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never"
+    },
+    "missing": [],
+    "intent": "both",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.058717399999295594
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "text_profile",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.058717399999295594,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

@@ -1,0 +1,34 @@
+\chapter{Kết luận và hướng phát triển}
+\section{Kết quả thực hiện}
+Project 01 đã kết nối được nhánh dữ liệu bảng và nhánh tri thức trong một ứng dụng có thể chạy cục bộ. Quy trình ML/DL có bốn thuật toán trên hai bộ đặc trưng, chia riêng train/calibration/validation/test và lưu các artifact để kiểm tra. Trên test, XGBoost full đạt AP 0,8788 và MLP screening đạt AP 0,3225; sự chênh lệch cho thấy cần diễn giải riêng hai chế độ.
+
+Nhánh tri thức dựng lại 905 thực thể và 1.197 quan hệ/bằng chứng có nguồn, có 50 record ngưỡng. Hệ thống hỗ trợ chỉ mục từ/ký tự, embedding đa ngôn ngữ, truy xuất theo graph và projection Neo4j đã kiểm tra index. Cấu trúc lưu bằng chứng giúp truy vết nội dung thay vì chỉ giữ một câu trả lời cuối không rõ nguồn.
+
+Sáu vai trò agent được nối bằng các cạnh điều kiện và vòng phản hồi hữu hạn. Ứng dụng có form hồ sơ, bộ nhớ phiên, bảng model/SHAP/what-if, đồ thị con và evidence. Bộ đánh giá 24 tình huống trên bốn cấu hình cùng 73 kiểm thử và sáu notebook tạo thành phần thực nghiệm có thể mở lại, không chỉ là mô tả kiến trúc.
+
+\section{Những giới hạn rút ra từ thực nghiệm}
+\subsection{Dữ liệu và khả năng áp dụng model}
+CSV không cung cấp patient ID hoặc chuỗi theo dõi để xác nhận độc lập các hồ sơ và dự đoán tương lai. Thí nghiệm mới dùng một seed chia tập và một cấu hình chính cho mỗi thuật toán. Nhóm Other có rất ít mẫu. Các model chưa được ngoại kiểm trên dữ liệu từ một đơn vị hoặc quần thể khác, nên không thể suy kết quả test nội bộ thành hiệu quả lâm sàng.
+
+Calibration đã thực hiện nhưng không làm Brier tốt hơn ở mọi cấu hình; phần lớn số đo test còn xấu đi nhẹ. Điều đó nhắc rằng việc thêm một bước hiệu chỉnh không tự tạo ra một xác suất có thể dùng để ra quyết định y tế. SHAP cũng chỉ giải thích một model XGBoost trên thang thô; what-if chỉ là độ nhạy khi thay biến đầu vào.
+
+\subsection{Chất lượng kho bằng chứng}
+Tri thức bắt đầu từ các record trích máy được cung cấp, không có đầy đủ ngữ cảnh raw page của corpus tham khảo. Dự án kiểm tra ontology và nguồn gốc ở mức dữ liệu, nhưng chưa có precision do người chấm cho graph mới. Các số 905/1.197/50 chỉ mô tả quy mô, không được thay thế cho đánh giá độ đúng.
+
+Graph expansion và dense similarity có thể trả bằng chứng chưa phù hợp ngữ cảnh. Các guard về từ khóa hoặc thai kỳ chỉ xử lý một số tình huống cụ thể; chúng chưa chứng minh độ bao phủ. Một record có URL và ID đúng vẫn có thể chứa quan hệ phân loại sai hoặc câu bị cắt khỏi ngữ cảnh cần thiết.
+
+\subsection{LLM, fallback và cách đọc metric}
+Model Qwen 0.5B đã sinh và gọi công cụ thật trên CPU, nhưng chất lượng tuân thủ trích dẫn còn thấp. Cấu hình A và C đều fallback ở 100\% tình huống của bộ đánh giá. Kết quả đó cho thấy lớp kiểm soát cấu trúc có hoạt động và model còn hạn chế; nó không chứng minh đã có một hệ sinh giải thích y khoa tốt.
+
+Các phép kiểm tra số, ID và mẫu câu không đánh giá được toàn bộ ý nghĩa. Thí nghiệm có cache nên bảng chi phí không phản ánh cold latency. Tập 24 câu cũng là bộ do tác giả xây dựng và đã được dùng trong quá trình phát triển, vì thế cần một tập mới và người đánh giá độc lập để giảm thiên lệch.
+
+\section{Hướng phát triển có thể kiểm chứng}
+\begin{enumerate}
+\item \textbf{Thẩm định và mở rộng dữ liệu:} xác minh nguồn/điều kiện sử dụng, bổ sung patient ID hoặc chia theo nhóm khi có, và thu thập một tập ngoại kiểm phù hợp.
+\item \textbf{Đánh giá calibration riêng:} so sánh sigmoid, isotonic hoặc giữ xác suất thô bằng thiết kế validation lồng nhau; không dùng test hiện tại để chọn phương pháp rồi gọi đó là kết quả độc lập.
+\item \textbf{Thẩm định KG:} chấm mẫu quan hệ trên tài liệu gốc, lưu lý do chấm và duyệt các cặp tên trước khi gộp; bổ sung ngữ cảnh và phiên bản nguồn.
+\item \textbf{Nâng model và đo lại:} dùng một backend/model có khả năng tuân thủ tốt hơn, sau đó chạy lại cả bốn cấu hình, công bố raw draft, fallback và chi phí khi cache lạnh.
+\item \textbf{Đánh giá nội dung:} tạo bộ câu hỏi và evidence chuẩn do người đánh giá xây dựng, chấm mức hỗ trợ của từng phát biểu và chất lượng giải thích thay vì chỉ kiểm ID.
+\item \textbf{Hoàn thiện ứng dụng:} bổ sung bộ nhớ hội thoại có kiểm soát, kiểm thử khả dụng, cơ chế xác thực và bảo vệ hồ sơ nếu mở rộng ra nhiều người dùng.
+\end{enumerate}
+

@@ -1,0 +1,177 @@
+{
+  "scenario": {
+    "id": "symptom",
+    "question": "Triệu chứng của bệnh tiểu đường tuýp 2 là gì?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "answer": "[EV33b3f1e58a] bệnh nhân bị tiểu đường tuýp 1 thường có biểu hiện mệt mỏi\n\n[EV97136917cf] Nhưng đa phần các bệnh nhân tiểu đường type 2 không có các triệu chứng trên mà lại có các triệu chứng muộn của các biến chứng như: Tê hai bàn tay hay hai bàn chân, nhìn mờ,...\n\n[EV2b58534cae] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều, tiểu nhiều (nhất là ban đêm)\n\n[EVced1a2976f] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều\n\n[EV5d8cd9ef74] Đi tiểu thường xuyên là triệu chứng thường gặp của bệnh tiểu đường\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EV33b3f1e58a] bệnh nhân bị tiểu đường tuýp 1 thường có biểu hiện mệt mỏi\n\n[EV97136917cf] Nhưng đa phần các bệnh nhân tiểu đường type 2 không có các triệu chứng trên mà lại có các triệu chứng muộn của các biến chứng như: Tê hai bàn tay hay hai bàn chân, nhìn mờ,...\n\n[EV2b58534cae] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều, tiểu nhiều (nhất là ban đêm)\n\n[EVced1a2976f] Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều\n\n[EV5d8cd9ef74] Đi tiểu thường xuyên là triệu chứng thường gặp của bệnh tiểu đường",
+    "prediction": null,
+    "evidence": [
+      {
+        "id": "EV33b3f1e58a",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:met moi",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Mệt mỏi",
+        "relation": "HAS_SYMPTOM",
+        "text": "bệnh nhân bị tiểu đường tuýp 1 thường có biểu hiện mệt mỏi",
+        "title": "Những dấu hiệu và triệu chứng của bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.60536,
+        "graph_path": [
+          "Disease:dai thao duong tuyp 2",
+          "Symptom:met moi",
+          "Disease:dai thao duong"
+        ]
+      },
+      {
+        "id": "EV97136917cf",
+        "head": "Disease:dai thao duong tuyp 2",
+        "tail": "Symptom:nhin mo",
+        "head_name": "Đái tháo đường tuýp 2",
+        "tail_name": "Nhìn mờ",
+        "relation": "HAS_SYMPTOM",
+        "text": "Nhưng đa phần các bệnh nhân tiểu đường type 2 không có các triệu chứng trên mà lại có các triệu chứng muộn của các biến chứng như: Tê hai bàn tay hay hai bàn chân, nhìn mờ,...",
+        "title": "Những dấu hiệu và triệu chứng của bệnh tiểu đường type 2",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.58782,
+        "graph_path": [
+          "Disease:dai thao duong tuyp 2",
+          "Symptom:nhin mo",
+          "Disease:dai thao duong tuyp 2"
+        ]
+      },
+      {
+        "id": "EV2b58534cae",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:tieu nhieu nhat la ban dem",
+        "head_name": "Tiểu đường",
+        "tail_name": "Tiểu nhiều (nhất là ban đêm)",
+        "relation": "HAS_SYMPTOM",
+        "text": "Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều, tiểu nhiều (nhất là ban đêm)",
+        "title": "11 triệu chứng tiểu đường giai đoạn đầu",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.58478,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Symptom:tieu nhieu nhat la ban dem"
+        ]
+      },
+      {
+        "id": "EVced1a2976f",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:khat nuoc nhieu",
+        "head_name": "Tiểu đường",
+        "tail_name": "Khát nước nhiều",
+        "relation": "HAS_SYMPTOM",
+        "text": "Triệu chứng tiểu đường giai đoạn đầu gồm: Khát nước nhiều",
+        "title": "11 triệu chứng tiểu đường giai đoạn đầu",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.58346,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Symptom:khat nuoc nhieu"
+        ]
+      },
+      {
+        "id": "EV5d8cd9ef74",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:di tieu thuong xuyen",
+        "head_name": "Tiểu đường",
+        "tail_name": "Đi tiểu thường xuyên",
+        "relation": "HAS_SYMPTOM",
+        "text": "Đi tiểu thường xuyên là triệu chứng thường gặp của bệnh tiểu đường",
+        "title": "Đi tiểu thường xuyên",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.57602,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Symptom:di tieu thuong xuyen"
+        ]
+      },
+      {
+        "id": "EV2d69eb8534",
+        "head": "Disease:dai thao duong",
+        "tail": "Symptom:tieu nhieu",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Tiểu nhiều",
+        "relation": "HAS_SYMPTOM",
+        "text": "Ăn nhiều, uống nhiều, tiểu nhiều, gầy nhiều là các triệu chứng của bệnh đái tháo đường",
+        "title": "Các biểu hiện của bệnh đái tháo đường",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.54005,
+        "graph_path": [
+          "Disease:dai thao duong tuyp 2",
+          "Symptom:tieu nhieu",
+          "Disease:dai thao duong"
+        ]
+      }
+    ],
+    "profile": {},
+    "missing": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "smoking_history",
+      "bmi"
+    ],
+    "intent": "ask",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.04842740000094636
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "symptom",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.04842740000094636,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

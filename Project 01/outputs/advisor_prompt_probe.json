@@ -1,0 +1,24 @@
+{
+  "text": "Never invent symptoms, numbers or diagnosis.",
+  "evidence": {
+    "id": "EV839dede5d0",
+    "head": "Disease:dai thao duong",
+    "tail": "RiskFactor:thieu san xuat insulin cua tuy",
+    "head_name": "Đái tháo đường",
+    "tail_name": "Thiếu sản xuất insulin của tuỵ",
+    "relation": "HAS_RISK_FACTOR",
+    "text": "Tiểu đường hay đái tháo đường là một bệnh mạn tính gây ra do thiếu sản xuất insulin của tuỵ",
+    "title": "Tìm hiểu chung đái tháo đường (tiểu đường)",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+    "origin": "reference_machine_extraction",
+    "props": {}
+  },
+  "usage": {
+    "calls": 1,
+    "input_tokens": 77,
+    "output_tokens": 9,
+    "seconds": 25.561936500002048,
+    "cache_hits": 0,
+    "errors": 0
+  }
+}

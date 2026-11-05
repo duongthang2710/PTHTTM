@@ -1,0 +1,21 @@
+{
+  "entities": 905,
+  "relations": 1197,
+  "evidence": 1197,
+  "source_urls": 20,
+  "thresholds": 50,
+  "rejected": 4,
+  "relation_types": {
+    "HAS_RISK_FACTOR": 261,
+    "HAS_SYMPTOM": 203,
+    "HAS_COMPLICATION": 129,
+    "DIAGNOSED_BY": 104,
+    "TREATED_BY": 179,
+    "PREVENTED_BY": 154,
+    "HAS_SIDE_EFFECT": 120,
+    "CONTRAINDICATED_IN": 43,
+    "BELONGS_TO": 4
+  },
+  "embedding": "paraphrase-multilingual-MiniLM-L12-v2 (download manifest contains exact revision)",
+  "note": "Rebuilt from attributed extracted evidence; original full-page chunks unavailable in reference"
+}

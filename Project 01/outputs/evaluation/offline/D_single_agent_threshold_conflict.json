@@ -1,0 +1,218 @@
+{
+  "scenario": {
+    "id": "threshold_conflict",
+    "question": "Đánh giá nguy cơ và giải thích HbA1c",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.6,
+      "blood_glucose_level": 85
+    },
+    "expected": {
+      "intent": "both",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "answer": "[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV773363ea50] HbA1c từ 5,7% – 6,4%: Giai đoạn tiền tiểu đường, có nguy cơ tiến triển thành tiểu đường type 2.\n\n[EVe8fa7e6bf4] Việc thực hiện xét nghiệm HbA1c đúng đối tượng giúp phát hiện sớm bệnh\n\n[EV8df0da335b] HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.\n\n[EV8a094d1ce0] Tiểu đường được chẩn đoán khi HbA1c ≥ 6,5%\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "[EVe39ee3b807] Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.\n\n[EV773363ea50] HbA1c từ 5,7% – 6,4%: Giai đoạn tiền tiểu đường, có nguy cơ tiến triển thành tiểu đường type 2.\n\n[EVe8fa7e6bf4] Việc thực hiện xét nghiệm HbA1c đúng đối tượng giúp phát hiện sớm bệnh\n\n[EV8df0da335b] HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.\n\n[EV8a094d1ce0] Tiểu đường được chẩn đoán khi HbA1c ≥ 6,5%",
+    "prediction": {
+      "probability": 0.010635201983880894,
+      "label": 0,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "evidence": [
+      {
+        "id": "EVe39ee3b807",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Xét nghiệm HbA1c là công cụ hữu ích giúp đánh giá mức đường huyết trung bình trong thời gian dài, hỗ trợ chẩn đoán sớm và theo dõi hiệu quả điều trị đái tháo đường.",
+        "title": "Xét nghiệm HbA1c ở đâu an toàn, uy tín?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.47504,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EV773363ea50",
+        "head": "Disease:tien tieu duong",
+        "tail": "Test:hba1c",
+        "head_name": "Tiền tiểu đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "HbA1c từ 5,7% – 6,4%: Giai đoạn tiền tiểu đường, có nguy cơ tiến triển thành tiểu đường type 2.",
+        "title": "Giá trị HbA1c bình thường là bao nhiêu?",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": "range",
+          "value": 5.7,
+          "value_max": 6.4,
+          "unit": "%"
+        },
+        "score": 0.47383,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:tien tieu duong",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EVe8fa7e6bf4",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:xet nghiem hba1c",
+        "head_name": "Tiểu đường",
+        "tail_name": "Xét nghiệm HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Việc thực hiện xét nghiệm HbA1c đúng đối tượng giúp phát hiện sớm bệnh",
+        "title": "Người thừa cân, béo phì hoặc rối loạn chuyển hóa",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.45197,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong",
+          "Test:xet nghiem hba1c"
+        ]
+      },
+      {
+        "id": "EV8df0da335b",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Tiểu đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "HbA1c ≥ 6.5%: Chẩn đoán mắc bệnh tiểu đường.",
+        "title": "Đọc chỉ số HbA1c",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.43739,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EV8a094d1ce0",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Tiểu đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "Tiểu đường được chẩn đoán khi HbA1c ≥ 6,5%",
+        "title": "Phương pháp xét nghiệm và chẩn đoán tiểu đường tuýp 1",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.43002,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong",
+          "Test:hba1c"
+        ]
+      },
+      {
+        "id": "EV68dcfdee28",
+        "head": "Disease:dai thao duong",
+        "tail": "Test:hba1c",
+        "head_name": "Đái tháo đường",
+        "tail_name": "HbA1c",
+        "relation": "DIAGNOSED_BY",
+        "text": "• HbA1c ≥ 6,5%: Đái tháo đường.",
+        "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tiểu đường",
+        "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+        "origin": "reference_machine_extraction",
+        "props": {
+          "op": ">=",
+          "value": 6.5,
+          "value_max": null,
+          "unit": "%"
+        },
+        "score": 0.42973,
+        "graph_path": [
+          "Test:hba1c",
+          "Disease:dai thao duong",
+          "Test:hba1c"
+        ]
+      }
+    ],
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 6.6,
+      "blood_glucose_level": 85.0
+    },
+    "missing": [],
+    "intent": "both",
+    "architecture": "single_agent",
+    "backend": "offline",
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 0.04915369999798713
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "threshold_conflict",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.04915369999798713,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

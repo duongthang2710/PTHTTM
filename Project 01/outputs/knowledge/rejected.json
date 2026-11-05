@@ -1,0 +1,87 @@
+[
+  {
+    "record": {
+      "chunk_id": "4bb130c048ae9129",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Những ai có nguy cơ mắc phải bệnh tiểu đường type 2?",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Nữ",
+      "tail_type": "RiskFactor",
+      "evidence": "Nữ",
+      "extracted": "Nữ",
+      "extracted_type": "RiskFactor",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    },
+    "reason": "1 validation error for Triple\nevidence\n  String should have at least 4 characters [type=string_too_short, input_value='Nữ', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_too_short"
+  },
+  {
+    "record": {
+      "chunk_id": "9c03c51a055e5e30",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+      "heading": "Những dấu hiệu và triệu chứng của hạ đường huyết",
+      "task": "guided",
+      "head": "Hạ đường huyết",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Xỉu",
+      "tail_type": "Symptom",
+      "evidence": "xỉu",
+      "extracted": "xỉu",
+      "extracted_type": "Symptom",
+      "allowed_types": [
+        "Symptom"
+      ],
+      "confidence": 0.9
+    },
+    "reason": "1 validation error for Triple\nevidence\n  String should have at least 4 characters [type=string_too_short, input_value='xỉu', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_too_short"
+  },
+  {
+    "record": {
+      "chunk_id": "9c03c51a055e5e30",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+      "heading": "Những dấu hiệu và triệu chứng của hạ đường huyết",
+      "task": "guided",
+      "head": "Hạ đường huyết",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Nôn",
+      "tail_type": "Symptom",
+      "evidence": "nôn",
+      "extracted": "nôn",
+      "extracted_type": "Symptom",
+      "allowed_types": [
+        "Symptom"
+      ],
+      "confidence": 0.9
+    },
+    "reason": "1 validation error for Triple\nevidence\n  String should have at least 4 characters [type=string_too_short, input_value='nôn', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_too_short"
+  },
+  {
+    "record": {
+      "chunk_id": "7f71ea53b1b166cd",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Triệu chứng bệnh tim mạch",
+      "task": "guided",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Sốt",
+      "tail_type": "Symptom",
+      "evidence": "Sốt",
+      "extracted": "Sốt",
+      "extracted_type": "Symptom",
+      "allowed_types": [
+        "Symptom"
+      ],
+      "confidence": 0.9
+    },
+    "reason": "1 validation error for Triple\nevidence\n  String should have at least 4 characters [type=string_too_short, input_value='Sốt', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_too_short"
+  }
+]

@@ -1,0 +1,17 @@
+\begin{table}[htbp]\centering\small
+\caption{Các quan hệ và ràng buộc kiểu thực thể}\label{tab:ontology}
+\begin{tabularx}{\textwidth}{p{5.2cm}p{3cm}X}
+\toprule
+\textbf{Quan hệ} & \textbf{Loại đầu} & \textbf{Loại cuối}\\\midrule
+{HAS\_SYMPTOM} & {Disease} & {Symptom}\\
+{HAS\_RISK\_FACTOR} & {Disease} & {Disease, RiskFactor}\\
+{HAS\_COMPLICATION} & {Disease} & {Disease}\\
+{DIAGNOSED\_BY} & {Disease} & {Test}\\
+{TREATED\_BY} & {Disease} & {Drug, DrugClass, Lifestyle}\\
+{PREVENTED\_BY} & {Disease} & {Lifestyle}\\
+{HAS\_SIDE\_EFFECT} & {Drug, DrugClass} & {SideEffect}\\
+{CONTRAINDICATED\_IN} & {Drug, DrugClass} & {Disease}\\
+{BELONGS\_TO} & {Drug} & {DrugClass}\\
+\bottomrule
+\end{tabularx}
+\end{table}

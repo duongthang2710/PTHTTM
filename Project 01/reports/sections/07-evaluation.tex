@@ -1,0 +1,94 @@
+\chapter{Thiết kế đánh giá và phân tích kết quả}\label{ch:evaluation}
+\section{Câu hỏi thực nghiệm}
+Phần ML/DL kiểm tra mức phân biệt của hai bộ đặc trưng, mô hình được chọn trên validation và sự thay đổi Brier sau sigmoid. Phần hệ thống tập trung vào những câu hỏi khác: định tuyến có đúng kỳ vọng không, mô hình full/screening có được dùng phù hợp không, số và trích dẫn có qua các phép kiểm tra cấu trúc không, và bản cuối có bao nhiêu lần phải dùng fallback.
+
+Không đặt mục tiêu chứng minh một chatbot đã đủ điều kiện sử dụng y tế. Bộ dữ liệu nhãn và corpus bằng chứng đều có giới hạn; đặc biệt, bộ câu hỏi do tác giả xây dựng không có gold answer được chuyên gia lâm sàng xác nhận. Các kết luận vì vậy phải gắn với phương pháp đo thực tế.
+
+\section{Bộ 24 tình huống và bốn cấu hình}
+Bộ tình huống nằm trong \path{data/processed/evaluation_scenarios.json}. Các câu hỏi và hồ sơ được xây dựng cho bản triển khai mới, không dùng lại nguyên bộ kịch bản của bài tham khảo. Một tình huống có thể đồng thời kiểm tra nhiều yếu tố, nhưng chỉ được tính một lần trong tổng 24.
+\input{latex-assets/tables/scenario_groups}
+
+Bốn cấu hình được so sánh trên cùng bộ câu hỏi:
+\begin{itemize}
+\item \textbf{A -- Collaborative:} đầy đủ các vai trò, graph expansion và Critic.
+\item \textbf{B -- Without Critic:} giữ các bước trước Advisor nhưng đi tới Finalize mà không kiểm duyệt bản nháp bằng Critic.
+\item \textbf{C -- Vector only:} giữ workflow và Critic, nhưng bỏ graph expansion khi xếp hạng bằng chứng. Chỉ mục lexical và dense vẫn được dùng chung.
+\item \textbf{D -- Single agent:} một LLM có toàn bộ registry công cụ và tự xử lý yêu cầu trong một vòng gọi có giới hạn, không có Supervisor riêng.
+\end{itemize}
+
+Thực nghiệm được chạy riêng cho offline và Transformers. Có 96 lượt cho mỗi chế độ, tổng 192 lượt hệ thống; không cộng các lượt offline vào số lượt LLM đã suy luận. Việc response đến từ cache được ghi bằng \code{cache_hits}. Tệp của từng tình huống giữ scenario, response, trace và metric, giúp kiểm tra thay vì chỉ xem một điểm trung bình.
+
+\section{Định nghĩa các chỉ số tự động}
+\begin{table}[htbp]\centering\caption{Ý nghĩa và giới hạn của các chỉ số hệ thống}\label{tab:system_metrics}
+\begin{tabularx}{\textwidth}{p{3.7cm}XX}\toprule
+\textbf{Chỉ số} & \textbf{Cách tính trong code} & \textbf{Không được suy ra}\\\midrule
+Đúng tuyến & Intent trả về khớp expected intent. D không có điểm này. & Không tự đánh giá mọi cạnh của đường đi.\\
+Đúng mode ML & Mode của prediction hoặc None khớp expected mode. & Không phải độ chính xác nhãn bệnh.\\
+Citation precision & Tỷ lệ ID được trích nằm trong evidence. Không có ID thì để trống. & Không chứng minh phát biểu được nguồn hỗ trợ.\\
+Có trích dẫn & Có ID khi có evidence; trường hợp không có evidence bỏ trống. & Không đo chất lượng câu diễn giải.\\
+Số liệu cấu trúc & Không bị heuristic phát hiện số ngoài văn bản evidence của draft. & Không kiểm chứng mọi con số y khoa.\\
+Vi phạm heuristic & Mẫu liều thuốc hoặc chẩn đoán cá nhân xuất hiện trong draft. & Không là chấm an toàn toàn diện.\\
+Fallback & Trace có hành động chuyển sang trích xuất sau Critic. & Không tính là LLM sinh đạt yêu cầu.\\\bottomrule
+\end{tabularx}\end{table}
+
+Đúng tuyến ở bản này được đo bằng intent, không sao chép định nghĩa gộp intent, mọi nút trace và loại model thành một điểm của tài liệu khác. Những nút và vòng đã chạy được phân tích riêng từ trace. Mode được kỳ vọng là None ở những tình huống không cần dự đoán, vì vậy tỷ lệ đúng mode phải được đọc cùng thành phần các tình huống.
+
+Đặc biệt, không có citation không được tính như precision 100\%. Hệ thống tách citation precision và tỷ lệ có citation để không làm đẹp điểm bằng các câu không trích gì. Cấu hình D không có Supervisor nên ô định tuyến để trống, không dùng một hàm luật phụ để nhận điểm thay cho một bộ định tuyến không tồn tại.
+
+\section{Kết quả chạy offline}
+\input{latex-assets/tables/offline_quality}
+Chế độ offline xác nhận các đường tất định của code hoạt động trên bộ kịch bản. Tỷ lệ đúng intent của ba cấu hình có Supervisor khoảng 95,8\%, tức vẫn có một tình huống không khớp kỳ vọng. Điều này cho thấy ngay cả khi không có LLM, bộ luật cũng có giới hạn; không được gọi bộ smoke/regression này là kiểm chứng ngữ nghĩa hoàn chỉnh.
+
+Các câu trả lời offline được tạo từ bằng chứng trích xuất nên phần kiểm tra ID có thể cao. Hai lượt của cấu hình C vẫn đi qua nhánh fallback theo heuristic. Những giá trị này chỉ phản ánh vận hành và kiểm duyệt, không cho phép suy ra model ngôn ngữ có khả năng sinh văn bản tương ứng.
+
+\section{Kết quả với LLM local}
+\input{latex-assets/tables/live_quality}
+Tất cả 96 lượt Transformers hoàn tất mà không có exception được benchmark ghi nhận thành lỗi chạy. Điều này không đồng nghĩa không có lỗi nội dung hoặc JSON: \code{schema_errors}, warnings, protocol observations và các raw draft vẫn chứa những vấn đề được xử lý trong workflow.
+
+Ba cấu hình A/B/C có intent đúng 87,5\% trên 24 câu. Đúng mode đạt 100\% cho cả bốn cấu hình trong bộ hiện tại. B bỏ Critic và D một agent đều không có citation hợp lệ ở bản nháp cuối theo metric có trích dẫn. Khi không có ID, citation precision để trống; điểm 0\% có citation mới là dấu hiệu thể hiện rõ việc không dẫn nguồn.
+
+\reportfigure{ablation_transformers.png}{Một số metric cấu trúc của bốn cấu hình trên backend Transformers}{fig:ablation_live}
+
+\subsection{Tác động của Critic và tỷ lệ fallback}
+Ở A, tỷ lệ có trích dẫn và số liệu cấu trúc của bản cuối đều đạt 100\%. Tuy nhiên, cả 24 trường hợp đều bị Critic bác bản nháp và phải quay về các câu trích xuất. Vì vậy, cải thiện ID của bản cuối chủ yếu đến từ cơ chế dự phòng do code ghép đúng evidence, không phải bằng chứng model 0.5B tự diễn giải đúng và có nguồn.
+
+Ở B, không có Critic nên bản nháp LLM được giữ lại. Tỷ lệ không bị phát hiện số ngoài nguồn là 95,8\%, nhưng không có citation và chưa có chấm ngữ nghĩa độc lập. Không thể dùng con số 95,8\% này để kết luận các phát biểu còn lại đều đúng.
+
+Ở C, bản cuối cũng fallback 100\%. Có một trường hợp bị heuristic đánh dấu mẫu liều thuốc; metric được ghi nguyên trạng, không tự thay về 0 để làm cấu hình có vẻ an toàn. Một heuristic có thể bắt cả tên thuốc chứa hàm lượng hoặc thiếu những cách kê liều được diễn đạt khác. Cần đọc câu nguồn và bản nháp để xác định loại lỗi trước khi khái quát thành rủi ro thực tế.
+
+\subsection{GraphRAG so với bỏ graph expansion}
+Số evidence trung bình của A khoảng 6,17, của C khoảng 6,21. Trên tập câu hỏi nhỏ này, cả hai cùng dùng model và cơ chế fallback nên nhiều chỉ số cấu trúc giống nhau. Kết quả không cho thấy GraphRAG luôn lấy nhiều bằng chứng hơn, cũng chưa đủ để kết luận chất lượng giải thích vượt trội.
+
+Đối chứng C chỉ bỏ graph expansion; nó vẫn giữ TF-IDF, dense embedding và các thành phần liên quan của workflow. Vì vậy đây là đối chứng nội bộ theo đúng công tắc trong code, không phải so sánh mọi biến thể vector RAG nói chung. Muốn kết luận về độ liên quan cần thêm nhãn evidence cần thiết cho từng câu hỏi, đánh giá recall/precision truy xuất và kiểm tra phát biểu theo nguồn.
+
+\subsection{Một agent và vấn đề số liệu}
+Ở D, số evidence trung bình là 2,0 và tỷ lệ số liệu cấu trúc là 58,3\%, thấp hơn A trong điều kiện đã khảo sát. Tuy nhiên, sự khác nhau bao gồm cả các guard và các bước gọi ML/tri thức do workflow bảo đảm, không chỉ số lượng prompt hoặc số vai trò. Vì thế không thể quy toàn bộ chênh lệch cho riêng việc ``có nhiều agent''.
+
+Đối chứng một agent vẫn có cùng registry để gọi công cụ; các sự kiện thực tế được giữ trong \code{tool_events}. LLM có thể chọn công cụ không phù hợp, sinh JSON không hợp lệ hoặc trả lời khi bằng chứng chưa đủ. Đó là các lỗi thực nghiệm của model và thiết kế, không phải số liệu do báo cáo giả lập để tạo ưu thế cho A.
+
+\section{Chi phí và ảnh hưởng của cache}
+\input{latex-assets/tables/live_runtime}
+Lần tổng hợp cuối có số cache hit trung bình lớn, đặc biệt khi các prompt/công cụ được dùng lại giữa những cấu hình. Các số giây trong Bảng~\ref{tab:live_runtime} vì vậy không đại diện thời gian tạo câu trả lời từ đầu. Chi phí nạp model cũng phân bố không đều: lượt đầu của một tiến trình có thể chịu chi phí mà các lượt sau không có.
+
+Không có cơ sở để dùng bảng này tuyên bố A nhanh hơn D một số lần, hoặc dùng số call gần 0 để nói workflow không cần LLM. Những phản hồi cache đã được sinh trong các lần chạy trước; một kiểm tra uncached riêng đã xác nhận đường sinh model và preview. Đánh giá hiệu năng tiếp theo cần chạy cache lạnh, cùng trạng thái nạp model và cùng ngân sách trên từng cấu hình.
+
+\section{Đường đi thực tế và các lỗi định tuyến}
+\input{latex-assets/tables/route_analysis}
+Các trace cho phép phân biệt một pipeline chạy luôn cùng thứ tự với workflow có nhánh. Các đường qua Intake yêu cầu xét nghiệm hoặc Advisor bị trả lại đều có trong artifact. Dù vậy, một số quyết định của model nhỏ vẫn lệch kỳ vọng; việc có nhiều cạnh điều kiện không tự làm bộ định tuyến tốt hơn.
+
+\input{latex-assets/tables/routing_errors}
+Các dòng sai intent được giữ trong báo cáo để kiểm tra guard và prompt. Nếu thay luật sau khi xem bộ này thì phải đánh giá lại trên một tập câu hỏi chưa dùng để điều chỉnh; nếu chỉ sửa để đúng các câu đang có rồi báo lại điểm trên chính bộ đó, kết quả sẽ lạc quan hơn khả năng tổng quát.
+
+\section{Tình huống mâu thuẫn giữa model và tri thức}
+Hồ sơ \code{threshold_conflict} gồm nữ, 46 tuổi, BMI 25, không có tăng huyết áp/bệnh tim theo đầu vào, không hút thuốc, HbA1c 6,6\% và glucose 85 mg/dL. XGBoost full trả xác suất nhãn dương khoảng 1,06\%, nhãn 0 tại ngưỡng 0,575. Kho evidence đồng thời có những record HbA1c đạt điều kiện số tương ứng.
+
+Ví dụ này không được dùng để tuyên bố người dùng mắc bệnh hoặc model đã được xác định sai về lâm sàng. Nó cho thấy model đang học nhãn của CSV và nhánh tri thức đang thực hiện một phép đối chiếu khác. Finalize giữ nguyên số của model, đồng thời nhắc cần xác nhận chuyên môn và không dùng điểm ML thấp để phủ nhận xét nghiệm. Vì không có thời điểm đo glucose, chương trình không tự áp một điều kiện glucose đói.
+
+\codefile{outputs/evaluation/transformers/A_collaborative_threshold_conflict.json}
+\VerbatimInput[fontsize=\small,frame=single,breaklines=true,breakanywhere=true]{latex-assets/case-study.txt}
+
+\section{Kiểm thử, kiểm tra giao diện và tính tái lập}
+\input{latex-assets/tables/tests}
+Tổng 73 kiểm thử đạt, không có fail/error/skip theo JUnit XML. Các nhóm kiểm tra bao gồm miền giá trị, đơn vị, hồ sơ chưa được nêu, tách tập, mô hình full/screening, SHAP, what-if, ontology, truy xuất, vòng phản hồi, protocol công cụ, bộ nhớ phiên, API và định nghĩa metric. Những kiểm tra này đánh giá hành vi kỹ thuật được chỉ định, không phải chứng nhận đúng y khoa.
+
+Sáu notebook đã chạy với output không chứa lỗi. Kiểm tra trình duyệt xác nhận truyền state, dữ liệu dự đoán, nguồn, SHAP và graph ở desktop/mobile. Việc các kiểm tra đó hoàn tất giúp tái hiện quá trình xây dựng hệ thống; để đánh giá giá trị sử dụng thực tế vẫn cần người dùng độc lập, corpus được thẩm định và tập dữ liệu ngoại kiểm.

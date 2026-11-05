@@ -1,0 +1,344 @@
+{
+  "scenario": {
+    "id": "prevention",
+    "question": "Có những cách phòng ngừa đái tháo đường nào?",
+    "profile": {},
+    "expected": {
+      "intent": "ask",
+      "mode": null
+    }
+  },
+  "result": {
+    "question": "Có những cách phòng ngừa đái tháo đường nào?",
+    "form": {},
+    "history": {},
+    "intent": "ask",
+    "evidence": [
+      {
+        "id": "EV78ba006ac1",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:thay doi hanh vi",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Thay đổi hành vi",
+        "relation": "PREVENTED_BY",
+        "text": "Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi",
+        "title": "2. Lời khuyên từ chuyên gia",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/bac-si-chi-ra-cac-nhom-thuoc-ha-duong-huyet-42130.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.54261,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:thay doi hanh vi"
+        ]
+      },
+      {
+        "id": "EVb17f62d39e",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:loi song sinh hoat lanh manh",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Lối sống sinh hoạt lành mạnh",
+        "relation": "PREVENTED_BY",
+        "text": "Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh",
+        "title": "2. Lời khuyên từ chuyên gia",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/bac-si-chi-ra-cac-nhom-thuoc-ha-duong-huyet-42130.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.50991,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:loi song sinh hoat lanh manh"
+        ]
+      },
+      {
+        "id": "EV1f9b2f28f9",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:luyen tap the duc the thao thuong xuyen",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Luyện tập thể dục thể thao thường xuyên",
+        "relation": "PREVENTED_BY",
+        "text": "Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh, luyện tập thể dục thể thao thường xuyên.",
+        "title": "2. Lời khuyên từ chuyên gia",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/bac-si-chi-ra-cac-nhom-thuoc-ha-duong-huyet-42130.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.50037,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:luyen tap the duc the thao thuong xuyen"
+        ]
+      },
+      {
+        "id": "EV290777709c",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:chat beo lanh manh",
+        "head_name": "Tiểu đường",
+        "tail_name": "Chất béo lành mạnh",
+        "relation": "PREVENTED_BY",
+        "text": "Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.",
+        "title": "Xây dựng chế độ dinh dưỡng phù hợp",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.48416,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:chat beo lanh manh",
+          "Disease:dai thao duong"
+        ]
+      },
+      {
+        "id": "EV68fcb2c388",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:tap the duc thuong xuyen",
+        "head_name": "Tiểu đường",
+        "tail_name": "Tập thể dục thường xuyên",
+        "relation": "PREVENTED_BY",
+        "text": "Tập thể dục thường xuyên là cách phòng bệnh tiểu đường",
+        "title": "Thực hiện chế độ sinh hoạt lành mạnh",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.45727,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:tap the duc thuong xuyen",
+          "Disease:dai thao duong"
+        ]
+      },
+      {
+        "id": "EV4ccc70d289",
+        "head": "Disease:dai thao duong",
+        "tail": "Lifestyle:van dong",
+        "head_name": "Đái tháo đường",
+        "tail_name": "Vận động",
+        "relation": "PREVENTED_BY",
+        "text": "tăng cường vận động là phương pháp hữu hiệu để cân bằng năng lượng cũng như phòng ngừa đái tháo đường",
+        "title": "Một số thói quen sinh hoạt lành mạnh để giảm nguy cơ mắc bệnh",
+        "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+        "origin": "reference_machine_extraction",
+        "props": {},
+        "score": 0.45066,
+        "graph_path": [
+          "Disease:dai thao duong",
+          "Lifestyle:van dong",
+          "Disease:dai thao duong"
+        ]
+      }
+    ],
+    "thresholds": [],
+    "draft": "[EV78ba006ac1] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi\n\n[EVb17f62d39e] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh\n\n[EV1f9b2f28f9] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh, luyện tập thể dục thể thao thường xuyên.\n\n[EV290777709c] Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.\n\n[EV68fcb2c388] Tập thể dục thường xuyên là cách phòng bệnh tiểu đường",
+    "raw_drafts": [
+      "[EV78ba006ac1] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi\n\n[EVb17f62d39e] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh\n\n[EV1f9b2f28f9] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh, luyện tập thể dục thể thao thường xuyên.\n\n[EV290777709c] Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.\n\n[EV68fcb2c388] Tập thể dục thường xuyên là cách phòng bệnh tiểu đường"
+    ],
+    "critique": [],
+    "warnings": [],
+    "trace": [
+      {
+        "agent": "Supervisor",
+        "action": "route",
+        "detail": "ask",
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Knowledge",
+        "action": "graph_rag",
+        "detail": {
+          "evidence": 6,
+          "attempt": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Advisor",
+        "action": "compose",
+        "detail": {
+          "round": 1
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Critic",
+        "action": "accept",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      }
+    ],
+    "rounds": 1,
+    "searches": 1,
+    "answer": "[EV78ba006ac1] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi\n\n[EVb17f62d39e] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh\n\n[EV1f9b2f28f9] Đái tháo đường là bệnh có thể phòng ngừa bằng việc thay đổi hành vi, lối sống sinh hoạt lành mạnh, luyện tập thể dục thể thao thường xuyên.\n\n[EV290777709c] Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.\n\n[EV68fcb2c388] Tập thể dục thường xuyên là cách phòng bệnh tiểu đường\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.03964710000218474,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "backend": "offline",
+    "subgraph": {
+      "nodes": [
+        {
+          "id": "Lifestyle:loi song sinh hoat lanh manh",
+          "name": "Lối sống sinh hoạt lành mạnh",
+          "type": "Lifestyle",
+          "aliases": [
+            "Lối sống sinh hoạt lành mạnh"
+          ]
+        },
+        {
+          "id": "Lifestyle:tap the duc thuong xuyen",
+          "name": "Tập thể dục thường xuyên",
+          "type": "Lifestyle",
+          "aliases": [
+            "Tập thể dục thường xuyên"
+          ]
+        },
+        {
+          "id": "Lifestyle:thay doi hanh vi",
+          "name": "Thay đổi hành vi",
+          "type": "Lifestyle",
+          "aliases": [
+            "Thay đổi hành vi"
+          ]
+        },
+        {
+          "id": "Disease:dai thao duong",
+          "name": "Đái tháo đường",
+          "type": "Disease",
+          "aliases": [
+            "Đái tháo đường",
+            "Tiểu đường",
+            "Bệnh đái tháo đường",
+            "Bệnh tiểu đường"
+          ]
+        },
+        {
+          "id": "Lifestyle:van dong",
+          "name": "Vận động",
+          "type": "Lifestyle",
+          "aliases": [
+            "Vận động"
+          ]
+        },
+        {
+          "id": "Lifestyle:luyen tap the duc the thao thuong xuyen",
+          "name": "Luyện tập thể dục thể thao thường xuyên",
+          "type": "Lifestyle",
+          "aliases": [
+            "Luyện tập thể dục thể thao thường xuyên"
+          ]
+        },
+        {
+          "id": "Lifestyle:chat beo lanh manh",
+          "name": "Chất béo lành mạnh",
+          "type": "Lifestyle",
+          "aliases": [
+            "Chất béo lành mạnh"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:van dong",
+          "label": "PREVENTED_BY",
+          "id": "EV4ccc70d289"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:tap the duc thuong xuyen",
+          "label": "PREVENTED_BY",
+          "id": "EV68fcb2c388"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:chat beo lanh manh",
+          "label": "PREVENTED_BY",
+          "id": "EV290777709c"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:thay doi hanh vi",
+          "label": "PREVENTED_BY",
+          "id": "EV78ba006ac1"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:loi song sinh hoat lanh manh",
+          "label": "PREVENTED_BY",
+          "id": "EVb17f62d39e"
+        },
+        {
+          "source": "Disease:dai thao duong",
+          "target": "Lifestyle:luyen tap the duc the thao thuong xuyen",
+          "label": "PREVENTED_BY",
+          "id": "EV1f9b2f28f9"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "config": "A_collaborative",
+    "case": "prevention",
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": 1.0,
+    "cited_evidence": true,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 6,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.03964710000218474,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

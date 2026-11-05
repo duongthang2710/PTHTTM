@@ -1,0 +1,87 @@
+\chapter{Hướng dẫn tái tạo và danh mục artifact}\label{app:reproduce}
+\section{Thứ tự thực hiện từ thư mục dự án}
+Các lệnh dưới đây thể hiện tiến trình đầy đủ. Máy đã có artifact chỉ cần lệnh serve để xem giao diện; để tái tạo số liệu cần chạy các bước học và đánh giá theo thứ tự.
+\begin{Code}
+# 1. Chuan bi du lieu va model local
+.\.venv\Scripts\python.exe run.py prepare
+.\.venv\Scripts\python.exe run.py download-models
+# 2. ML/DL, hinh EDA va SHAP
+.\.venv\Scripts\python.exe run.py eda
+.\.venv\Scripts\python.exe run.py train
+.\.venv\Scripts\python.exe run.py explain
+# 3. Xay tri thuc va nap Neo4j khi dich vu da chay
+.\.venv\Scripts\python.exe run.py knowledge
+.\.venv\Scripts\python.exe run.py neo4j
+# 4. Kiem thu va doi chung
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe run.py evaluate --backend offline
+.\.venv\Scripts\python.exe run.py evaluate --backend transformers --live
+# 5. Giao dien
+.\.venv\Scripts\python.exe run.py serve
+\end{Code}
+
+Khi dùng Neo4j portable local, cần khởi động script và đặt biến cấu hình như Chương 6. Model Ollama chỉ được dùng khi đã cài dịch vụ, tải model và chọn đúng backend; không cần nó để chạy backend Transformers đã lưu trong project.
+
+\Needspace{20\baselineskip}
+\section{Sơ đồ thư mục}
+\begin{Code}
+Project 01/
+  run.py
+  pyproject.toml
+  requirements-lock.txt
+  src/diabetes_lab/
+    learning/       data, neural, train, predict, diagnostics
+    knowledge/      schema, documents, pipeline, search, review, neo4j_store
+    agents/         language, intake, tools, workflow, critic, single
+    interface/      server, memory
+    evaluation/     scenarios, benchmark
+  apps/web/         templates, static
+  notebooks/        01 ... 06
+  data/             raw, documents, processed, provenance.json
+  models/           language, embedding, download_manifest.json
+  outputs/          ml, knowledge, evaluation, llm_cache
+  reports/          figures, tables and report sources
+  tests/            pytest modules
+  tools/            verification and reproducibility scripts
+  runtime/          portable Neo4j
+\end{Code}
+
+\input{latex-assets/tables/artifacts}
+\section{Các notebook đã thực thi}
+\begin{longtable}{p{6.2cm}p{8.3cm}}
+\caption{Thứ tự đọc notebook và mục đích}\label{tab:notebooks}\\\toprule
+\textbf{Notebook} & \textbf{Nội dung}\\\midrule\endfirsthead
+\toprule\textbf{Notebook} & \textbf{Nội dung}\\\midrule\endhead
+\path{01_Exploration.ipynb} & Thống kê raw/sạch, phân bố, tương quan và nhóm HbA1c.\\
+\path{02_Models_and_Calibration.ipynb} & Split, so sánh tám cấu hình, reliability và lịch sử MLP.\\
+\path{03_Evidence_Graph.ipynb} & Graph, entity linking, ngưỡng và biểu mẫu precision.\\
+\path{04_Collaborating_Agents.ipynb} & Trace, phản hồi, SHAP và tùy chọn chạy live.\\
+\path{05_Ablation_Study.ipynb} & Bảng/biểu đồ của hai chế độ, bốn cấu hình.\\
+\path{06_Interpretability_and_Limits.ipynb} & SHAP tổng hợp, what-if và các bản fallback/lỗi.\\\bottomrule
+\end{longtable}
+
+\section{Nguồn dữ liệu và model tải xuống}
+CSV và records được sao chép có ghi nguồn từ bài tham khảo theo yêu cầu của người thực hiện. Bản raw được giữ nguyên; manifest chứa SHA-256 để kiểm tra cùng tệp. Model ngôn ngữ và embedding được tải từ các repository chính thức và ghi revision, vì tên model đơn thuần chưa đủ xác định chính xác bộ trọng số đã dùng.
+\input{latex-assets/tables/provenance}
+\input{latex-assets/tables/model_revisions}
+
+\chapter{Một số đoạn mã phục vụ đối chiếu}
+\section{Dự đoán và chọn full/screening}
+Đoạn mã dưới đây trích từ \path{src/diabetes_lab/learning/predict.py}. Phần model và threshold được lấy từ registry, không quyết định lại dựa vào nhãn mong muốn của một tình huống.
+\sourcecode{predict}
+
+\section{Early stopping và lưu trọng số MLP}
+Đoạn trích từ \path{src/diabetes_lab/learning/neural.py} cho thấy validation nội bộ, cách giữ trọng số tốt nhất và ngân sách epoch. Đây là quá trình nằm trong train, không sử dụng tập calibration hay test cho dừng sớm.
+\sourcecode{mlp_fit}
+
+\section{Kiểm tra ngưỡng theo context}
+Đoạn mã từ \path{src/diabetes_lab/knowledge/search.py} thể hiện quy tắc chỉ dùng glucose khi biết context và giữ phép so sánh của record. Các điều kiện này không thay thế kiểm tra tính đúng của record nguồn.
+\sourcecode{thresholds}
+
+\section{Định nghĩa metric của hệ thống}
+Đoạn mã dưới đây trích từ \path{src/diabetes_lab/evaluation/benchmark.py}. Các trường để trống và việc loại điểm route của single agent là một phần của định nghĩa phép đo, không phải lỗi thiếu dữ liệu cần tự điền 100\%.
+\sourcecode{metrics}
+
+\section{Đối chiếu trace của tình huống minh họa}
+\VerbatimInput[fontsize=\scriptsize,frame=single,breaklines=true,breakanywhere=true]{latex-assets/case-trace.txt}
+Trace này thuộc một tình huống tổng hợp của benchmark. Khi chạy lại có cache, số call mới có thể thấp hơn nhưng các phản hồi vẫn có nguồn từ lần sinh trước. Bản nháp và critique tương ứng nằm trong cùng tệp JSON để kiểm tra nguyên nhân fallback.

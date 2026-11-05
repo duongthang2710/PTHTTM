@@ -1,0 +1,135 @@
+{
+  "scenario": {
+    "id": "threshold_conflict",
+    "question": "Đánh giá nguy cơ và giải thích HbA1c",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never",
+      "bmi": 25,
+      "HbA1c_level": 6.6,
+      "blood_glucose_level": 85
+    },
+    "expected": {
+      "intent": "both",
+      "mode": "full"
+    }
+  },
+  "result": {
+    "answer": "The risk of developing diabetes (HbA1c) is estimated at 0.0106%, which falls within the threshold of 0.575%. This indicates that individuals with this risk factor have a low likelihood of developing diabetes. However, it's important to note that these figures are based on statistical models and do not reflect individual health conditions or genetic factors.\n\nFor more detailed information about the risk factors associated with diabetes, including potential causes and prevention strategies, please consult medical professionals for personalized advice.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "draft": "The risk of developing diabetes (HbA1c) is estimated at 0.0106%, which falls within the threshold of 0.575%. This indicates that individuals with this risk factor have a low likelihood of developing diabetes. However, it's important to note that these figures are based on statistical models and do not reflect individual health conditions or genetic factors.\n\nFor more detailed information about the risk factors associated with diabetes, including potential causes and prevention strategies, please consult medical professionals for personalized advice.",
+    "prediction": {
+      "probability": 0.010635201983880894,
+      "label": 0,
+      "threshold": 0.575,
+      "mode": "full",
+      "model": "xgboost",
+      "out_of_distribution": []
+    },
+    "evidence": [],
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never",
+      "bmi": 25.0,
+      "HbA1c_level": 6.6,
+      "blood_glucose_level": 85.0
+    },
+    "missing": [],
+    "intent": "both",
+    "architecture": "single_agent",
+    "backend": "transformers",
+    "usage": {
+      "calls": 5,
+      "input_tokens": 2126,
+      "output_tokens": 424,
+      "seconds": 52.08870070000194,
+      "cache_hits": 1,
+      "errors": 0,
+      "schema_errors": 1
+    },
+    "tool_events": [
+      {
+        "tool": "protocol_error",
+        "arguments": {},
+        "result": {
+          "error": "JSONDecodeError",
+          "instruction": "Return a valid JSON tool object."
+        }
+      },
+      {
+        "tool": "predict_risk",
+        "arguments": {},
+        "result": {
+          "probability": 0.010635201983880894,
+          "label": 0,
+          "threshold": 0.575,
+          "mode": "full",
+          "model": "xgboost",
+          "out_of_distribution": []
+        }
+      },
+      {
+        "tool": "explain_risk",
+        "arguments": {
+          "raw_xgboost": true,
+          "shap_features": true,
+          "explanation": true,
+          "graph_neighbors": true,
+          "comparison": true,
+          "drug_info": true,
+          "explain_feature": true
+        },
+        "result": {
+          "error": "create_registry.<locals>.<lambda>() got an unexpected keyword argument 'raw_xgboost'"
+        }
+      },
+      {
+        "tool": "explain_risk",
+        "arguments": {
+          "raw_xgboost": true,
+          "shap_features": true,
+          "explanation": true,
+          "graph_neighbors": true,
+          "comparison": true,
+          "drug_info": true,
+          "explain_feature": true
+        },
+        "result": {
+          "error": "create_registry.<locals>.<lambda>() got an unexpected keyword argument 'raw_xgboost'"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "agent": "SingleAgent",
+        "action": "all_tools"
+      }
+    ],
+    "elapsed_seconds": 52.103885000000446
+  },
+  "metrics": {
+    "config": "D_single_agent",
+    "case": "threshold_conflict",
+    "route_correct": null,
+    "model_correct": true,
+    "citation_precision": null,
+    "cited_evidence": null,
+    "numeric_integrity": false,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 0,
+    "llm_calls": 5,
+    "cache_hits": 1,
+    "output_tokens": 424,
+    "seconds": 52.103885000000446,
+    "backend_errors": 0,
+    "schema_errors": 1,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}
