@@ -1,0 +1,20 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Learning curves của bốn mô hình trên Diabetes}}{8}{figure.caption.8}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces So sánh metric test của bốn mô hình trên Diabetes}}{9}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Ma trận nhầm lẫn chuẩn hóa của bốn mô hình trên Diabetes}}{9}{figure.caption.11}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Ảnh mẫu của 10 lớp Fashion-MNIST}}{10}{figure.caption.12}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Learning curves của bốn mô hình trên Fashion-MNIST}}{11}{figure.caption.13}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces So sánh metric test của bốn mô hình trên Fashion-MNIST}}{11}{figure.caption.15}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Ma trận nhầm lẫn chuẩn hóa của bốn mô hình trên Fashion-MNIST}}{12}{figure.caption.16}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces Một số dự đoán sai của mô hình tốt nhất trên Fashion-MNIST}}{13}{figure.caption.17}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Ảnh mẫu của một số lớp đầu tiên trong CIFAR-100}}{15}{figure.caption.18}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces Learning curves của bốn mô hình trên CIFAR-100}}{16}{figure.caption.19}%
+\contentsline {figure}{\numberline {6.3}{\ignorespaces So sánh metric test của bốn mô hình trên CIFAR-100}}{16}{figure.caption.21}%
+\contentsline {figure}{\numberline {6.4}{\ignorespaces Ma trận nhầm lẫn chuẩn hóa của bốn mô hình trên CIFAR-100}}{17}{figure.caption.22}%
+\contentsline {figure}{\numberline {6.5}{\ignorespaces Một số dự đoán sai của mô hình tốt nhất trên CIFAR-100}}{18}{figure.caption.23}%
+\addvspace {10\p@ }

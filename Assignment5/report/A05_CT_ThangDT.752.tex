@@ -17,6 +17,8 @@
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{calc,positioning,shapes.geometric,arrows.meta}
+\usepackage{pgfornament}
+\usepackage{setspace}
 \usepackage{hyperref}
 \usepackage{fancyhdr}
 \usepackage{titlesec}
@@ -27,28 +29,31 @@
 \usepackage{tcolorbox}
 
 \graphicspath{{images/generated/}{images/}}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\contentsname}{Mục lục}
+\renewcommand{\listfigurename}{Danh mục hình ảnh}
+\renewcommand{\listtablename}{Danh mục bảng biểu}
+\renewcommand{\chaptername}{Chương}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\lstlistingname}{Đoạn mã}
 
 \hypersetup{
     colorlinks=true,
-    linkcolor=blue!80!black,
-    citecolor=green!60!black,
-    urlcolor=blue!70!black,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=black,
     pdftitle={Bao Cao Ky Thuat Assignment 05 - CNN, VGG, ResNet va DenseNet},
-    pdfauthor={khoipv.447}
+    pdfauthor={Duong Trong Thang}
 }
 
-\definecolor{codegreen}{rgb}{0,0.6,0}
-\definecolor{codegray}{rgb}{0.5,0.5,0.5}
-\definecolor{codepurple}{rgb}{0.58,0,0.82}
-\definecolor{backcolour}{rgb}{0.96,0.97,0.98}
-
 \lstdefinestyle{mystyle}{
-    backgroundcolor=\color{backcolour},
-    commentstyle=\color{codegreen},
-    keywordstyle=\color{blue!80!black}\bfseries,
-    numberstyle=\tiny\color{codegray},
-    stringstyle=\color{codepurple},
-    basicstyle=\ttfamily\footnotesize,
+    backgroundcolor=\color{white},
+    commentstyle=\color{black},
+    keywordstyle=\color{black}\bfseries,
+    numberstyle=\tiny\color{black},
+    stringstyle=\color{black},
+    basicstyle=\ttfamily\footnotesize\color{black},
     breakatwhitespace=false,
     breaklines=true,
     captionpos=b,
@@ -60,23 +65,23 @@
     showtabs=false,
     tabsize=2,
     frame=single,
-    rulecolor=\color{black!20}
+    rulecolor=\color{black}
 }
 \lstset{style=mystyle}
 
 \titleformat{\chapter}[display]
-  {\normalfont\bfseries\color{blue!80!black}}
+  {\normalfont\bfseries\color{black}}
   {\filleft\Large\bfseries\chaptertitlename\ \thechapter}
   {1ex}
   {\titlerule\vspace{1ex}\filright\LARGE}
   [\vspace{1ex}\titlerule]
 
 \titleformat{\section}
-  {\normalfont\Large\bfseries\color{blue!70!black}}
+  {\normalfont\Large\bfseries\color{black}}
   {\thesection}{1em}{}
 
 \titleformat{\subsection}
-  {\normalfont\large\bfseries\color{black!85}}
+  {\normalfont\large\bfseries\color{black}}
   {\thesubsection}{1em}{}
 
 \pagestyle{fancy}
@@ -91,75 +96,88 @@
 \newcommand{\best}[1]{\textbf{#1}}
 \newcommand{\notebookname}[1]{\textit{#1}}
 
+% Trang bìa được đồng bộ với mẫu đã dùng ở các Assignment gần nhất.
+\newcommand{\decoratedframe}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \draw[line width=1.6pt]
+      ($(current page.north west)+(1.2cm,-1.2cm)$) rectangle
+      ($(current page.south east)+(-1.2cm,1.2cm)$);
+    \draw[line width=0.8pt]
+      ($(current page.north west)+(1.05cm,-1.05cm)$) rectangle
+      ($(current page.south east)+(-1.05cm,1.05cm)$);
+    \node[anchor=north west] at ($(current page.north west)+(1.18cm,-1.00cm)$)
+      {\pgfornament[width=2.2cm]{61}};
+    \node[anchor=north east] at ($(current page.north east)+(-1.18cm,-1.00cm)$)
+      {\pgfornament[width=2.2cm,symmetry=v]{61}};
+    \node[anchor=south west] at ($(current page.south west)+(1.18cm,1.00cm)$)
+      {\pgfornament[width=2.2cm,symmetry=h]{61}};
+    \node[anchor=south east] at ($(current page.south east)+(-1.18cm,1.00cm)$)
+      {\pgfornament[width=2.2cm,symmetry=c]{61}};
+  \end{tikzpicture}%
+}
+
+\newcommand{\fallbacklogo}{%
+  \begin{tikzpicture}
+    \node[text=black,font=\bfseries\fontsize{34}{38}\selectfont,inner sep=1pt] (ptit) {PTIT};
+    \node[star,star points=5,star point ratio=2.2,fill=black,draw=black,
+      minimum size=0.78cm,inner sep=0pt] at ($(ptit.north)+(0.20cm,-0.06cm)$) {};
+    \draw[black,line width=1.1pt]
+      ($(ptit.south west)+(-0.10cm,-0.18cm)$) -- ($(ptit.south east)+(0.10cm,-0.18cm)$);
+    \draw[black,line width=0.45pt]
+      ($(ptit.south west)+(-0.10cm,-0.25cm)$) -- ($(ptit.south east)+(0.10cm,-0.25cm)$);
+  \end{tikzpicture}%
+}
+
+\newcommand{\showlogo}{%
+  \IfFileExists{images/generated/ptit.jpg}
+    {\includegraphics[width=4cm]{ptit.jpg}}
+    {\fallbacklogo}%
+}
+
 % =========================================================================
 % BAT DAU TAI LIEU
 % =========================================================================
 \begin{document}
+\color{black}
 
 % -------------------------------------------------------------------------
 % TRANG BIA
 % -------------------------------------------------------------------------
+\newgeometry{margin=2.2cm}
 \hypersetup{pageanchor=false}
 \begin{titlepage}
+\setstretch{1.3}
+\setlength{\parskip}{6pt}
 \thispagestyle{empty}
-\begin{tikzpicture}[remember picture,overlay]
-    \draw[line width=1.1pt]
-      ($(current page.north west)+(1.45cm,-1.35cm)$)
-      rectangle
-      ($(current page.south east)+(-1.45cm,1.35cm)$);
-    \draw[line width=0.35pt]
-      ($(current page.north west)+(1.60cm,-1.50cm)$)
-      rectangle
-      ($(current page.south east)+(-1.60cm,1.50cm)$);
-\end{tikzpicture}
+\decoratedframe
+\centering
+\vspace*{1.2cm}
 
-\begin{center}
-    \textbf{\fontsize{16}{20}\selectfont
-    HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG}\\[0.15cm]
-    \textbf{\fontsize{15}{19}\selectfont KHOA CÔNG NGHỆ THÔNG TIN 1}\\[0.25cm]
-    \rule{4cm}{0.4pt}
+{\large\textbf{HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG}}\\[4pt]
+{\large\textbf{KHOA CÔNG NGHỆ THÔNG TIN 1}}\\[10pt]
+\rule{7cm}{0.4pt}\\[0.8cm]
 
-    \vspace{0.75cm}
-    \begin{tikzpicture}
-        \node[
-            text=red!80!black,
-            font=\bfseries\fontsize{30}{34}\selectfont,
-            inner sep=1pt
-        ] (ptit) {PTIT};
-        \node[
-            star,
-            star points=5,
-            star point ratio=2.2,
-            fill=yellow!85!orange,
-            draw=yellow!60!black,
-            minimum size=0.72cm,
-            inner sep=0pt
-        ] at ($(ptit.north)+(0.18cm,-0.06cm)$) {};
-        \draw[red!80!black,line width=1.1pt]
-            ($(ptit.south west)+(-0.10cm,-0.18cm)$) --
-            ($(ptit.south east)+(0.10cm,-0.18cm)$);
-        \draw[red!80!black,line width=0.45pt]
-            ($(ptit.south west)+(-0.10cm,-0.25cm)$) --
-            ($(ptit.south east)+(0.10cm,-0.25cm)$);
-    \end{tikzpicture}
+\showlogo\\[0.5cm]
 
-    \vspace{0.55cm}
-    \textbf{\fontsize{17}{21}\selectfont BÁO CÁO MÔN HỌC}\\[0.25cm]
-    \textbf{\fontsize{17}{21}\selectfont PHÁT TRIỂN CÁC HỆ THỐNG THÔNG MINH}\\[0.40cm]
-    \textbf{\fontsize{17}{21}\selectfont ASSIGNMENT 05}
+{\huge\bfseries BÁO CÁO ASSIGNMENT 05}\\[10pt]
+{\Large\bfseries MÔN HỌC: PHÁT TRIỂN HỆ THỐNG THÔNG MINH}\\[10pt]
+{\Large\bfseries ĐỐI CHUẨN CNN, VGG, RESNET VÀ DENSENET}\\[14pt]
 
-    \vspace{1.15cm}
-    \begin{tabular}{>{\bfseries}p{3.8cm}p{6.2cm}}
-        Họ tên: & Phan Văn Khôi \\
-        Mã sinh viên: & B23DCCN447 \\
-        Lớp: & D23CTPM01-B \\
-        Giảng viên: & PGS. TS. Trần Đình Quế \\
-    \end{tabular}
+{\textbf{Lớp D23CTPM01}}\\[6pt]
+{\large\textbf{Giảng viên: Trần Đình Quế}}\\[0.8cm]
 
-    \vfill
-    \textbf{\fontsize{14}{18}\selectfont Hà Nội -- 2026}
-\end{center}
+\begin{spacing}{1.2}
+\setlength{\tabcolsep}{10pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{6.2cm} >{\raggedright\arraybackslash}p{4.2cm}@{}}
+\textbf{Họ và Tên} & \textbf{Dương Trọng Thắng} \\
+\textbf{Mã sinh viên} & \textbf{B23DCCN752} \\
+\end{tabular}
+\end{spacing}
+
+\vfill
+{\large\itshape Hà Nội -- 2026}
 \end{titlepage}
+\restoregeometry
 \hypersetup{pageanchor=true}
 
 % -------------------------------------------------------------------------
@@ -177,31 +195,32 @@
 % -------------------------------------------------------------------------
 % THONG TIN PROJECT
 % -------------------------------------------------------------------------
-\chapter*{Thông Tin Project}
-\addcontentsline{toc}{chapter}{Thông Tin Project}
+\chapter*{Thông tin dự án}
+\addcontentsline{toc}{chapter}{Thông tin dự án}
 
-\noindent\textbf{GitHub project:} \url{https://github.com/KhoiF/PTHTTM}
+\noindent\textbf{GitHub project:} \url{https://github.com/duongthang2710/PTHTTM}
 
 \vspace{0.4cm}
 \noindent
-Báo cáo này tổng hợp kết quả từ ba notebook của Assignment 05:
+Báo cáo hệ thống hóa kết quả thực nghiệm từ ba notebook độc lập của Assignment 05:
 \begin{itemize}
     \item Diabetes:
-    \modelpath{src/Assignment 05/diabets/notebook/}\\
+    \modelpath{Assignment5/diabets/notebook/}\\
     \modelpath{diabetes\_cnn\_benchmark.ipynb};
     \item Fashion-MNIST:
-    \modelpath{src/Assignment 05/Fashion-MNIST/notebook/}\\
+    \modelpath{Assignment5/Fashion-MNIST/notebook/}\\
     \modelpath{fashion\_mnist\_cnn\_benchmark.ipynb};
     \item CIFAR-100:
-    \modelpath{src/Assignment 05/CIFAR-100/notebook/}\\
+    \modelpath{Assignment5/CIFAR-100/notebook/}\\
     \modelpath{cifar100\_cnn\_benchmark.ipynb}.
 \end{itemize}
 
 \noindent
-Mỗi notebook tự chứa lý thuyết, minh họa hàm hợp của CNN, pipeline dữ liệu,
-huấn luyện bốn kiến trúc và đánh giá kết quả trên test set.
-Các hình trong báo cáo được trích từ output đã lưu của chính notebook và đặt tại
-\modelpath{Report/Assignment 05/images/generated}.
+Mỗi notebook triển khai trọn quy trình gồm chuẩn bị dữ liệu, xây dựng bốn kiến trúc,
+huấn luyện với cùng nguyên tắc đánh giá và đo kết quả trên tập test. Phần lý thuyết
+được liên kết trực tiếp với cách cài đặt để làm rõ CNN như một chuỗi hàm hợp. Toàn bộ
+hình minh họa trong báo cáo được lấy từ output đã lưu và tập trung tại
+\modelpath{Assignment5/report/images/generated}.
 \newpage
 
 % =========================================================================
@@ -210,7 +229,8 @@ Các hình trong báo cáo được trích từ output đã lưu của chính no
 \chapter{Cơ Sở Lý Thuyết Về CNN Dưới Dạng Hàm Hợp}
 
 \section{CNN như một chuỗi hàm}
-Một mạng nơ-ron tích chập có thể được nhìn như một hàm hợp nhiều phép biến đổi:
+Có thể biểu diễn một mạng nơ-ron tích chập như chuỗi phép biến đổi liên tiếp, trong
+đó đầu ra của lớp trước trở thành đầu vào của lớp sau:
 \begin{equation}
     \mathbf{x}
     \rightarrow \operatorname{Conv}
@@ -220,10 +240,11 @@ Một mạng nơ-ron tích chập có thể được nhìn như một hàm hợp
     \rightarrow \operatorname{Classifier}
     \rightarrow \hat{\mathbf{y}}.
 \end{equation}
-Trong đó $\mathbf{x}$ là đầu vào, $\hat{\mathbf{y}}$ là xác suất dự đoán.
-Với bài toán ảnh, $\mathbf{x}$ là tensor $H\times W\times C$.
-Với Diabetes, vector 15 đặc trưng được reshape thành chuỗi $(15,1)$ để minh họa Conv1D.
-Cách dùng Conv1D trên dữ liệu bảng chủ yếu phục vụ mục tiêu học kiến trúc, vì thứ tự cột không có quan hệ lân cận tự nhiên như pixel.
+Ở đây, $\mathbf{x}$ ký hiệu dữ liệu đầu vào và $\hat{\mathbf{y}}$ là phân phối hoặc
+xác suất dự đoán. Dữ liệu ảnh được giữ dưới dạng tensor $H\times W\times C$, còn 15
+đặc trưng của Diabetes được chuyển thành $(15,1)$ để có thể minh họa Conv1D. Cách
+biểu diễn này phục vụ mục tiêu khảo sát kiến trúc; các cột của dữ liệu bảng không có
+quan hệ lân cận tự nhiên giống các điểm ảnh.
 
 \section{Convolution, BatchNorm, ReLU và Pooling}
 Với ảnh, phép convolution tạo feature map bằng cách trượt kernel trên vùng cục bộ:
@@ -434,9 +455,10 @@ Mỗi mô hình chọn threshold tối ưu F1 trên validation trước khi đá
     \label{fig:diabetes_learning_curves}
 \end{figure}
 
-Các mô hình đều hội tụ trong giới hạn 30 epoch.
-Basic CNN chạy nhanh nhất nhưng có F1 thấp hơn nhóm kiến trúc sâu.
-Compact DenseNet và Compact ResNet cho PR-AUC gần tương đương, cho thấy các kết nối tắt hoặc nối feature đều hữu ích khi mô hình sâu hơn baseline.
+Trong giới hạn tối đa 30 epoch, cả bốn mô hình đều đạt trạng thái hội tụ theo tiêu
+chí theo dõi. Basic CNN cần ít thời gian nhất, đổi lại F1 thấp hơn các kiến trúc sâu.
+PR-AUC của Compact DenseNet và Compact ResNet gần như tương đương, cho thấy cả cơ chế
+nối tắt lẫn tái sử dụng đặc trưng đều đem lại lợi ích so với baseline tuần tự.
 
 \section{Kết quả benchmark}
 \begin{table}[H]
@@ -472,10 +494,11 @@ Basic CNN & 0.9651 & 0.8630 & 0.8453 & \best{0.7390} & 0.9869 & 0.7886 & 0.9766 
     \label{fig:diabetes_confusion}
 \end{figure}
 
-Compact ResNet đạt F1 cao nhất 0.8060 với threshold 0.865.
-Compact DenseNet đạt balanced accuracy và PR-AUC cao nhất rất sát ResNet.
-Basic CNN có recall cao nhất nhưng specificity và precision thấp hơn, nghĩa là mô hình bắt được nhiều ca dương hơn nhưng tạo nhiều false positive hơn.
-Với ứng dụng y tế, lựa chọn threshold cần phụ thuộc chi phí bỏ sót bệnh so với chi phí cảnh báo sai.
+Compact ResNet đứng đầu về F1 với giá trị 0.8060 tại ngưỡng 0.865. Compact DenseNet
+lại nhỉnh hơn về balanced accuracy và PR-AUC, nhưng khoảng cách so với ResNet rất nhỏ.
+Basic CNN phát hiện được tỷ lệ ca dương cao nhất, song precision và specificity thấp
+hơn nên số cảnh báo sai cũng nhiều hơn. Vì vậy, trong bối cảnh y tế, ngưỡng quyết định
+cần được chọn theo chi phí thực tế giữa bỏ sót ca bệnh và tạo cảnh báo không chính xác.
 
 % =========================================================================
 % CHUONG 5
@@ -508,10 +531,10 @@ Tập test 10,000 ảnh chỉ được dùng sau khi đã chọn best weights b�
     \label{fig:fashion_learning_curves}
 \end{figure}
 
-Fashion-MNIST cân bằng giữa các lớp nên Accuracy và Macro F1 gần nhau.
-Basic CNN học được baseline tốt nhưng kém nhóm mô hình sâu.
-VGG cải thiện nhờ nhiều convolution $3\times3$.
-ResNet đạt kết quả tốt nhất, cho thấy residual connection giúp mô hình sâu hơn ổn định trong cấu hình compact.
+Do Fashion-MNIST có phân bố lớp cân bằng, Accuracy và Macro F1 thu được khá sát nhau.
+Basic CNN tạo một mốc đối chiếu hợp lý nhưng vẫn thấp hơn nhóm kiến trúc sâu. VGG cải
+thiện nhờ xếp chồng nhiều phép tích chập $3\times3$, còn ResNet đạt kết quả cao nhất;
+điều này cho thấy kết nối phần dư hỗ trợ quá trình tối ưu ngay cả ở cấu hình compact.
 
 \section{Kết quả benchmark}
 \begin{table}[H]
@@ -547,9 +570,11 @@ Basic CNN & 0.8743 & 0.8766 & 0.8743 & 0.8746 & 0.3453 & 111,146 & 23 & \best{36
     \label{fig:fashion_confusion}
 \end{figure}
 
-Compact ResNet đạt Macro F1 cao nhất 0.9199 và accuracy 0.9204.
-Compact VGG đứng rất gần với Macro F1 0.9178, trong khi DenseNet thấp hơn dù có ít tham số hơn VGG và ResNet.
-Những nhầm lẫn phổ biến thường xuất hiện giữa shirt, pullover và coat vì các lớp này có silhouette tương tự ở ảnh xám độ phân giải thấp.
+Compact ResNet đạt Accuracy 0.9204 và Macro F1 0.9199, cao nhất trong bốn mô hình.
+Compact VGG bám sát với Macro F1 0.9178; DenseNet dùng ít tham số hơn VGG và ResNet
+nhưng chưa đạt chất lượng tương ứng trong lần chạy này. Ma trận nhầm lẫn cho thấy các
+lỗi tập trung nhiều ở shirt, pullover và coat do hình dáng của chúng khá giống nhau
+trên ảnh xám có độ phân giải thấp.
 
 \begin{figure}[H]
     \centering
@@ -590,9 +615,10 @@ Do số lớp lên tới 100, bài toán khó hơn đáng kể so với Fashion-
     \label{fig:cifar100_learning_curves}
 \end{figure}
 
-Trong giới hạn 20 epoch, tất cả mô hình đều có best epoch bằng 20.
-Điều này cho thấy mô hình vẫn còn khả năng cải thiện nếu tăng số epoch hoặc dùng lịch learning rate dài hơn.
-Dù vậy, benchmark vẫn đủ để so sánh xu hướng: ResNet tốt nhất, VGG đứng thứ hai, DenseNet và Basic CNN thấp hơn.
+Cả bốn mô hình đều đạt best epoch tại epoch 20, đúng bằng giới hạn huấn luyện. Vì vậy,
+kết quả hiện tại chưa phản ánh mức hội tụ tối đa và có thể tiếp tục cải thiện nếu tăng
+ngân sách epoch hoặc dùng lịch learning rate dài hơn. Trong cùng điều kiện đã chạy,
+thứ tự tương đối vẫn rõ ràng: ResNet dẫn đầu, tiếp theo là VGG, DenseNet và Basic CNN.
 
 \section{Kết quả benchmark}
 \begin{table}[H]
@@ -628,9 +654,11 @@ Basic CNN & 0.3156 & 0.3639 & 0.3156 & 0.3035 & 2.7271 & 123,332 & 20 & \best{37
     \label{fig:cifar100_confusion}
 \end{figure}
 
-Compact ResNet đạt Macro F1 0.5055 và accuracy 0.5062, cao nhất trong bốn mô hình.
-Khoảng cách giữa ResNet và Basic CNN hơn 20 điểm phần trăm accuracy, cho thấy dữ liệu nhiều lớp cần kiến trúc có khả năng truyền gradient tốt.
-Tuy nhiên, CIFAR-100 vẫn còn khó trong cấu hình compact 20 epoch; nhiều lớp có hình dạng hoặc ngữ nghĩa gần nhau dễ bị nhầm.
+Compact ResNet tiếp tục dẫn đầu với Accuracy 0.5062 và Macro F1 0.5055. So với Basic
+CNN, độ chính xác tăng hơn 20 điểm phần trăm, phản ánh vai trò của khả năng truyền
+gradient khi số lớp mục tiêu lớn. Dẫu vậy, CIFAR-100 vẫn là bài toán khó đối với mô
+hình compact chỉ huấn luyện 20 epoch; nhiều lớp có hình dạng hoặc ngữ nghĩa gần nhau
+nên vẫn xuất hiện tỷ lệ nhầm lẫn đáng kể.
 
 \begin{figure}[H]
     \centering
@@ -662,10 +690,12 @@ CIFAR-100 & Compact ResNet & Macro-F1 & \best{0.5055} & 0.5062 & 710,468 & 2,018
 }
 \end{table}
 
-Trong cả ba dataset, Compact ResNet là mô hình có metric chính cao nhất.
-Kết quả này phù hợp với trực giác lý thuyết: residual connection giúp mô hình sâu hơn vẫn tối ưu ổn định.
-VGG cũng mạnh trên ảnh, đặc biệt Fashion-MNIST, nhưng thiếu shortcut nên khó vượt ResNet trong cùng số epoch.
-DenseNet có số tham số thấp hơn ResNet ở cả ba dataset, nhưng trong các lần chạy này chưa đạt score cao nhất.
+Trên cả ba bộ dữ liệu, metric chính đều đạt giá trị cao nhất với Compact ResNet. Kết
+quả thực nghiệm phù hợp với vai trò của residual connection: thông tin và gradient có
+thể đi qua nhánh tắt, nhờ đó mạng sâu được tối ưu ổn định hơn. VGG vẫn cho kết quả tốt,
+đặc biệt trên Fashion-MNIST, nhưng không vượt ResNet trong cùng ngân sách huấn luyện.
+DenseNet tiết kiệm tham số hơn ResNet ở cả ba bài toán, song chưa đứng đầu về điểm số
+trong các cấu hình compact đã kiểm thử.
 
 \section{So sánh theo độ khó dữ liệu}
 Diabetes có accuracy cao vì lớp âm chiếm đa số, nhưng F1 chỉ quanh 0.80 do bài toán mất cân bằng.
@@ -701,16 +731,23 @@ Metric & Accuracy, macro metric, F1, AUC và thời gian & So sánh chất lư�
 \end{table}
 
 \section{Kết luận}
-Báo cáo đã xây dựng và đối chuẩn bốn kiến trúc CNN compact trên ba dataset của Assignment 05.
-Các kết luận chính gồm:
+Báo cáo đã triển khai cùng một quy trình đối chuẩn cho bốn kiến trúc CNN compact trên
+ba bộ dữ liệu có đặc điểm khác nhau. Từ số liệu thực nghiệm có thể rút ra các nhận xét:
 \begin{enumerate}
-    \item CNN có thể được hiểu thống nhất dưới dạng hàm hợp từ convolution, BatchNorm, ReLU, pooling đến classifier.
-    \item VGG tăng năng lực biểu diễn bằng cách chồng nhiều convolution $3\times3$.
-    \item ResNet đạt kết quả tốt nhất trên cả Diabetes, Fashion-MNIST và CIFAR-100 nhờ residual connection.
-    \item DenseNet có lợi thế tái sử dụng feature và số tham số thấp hơn ResNet, nhưng chưa thắng trong các cấu hình compact đã chạy.
-    \item Độ khó dữ liệu tăng rõ từ Fashion-MNIST sang CIFAR-100, thể hiện qua Macro F1 giảm từ 0.9199 xuống 0.5055.
+    \item Chuỗi convolution, BatchNorm, ReLU, pooling và classifier cung cấp một cách
+    nhìn thống nhất về CNN dưới dạng hàm hợp.
+    \item VGG nâng năng lực biểu diễn bằng nhiều lớp tích chập $3\times3$ liên tiếp,
+    trong khi ResNet bổ sung nhánh tắt để hỗ trợ tối ưu mạng sâu.
+    \item Compact ResNet đạt metric chính tốt nhất trên Diabetes, Fashion-MNIST và
+    CIFAR-100 trong đúng các cấu hình đã chạy.
+    \item DenseNet tái sử dụng đặc trưng và cần ít tham số hơn ResNet, nhưng lợi thế
+    này chưa chuyển thành điểm số cao nhất ở benchmark hiện tại.
+    \item Khi chuyển từ Fashion-MNIST sang CIFAR-100, Macro F1 giảm từ 0.9199 xuống
+    0.5055, thể hiện tác động của số lớp lớn và độ khó phân loại fine-grained.
 \end{enumerate}
 
-Hướng mở rộng gồm chạy nhiều seed để báo cáo độ ổn định, tăng epoch cho CIFAR-100, thử lịch cosine decay, mixup/cutout và so sánh thêm với mô hình tabular chuyên dụng cho Diabetes.
+Trong bước tiếp theo, benchmark nên được lặp trên nhiều seed để định lượng độ ổn định,
+tăng số epoch cho CIFAR-100, thử cosine decay cùng mixup hoặc cutout, đồng thời bổ sung
+các mô hình chuyên cho dữ liệu bảng để việc đối chiếu trên Diabetes có ý nghĩa thực tế hơn.
 
 \end{document}

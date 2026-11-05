@@ -1,0 +1,40 @@
+\contentsline {chapter}{Thông tin dự án}{1}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}Cơ Sở Lý Thuyết Về CNN Dưới Dạng Hàm Hợp}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}CNN như một chuỗi hàm}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Convolution, BatchNorm, ReLU và Pooling}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Classifier và xác suất đầu ra}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Backpropagation và tối ưu}{3}{section.1.4}%
+\contentsline {chapter}{\numberline {2}Các Kiến Trúc Phát Triển Từ CNN}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Basic CNN}{4}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Compact VGG}{4}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Compact ResNet}{4}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Compact DenseNet}{4}{section.2.4}%
+\contentsline {chapter}{\numberline {3}Thiết Kế Thực Nghiệm Và Benchmark}{6}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Dataset và nhiệm vụ}{6}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Tiền xử lý và chống data leakage}{6}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Cấu hình huấn luyện}{6}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Metric đánh giá}{7}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Thực Nghiệm Trên Diabetes}{8}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Đặc điểm dữ liệu}{8}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Tiền xử lý và mô hình}{8}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Diễn biến huấn luyện}{8}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Kết quả benchmark}{9}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Ma trận nhầm lẫn và phân tích lỗi}{9}{section.4.5}%
+\contentsline {chapter}{\numberline {5}Thực Nghiệm Trên Fashion-MNIST}{10}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Khảo sát dữ liệu}{10}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Tiền xử lý và cấu hình}{10}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Diễn biến huấn luyện}{11}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Kết quả benchmark}{11}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Ma trận nhầm lẫn và phân tích lỗi}{12}{section.5.5}%
+\contentsline {chapter}{\numberline {6}Thực Nghiệm Trên CIFAR-100}{14}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Khảo sát dữ liệu}{14}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Tiền xử lý và cấu hình}{15}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Diễn biến huấn luyện}{16}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Kết quả benchmark}{16}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Ma trận nhầm lẫn và phân tích lỗi}{17}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Tổng Hợp Đối Chuẩn Và Kết Luận}{19}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Tổng hợp kết quả chính}{19}{section.7.1}%
+\contentsline {section}{\numberline {7.2}So sánh theo độ khó dữ liệu}{19}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Công bằng và giới hạn của benchmark}{19}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Kiểm toán khả năng tái lập}{20}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Kết luận}{20}{section.7.5}%
