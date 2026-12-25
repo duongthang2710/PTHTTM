@@ -17,7 +17,7 @@ def prepare(reference=None):
     }
     manifest = {
         "imported_at": datetime.now(timezone.utc).isoformat(),
-        "reference_author": "Phan Văn Khôi, B23DCCN447",
+        "project_author": "Dương Trọng Thắng, B23DCCN752",
         "reuse": "data only; code, models, graphs, metrics and evaluation outputs are independently rebuilt",
         "catalog_url": "https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset",
         "license_status": "Original CSV provenance and redistribution license not independently verified",

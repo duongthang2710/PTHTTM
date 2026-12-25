@@ -1,6 +1,6 @@
 # Nguồn dữ liệu và tài nguyên
 
-Tác giả bản triển khai: Dương Trọng Thắng, B23DCCN752. Bài tham khảo của Phan Văn Khôi (B23DCCN447), được người dùng chỉ định ở `Reference/PTHTTM/src/Project`.
+Dương Trọng Thắng, B23DCCN752, là tác giả bản triển khai Project 01. Dự án sử dụng dữ liệu từ tài liệu tham khảo *Báo cáo Project: Hệ đa agent dự đoán nguy cơ bệnh tiểu đường* trong `Reference/PTHTTM/src/Project`.
 
 ## Dữ liệu huấn luyện
 
