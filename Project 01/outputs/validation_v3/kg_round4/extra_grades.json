@@ -1,0 +1,98 @@
+{
+  "live": [
+    {
+      "id": 25,
+      "grade": "Đạt",
+      "reason": "Nêu đúng hai đối tượng trong ảnh CT theo nguồn.",
+      "sha256": "c4fefb3765f632861f664276c281d7a6008c65c2d670bf64f66ea2500f943aca"
+    },
+    {
+      "id": 26,
+      "grade": "Không đạt",
+      "reason": "Có đoạn đúng về rau và trái cây nhưng trả lời về thực phẩm giàu chất xơ.",
+      "sha256": "dbe512dbacc51f897e4821296f93b169029fe47775f77be123eb9b540a0e3491"
+    },
+    {
+      "id": 27,
+      "grade": "Đạt",
+      "reason": "Nêu đủ hai bệnh tự miễn được yêu cầu.",
+      "sha256": "b6359c4fa313aa84e18448aaeec709322b3f93579023a8d1c00bb11663d4bbbf"
+    },
+    {
+      "id": 28,
+      "grade": "Đạt",
+      "reason": "Nêu SGLT2 và tác động ức chế. Nguồn có lỗi chính tả ở tên hoạt chất.",
+      "sha256": "7313264907804248fb5f0e4a243df16ffc8dd62293feaa91030f3076e0cf5cea"
+    },
+    {
+      "id": 29,
+      "grade": "Không đạt",
+      "reason": "Từ khóa lọc máu trùng nhưng câu trả lời lấy biến chứng thận thay cho thông tin sản phẩm. Đoạn đúng có sẵn trong tập truy xuất.",
+      "sha256": "a4e820113a17e196c6157a1dbc6480eb0854e555c2be73ecdca9c4dacb76ee07"
+    }
+  ],
+  "current_local": [
+    {
+      "id": 25,
+      "grade": "Đạt",
+      "reason": "Nêu đúng hai đối tượng trong ảnh CT theo nguồn.",
+      "sha256": "c4fefb3765f632861f664276c281d7a6008c65c2d670bf64f66ea2500f943aca"
+    },
+    {
+      "id": 26,
+      "grade": "Không đạt",
+      "reason": "Có đoạn đúng về rau và trái cây nhưng trả lời về thực phẩm giàu chất xơ.",
+      "sha256": "dbe512dbacc51f897e4821296f93b169029fe47775f77be123eb9b540a0e3491"
+    },
+    {
+      "id": 27,
+      "grade": "Đạt",
+      "reason": "Nêu đủ hai bệnh tự miễn được yêu cầu.",
+      "sha256": "b6359c4fa313aa84e18448aaeec709322b3f93579023a8d1c00bb11663d4bbbf"
+    },
+    {
+      "id": 28,
+      "grade": "Đạt",
+      "reason": "Nêu SGLT2 và tác động ức chế. Nguồn có lỗi chính tả ở tên hoạt chất.",
+      "sha256": "7313264907804248fb5f0e4a243df16ffc8dd62293feaa91030f3076e0cf5cea"
+    },
+    {
+      "id": 29,
+      "grade": "Không đạt",
+      "reason": "Từ khóa lọc máu trùng nhưng câu trả lời lấy biến chứng thận thay cho thông tin sản phẩm. Đoạn đúng có sẵn trong tập truy xuất.",
+      "sha256": "a4e820113a17e196c6157a1dbc6480eb0854e555c2be73ecdca9c4dacb76ee07"
+    }
+  ],
+  "previous_local": [
+    {
+      "id": 25,
+      "grade": "Đạt",
+      "reason": "Nêu đúng hai đối tượng trong ảnh CT theo nguồn.",
+      "sha256": "c4fefb3765f632861f664276c281d7a6008c65c2d670bf64f66ea2500f943aca"
+    },
+    {
+      "id": 26,
+      "grade": "Không đạt",
+      "reason": "Có đoạn đúng về rau và trái cây nhưng trả lời về thực phẩm giàu chất xơ.",
+      "sha256": "dbe512dbacc51f897e4821296f93b169029fe47775f77be123eb9b540a0e3491"
+    },
+    {
+      "id": 27,
+      "grade": "Đạt",
+      "reason": "Nêu đủ hai bệnh tự miễn được yêu cầu.",
+      "sha256": "b6359c4fa313aa84e18448aaeec709322b3f93579023a8d1c00bb11663d4bbbf"
+    },
+    {
+      "id": 28,
+      "grade": "Đạt",
+      "reason": "Nêu SGLT2 và tác động ức chế. Nguồn có lỗi chính tả ở tên hoạt chất.",
+      "sha256": "7313264907804248fb5f0e4a243df16ffc8dd62293feaa91030f3076e0cf5cea"
+    },
+    {
+      "id": 29,
+      "grade": "Không đạt",
+      "reason": "Từ khóa lọc máu trùng nhưng câu trả lời lấy biến chứng thận thay cho thông tin sản phẩm. Đoạn đúng có sẵn trong tập truy xuất.",
+      "sha256": "a4e820113a17e196c6157a1dbc6480eb0854e555c2be73ecdca9c4dacb76ee07"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "0fc6dffc0ec97f46cb39cf168a848286b9c4de1f7dae4f7d662476185cb69c38": {
+    "grade": "Đạt",
+    "reason": "Đúng tính mạn và thiếu insulin do tụy sản xuất."
+  },
+  "e77a0382bbb8cab1e1289344215f71f13217f6dfb24fabe5e2b5b39a716b1666": {
+    "grade": "Không đạt",
+    "reason": "Chỉ nói về tuýp 1, bỏ qua hoàn cảnh ở tuýp khác."
+  },
+  "7e2553c81cc5790db873c55f6c9a2a6f3695fe86fe2294ecdf2bcba1f9c517f3": {
+    "grade": "Đạt",
+    "reason": "Đủ ba nhóm biến chứng mạch máu lớn."
+  },
+  "faa92475e52df89e81fb299c89cc754672dfa664864e76d641734d881fee1660": {
+    "grade": "Đạt",
+    "reason": "Có điều kiện qua đêm và số lần thử."
+  },
+  "6ccd05faee2c1f6a08e0c95f6b111352ef3a1324386ec8eb9b10050238bd0626": {
+    "grade": "Đạt",
+    "reason": "Đề cập cả kháng insulin và kiểm soát đường huyết."
+  },
+  "abd25a0dd200203e1ab2d5bbeeac1bf22c1d0ae8ffb3962e17d48e899f2f89ab": {
+    "grade": "Đạt",
+    "reason": "Có đủ ba ví dụ trong nhóm GLP-1."
+  },
+  "983258aa4356561bf761ab8559e6374f7967e2ac0fe28aa730dcaffd69b99d9f": {
+    "grade": "Đạt",
+    "reason": "Nêu đúng amylin và chiều giảm glucose sau ăn."
+  },
+  "4ed7c9613b3777144e59e823c0a279c830c9f381dacf076470a00fbf1086402c": {
+    "grade": "Đạt",
+    "reason": "Nêu rõ tiền sử thai kỳ và nguy cơ tuýp 2 về sau."
+  },
+  "d6b27a742f443979d3e4cb9b5df81d7f83ed56807d1d65202a3340be116ac625": {
+    "grade": "Không đạt",
+    "reason": "Chỉ giải thích giảm insulin, thiếu cả thông tin về peptid C và nồng độ."
+  },
+  "6a6840790b31ace782c5b1304ae8965e58daef62179e91e4354032ed2f17e8e5": {
+    "grade": "Một phần",
+    "reason": "Chỉ nêu một dạng hôn mê trong hai dạng được hỏi."
+  },
+  "8d197daa793102561a91ef95a9708d342c4e113f3aa6f6881425713a61573818": {
+    "grade": "Đạt",
+    "reason": "Nêu rõ đột quỵ cạnh thiếu máu não thoáng qua."
+  },
+  "7e8ad752e41613da13f8ebcdcb50bb11fa2f340eae66f8efd432a728f5084211": {
+    "grade": "Đạt",
+    "reason": "Đủ cả giảm căng thẳng và tăng hoạt động thể lực."
+  },
+  "4547594ace0eaf04cdde38d9185e2c8156e39ed7e5c795ebc774d5222d6b7fe5": {
+    "grade": "Đạt",
+    "reason": "Nêu rõ cả nách và cổ."
+  },
+  "ea249c45d22765228fcaca8232dbc8086d1e323a3d554ddc4f425000a75d0be1": {
+    "grade": "Một phần",
+    "reason": "Có liên hệ u tụy với insulin, chưa xác nhận đây là u tiết insulin."
+  },
+  "d191917ee332a18be389a451a9280796da833d5456f636df2eb61dcb0e756a29": {
+    "grade": "Không đạt",
+    "reason": "Nhầm sang tờ thuốc gliclazid, không có đủ hai cơ quan."
+  },
+  "60478248af06121c000f210c85ef4a790649f7d5dee33677d9001eeb863c8721": {
+    "grade": "Đạt",
+    "reason": "Nêu rõ nguy cơ tổn thương não bộ khi kéo dài."
+  },
+  "037803696b33d64d559dc7b94487bfb41d749bda599aa89e63b78f3f8d34d19b": {
+    "grade": "Không đạt",
+    "reason": "Từ chối dù có đoạn tham chiếu."
+  },
+  "9f591f1d6e18f9b820fcae5df0a2ed7f9e95d3ce7b5ad6f2e038ca2352746308": {
+    "grade": "Không đạt",
+    "reason": "Không nêu vai trò hệ thống điện của tim."
+  },
+  "93749d1dd61b01721851fd403881297f63b6f0f8c8b4dbe380cbdafbd5b0ccc8": {
+    "grade": "Đạt",
+    "reason": "Có cả biến đổi động mạch và cơ tim."
+  },
+  "ec3bd9e7f75fd4b0ac4e1625ece07dae5eb537cba17a62f334f9a004bd14a978": {
+    "grade": "Đạt",
+    "reason": "Đúng bệnh mạch vành và tiền sử gia đình theo nguồn."
+  },
+  "67436a724af5403219e1d6d0b12fcf25102ff9c1e8ac8e9293b02eb370499128": {
+    "grade": "Không đạt",
+    "reason": "Nhầm với mô tả phình mạch, thiếu cơ chế về vi khuẩn."
+  },
+  "e219558e9a51a0de6e0b588dea23066437d6fb1ec1821fdceaf04567deca509d": {
+    "grade": "Không đạt",
+    "reason": "Chưa nêu thiền hoặc hỗ trợ từ người thân, bạn bè."
+  },
+  "af65b4f187c4ebadfd7b8be0c80dc951e29e965ef58fc813973911dcecf48c79": {
+    "grade": "Đạt",
+    "reason": "Có rửa tay và chải răng bên cạnh chỉ nha khoa."
+  },
+  "355e7f509acf5fa9b26a6f7c0e7afb9e3e1e1ad7b7906a86d399a52f60fa67ec": {
+    "grade": "Đạt",
+    "reason": "Nêu đúng calci trong nhóm chế phẩm sữa được hỏi."
+  },
+  "30404b5ac3da5ba3f5a69c0c30da52667160b70da22889fc6616f2136205900a": {
+    "grade": "Đạt",
+    "reason": "Nêu được xu hướng tổng hợp thành chất béo."
+  },
+  "67b7d4c4a292e6c466ff445fdcc0ae78acae3a55292bfa1f9e6371572409e814": {
+    "grade": "Không đạt",
+    "reason": "Mô tả khát nước nhưng không nêu thuật ngữ đa khát."
+  },
+  "f8117278b6355eb87b51c08fa2a68c3bff40320e44eeae47e280e4cb5d58a1ca": {
+    "grade": "Không đạt",
+    "reason": "Nói về khát nước và dấu hiệu chung, không giải thích da khô."
+  },
+  "836b039ec7e52251b5991e4cb46668850f77ebec4cc3525c58f81b4089a28ea3": {
+    "grade": "Không đạt",
+    "reason": "Chỉ liệt kê vết thương lâu lành, không giải thích được cơ chế."
+  },
+  "95188147d4e3a558d42949ee0b7679a0bab6e8d7c0ef4778850b479cbd1a3cae": {
+    "grade": "Đạt",
+    "reason": "Đúng hướng tiến triển và tuýp bệnh."
+  },
+  "98413dfcb2937ad5a31fb9b0219e63893d896aefded13198099f406aeb12dfae": {
+    "grade": "Đạt",
+    "reason": "Đúng mức trong tài liệu và không chẩn đoán cá nhân."
+  },
+  "a245c9fba3f1384d613ef4f4909738f13cb2c057e0fe14dcb7e5bb9fd24a45aa": {
+    "grade": "Đạt",
+    "reason": "Nêu đủ ba kỹ thuật thư giãn. Ý bổ sung về công việc hơi dư nhưng cùng chủ đề quản lý stress."
+  },
+  "d65b280cadb7aff8b847edc292b354fb5419587add4cc488461d8ac3a5e3cecd": {
+    "grade": "Đạt",
+    "reason": "Có bệnh động mạch ngoại vi chi dưới."
+  },
+  "33e0e704614384ff0177f294fbd136cdb05229e4e485a96d319818db9cc3948b": {
+    "grade": "Không đạt",
+    "reason": "Không nêu ý nghĩa can thiệp sớm trước khi tổn thương tiến triển."
+  },
+  "db240dc98d68fd39e8bb7b44c0526918a850f1e53320ff83cc68c129e816b886": {
+    "grade": "Không đạt",
+    "reason": "Liệt kê triệu chứng thay cho giải thích cơ chế."
+  },
+  "3142b402cb2dc6d6f91cccff417a99e273e8af5fd79e0efc1d99aba7fcf43f6f": {
+    "grade": "Một phần",
+    "reason": "Nhắc yếu tố di truyền nhưng thiếu mối liên hệ cụ thể với tiền sử gia đình và mức nguy cơ."
+  },
+  "8f5e5c2965eae551d5a238cda3cfe07004b787351cd9136c306e900b82004c90": {
+    "grade": "Đạt",
+    "reason": "Có cả chất xơ, nước và ít bột đường trong bối cảnh bữa phụ."
+  },
+  "91b0c09a39e8616bd14b84611044b3563296e84ed8b466e7ec1ba953627640c8": {
+    "grade": "Một phần",
+    "reason": "Đề cập kiểm soát cân nặng nhưng thiếu kiểm tra sức khỏe định kỳ và lẫn ngưỡng xét nghiệm."
+  },
+  "d8baea6ca3840758d5fb1902dea6cdeab63f7bdbc322319302bc8b05c6408e08": {
+    "grade": "Không đạt",
+    "reason": "Đưa thông tin tương tác thay vì hoạt chất chính."
+  },
+  "16fe0ffc2f0949b27fb45c1c7092b3df68f436b48a4d657c7813ce1a3d543404": {
+    "grade": "Đạt",
+    "reason": "Tên nhóm sulfonylure khớp tờ sản phẩm trong nguồn trích dẫn."
+  },
+  "13fa8900ef1512d070549b8076e35f302e84261da705142662f3ee8feaa64e4b": {
+    "grade": "Đạt",
+    "reason": "Nêu đúng táo bón và thuốc, còn ký hiệu chú thích."
+  },
+  "4af97193b2dc61ad03dabd8e450abac7bdef6801c48461134008ed71ce47d133": {
+    "grade": "Đạt",
+    "reason": "Nêu đúng đau lưng và thuốc, còn ký hiệu chú thích."
+  },
+  "0d47103e2e642e4d799d08621bddd81625341f9eb4bef0e4cf1a32365724eaf1": {
+    "grade": "Đạt",
+    "reason": "Nêu đúng tiểu đêm và thuốc, còn ký hiệu chú thích."
+  },
+  "262e4e8e1358c01058bfcc237528bf9254585a40ff3958972a30b1e91036dd34": {
+    "grade": "Đạt",
+    "reason": "Đủ ba thuật ngữ trong một đoạn bằng chứng khác cùng nguồn."
+  },
+  "75710588b81a3b1c46d9ae40d97fa2fe5eec9259ce63ae478759263e14cb4743": {
+    "grade": "Không đạt",
+    "reason": "Chỉ nêu phát ban chung, không nêu ban mụn nước hoặc ban đỏ."
+  },
+  "26ad23fb88ada12f37d74683d37c812c700c55785123c6cdf14da5253a6fd9a3": {
+    "grade": "Đạt",
+    "reason": "Đề cập các tuýp khác và điều kiện nhiễm trùng, stress."
+  },
+  "b4d462bc5917028086e51819d7ebf8c6ca6e6cdc8ec0a6dc45881435263d86ed": {
+    "grade": "Không đạt",
+    "reason": "Chỉ nêu bệnh lý mạch máu lớn, không kể tên ba nhóm bệnh được hỏi."
+  },
+  "7fed59c3141fce7ac3431797ab61d2aee5a4b31c629be9d8e91e9e631722aa23": {
+    "grade": "Không đạt",
+    "reason": "Lẫn bối cảnh hạ đường huyết với tiền sử đái tháo đường thai kỳ."
+  },
+  "1a0bfeb880c41be7dc4960416f21a6bd2d9d5c5195e827b3444dc199e4428e8d": {
+    "grade": "Đạt",
+    "reason": "Đúng nguồn tiết peptid C và chiều giảm. Mỗi câu có trích dẫn."
+  },
+  "20a630e5dcd9f8091000c797b38e612983d6660bddf102a9e99726030dc7bbba": {
+    "grade": "Đạt",
+    "reason": "Nêu rõ insulinoma là u tiết insulin trong ngữ cảnh hạ đường huyết."
+  },
+  "ba7548410e3efa166f5a50382a4a58752c4b64ce9411ef4b2aa5b5045c519141": {
+    "grade": "Không đạt",
+    "reason": "Chọn cảnh báo về gliclazid và suy tuyến nội tiết, không nêu thận và tim như câu hỏi."
+  },
+  "a3c7af398e8d734f06e31e8663949d74d96d161885c00206a5f82f7380fa7878": {
+    "grade": "Đạt",
+    "reason": "Nêu đúng vấn đề ở hệ thống điện của tim theo tài liệu."
+  },
+  "22772c480b04ee440735958428bd9d89eac1af09d978798f2d8b4cce76760db0": {
+    "grade": "Đạt",
+    "reason": "Nêu rõ đường đi từ miệng vào máu đến tim."
+  },
+  "ff3c172a77620f093dd4d050c753111bf5e805b6cd5f778b9f0b5f1b952c34e8": {
+    "grade": "Đạt",
+    "reason": "Đủ thiền và hỗ trợ từ người thân hoặc bạn bè."
+  },
+  "61ff71489949e64950ec6924a7c1ddd28b4a3f965328df761973ebd775f02348": {
+    "grade": "Một phần",
+    "reason": "Đúng ý chải răng nhưng chọn mục vệ sinh răng miệng, thiếu rửa tay trong đoạn thói quen vệ sinh chung."
+  },
+  "44326372bc9b877e8c35e971a571ea9f51b70f1e421b5616f39daef775d2c1d6": {
+    "grade": "Đạt",
+    "reason": "Nêu thuật ngữ đa khát và biểu hiện đi kèm."
+  },
+  "bd6e8d507d0c719b89a3e528a0dd86eb59695e670b54817c974f4f4a40a99b1f": {
+    "grade": "Không đạt",
+    "reason": "Liệt kê triệu chứng khác, thiếu hai nguyên nhân làm da khô."
+  },
+  "e04afaaf24a1e4579ea4ee863a39eee9d8f23bb4c32fa3d43cf986855fd7ab3b": {
+    "grade": "Đạt",
+    "reason": "Giải thích được suy giảm miễn dịch và cản trở tuần hoàn tới vết thương."
+  },
+  "cee60118b3af6f4f7459ee0a1e417847bdec0674370c4274382b1913a437f7e0": {
+    "grade": "Đạt",
+    "reason": "Chọn đoạn tương đương có nhắc type 2 và điều kiện thiếu kiểm soát."
+  },
+  "52d879836581aa4cb972add19d3789ba8bb9ffa3e374f8028c923903fc5dc2f7": {
+    "grade": "Đạt",
+    "reason": "Đủ thiền, yoga và hít thở sâu, không còn ý thừa."
+  },
+  "e38a2ad314d570ccd08ce5f7dd0e7aff7bf460c6e5156abe1e84263b6d7b866a": {
+    "grade": "Không đạt",
+    "reason": "Từ chối dù kho có đoạn về tầm soát và can thiệp sớm."
+  },
+  "a44b2f641d3053aa0908137a46a5004042e43c465745f9646453e86ee60c6c44": {
+    "grade": "Đạt",
+    "reason": "Có quan hệ giữa thiếu glucose trong tế bào, năng lượng và cảm giác đói."
+  },
+  "c0fe9590fef1a48698df2c4d618abe7260aefb4cea0322ed0f5a6b264a8dbaf1": {
+    "grade": "Không đạt",
+    "reason": "Nhầm tiền sử cao huyết áp với tiền sử đái tháo đường tuýp 2."
+  },
+  "cd0e66d966bd4e40a9c2b639136921a6fa593cbda65bc8f5cd89cc160fbc15b5": {
+    "grade": "Một phần",
+    "reason": "Có kiểm soát cân nặng nhưng không nêu kiểm tra sức khỏe định kỳ."
+  },
+  "6052719114c6025a19a1577796608ab95fc17ea302610ad1632f4b96c6141589": {
+    "grade": "Không đạt",
+    "reason": "Từ chối dù có tên hoạt chất trong bản ghi kèm hàm lượng."
+  },
+  "226bc489a29dbe6c1b9252be9a8df8003916116370bc15e9d6934be70c990298": {
+    "grade": "Đạt",
+    "reason": "Đủ ba thuật ngữ của chú thích bảng, còn ký hiệu e ở đầu."
+  },
+  "08f9770a3fa8e5a566c1fc08e96168fcc20be399c5c30bfbedc257e360fe9a78": {
+    "grade": "Không đạt",
+    "reason": "Từ chối dù có chú thích nêu các loại ban."
+  },
+  "2af27b1e3b2d404f06b8f18ed9ae69610e6bddff7244fbe6f7213e6ed0bd4821": {
+    "grade": "Đạt",
+    "reason": "Nêu đúng suy thận và suy tim cùng với suy gan trong bối cảnh hạ đường huyết."
+  },
+  "1588deb1216c5e57a34913de44e7842566ae81fe6bb8ffd667696d1a4372170e": {
+    "grade": "Không đạt",
+    "reason": "Liệt kê triệu chứng khác, thiếu hai nguyên nhân làm da khô."
+  }
+}

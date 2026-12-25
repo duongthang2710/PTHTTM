@@ -1,5 +1,6 @@
 import math
 import re
+import unicodedata
 from pydantic import BaseModel, Field
 from ..settings import FEATURES, SCREENING
 from ..knowledge.schema import normalized
@@ -58,21 +59,34 @@ def validate_profile(profile):
     return p
 
 
+def explicit_gender(text):
+    raw = unicodedata.normalize("NFC", text.lower())
+    if re.search(r"\b(nữ|nu|female)\b", raw):
+        return "Female"
+    # Keep accents and exclude unaccented durations such as "5 nam".
+    if re.search(r"\b(nam|male)\b", re.sub(r"\d\s*nam\b", "", raw)):
+        return "Male"
+    if re.search(r"\bgioi tinh (?:la )?khac\b", normalized(raw)):
+        return "Other"
+
+
 def extract_regex(text):
     q = normalized(text)
-    raw = text.lower().replace(",", ".")
+    raw = unicodedata.normalize("NFC", text.lower()).replace(",", ".")
     result = {}
-    if re.search(r"\b(nữ|nu|female)\b", text.lower()):
-        result["gender"] = "Female"
-    elif re.search(r"\b(nam|male)\b", q):
-        result["gender"] = "Male"
+    if gender := explicit_gender(text):
+        result["gender"] = gender
     for feature, pattern in [
         ("age", r"(\d+(?:\.\d+)?)\s*(?:tuổi|tuoi)"),
         ("bmi", r"bmi\s*(?:là|la|=|:)?\s*(\d+(?:\.\d+)?)"),
         ("HbA1c_level", r"(?:hba1c|a1c)\s*(?:là|la|=|:)?\s*(\d+(?:\.\d+)?)"),
         (
             "blood_glucose_level",
-            r"(?:đường huyết|đường máu|glucose|duong huyet)\s*(?:là|la|=|:)?\s*(\d+(?:\.\d+)?)",
+            (
+                r"(?:đường huyết|đường máu|glucose|duong huyet|duong mau)"
+                r"\s*(?:\(?\s*(?:lúc đói|luc doi|bất kỳ|bat ky|fasting|random)\s*\)?)?"
+                r"\s*(?:là|la|=|:)?\s*(\d+(?:\.\d+)?)"
+            ),
         ),
         ("weight_kg", r"(\d+(?:\.\d+)?)\s*kg"),
         ("height_cm", r"(\d{3}(?:\.\d+)?)\s*cm"),
@@ -102,9 +116,9 @@ def extract_regex(text):
         result["smoking_history"] = "current"
     if "mmol" in q:
         result["glucose_unit"] = "mmol/L"
-    if "luc doi" in q:
+    if "luc doi" in q or "fasting" in q:
         result["glucose_context"] = "fasting"
-    elif "bat ky" in q:
+    elif "bat ky" in q or "random" in q:
         result["glucose_context"] = "random"
     return result
 
@@ -135,6 +149,8 @@ def anchored_proposal(proposal, question):
     ]
     anchored = {}
     for key, value in proposal.items():
+        if key == "gender" and value != explicit_gender(question):
+            continue
         if key not in mentions or not any(term in q for term in mentions[key]):
             continue
         if key in [
@@ -158,7 +174,33 @@ def anchored_proposal(proposal, question):
 def collect(question, form, history, client):
     extracted = extract_regex(question)
     notes = []
-    if client.backend != "offline":
+    # A field name such as HbA1c is not a patient value. Do not ask the LLM
+    # to fill a profile when the question only asks to explain the form.
+    numeric_value = re.search(r"(?<![\w])\d+(?:[.,]\d+)?", question)
+    value_hint = any(
+        term in normalized(question)
+        for term in [
+            "tuoi",
+            "age",
+            "year",
+            "bmi",
+            "a1c",
+            "glucose",
+            "duong huyet",
+            "duong mau",
+            "kg",
+            "cm",
+            "height",
+            "weight",
+        ]
+    )
+    categorical_value = re.search(
+        r"\b(?:never|former|current)\s+smok\w*", normalized(question)
+    )
+    has_text_values = bool(
+        extracted or (numeric_value and value_hint) or categorical_value
+    )
+    if client.backend != "offline" and has_text_values:
         try:
             decision = client.structured(
                 "Extract only explicitly stated patient values. Do not invent missing data. "
@@ -177,8 +219,14 @@ def collect(question, form, history, client):
             extracted = {**model_profile, **validate_profile(extracted)}
         except Exception as exc:
             notes.append("Intake LLM rejected: " + type(exc).__name__)
-    # Preserve normalized mg/dL from history; form units only apply to new form values.
-    p = validate_profile(
-        {**history, **validate_profile(extracted), **validate_profile(form)}
-    )
+    # A new glucose measurement must not inherit the previous test's context.
+    submitted = validate_profile(form)
+    base = dict(history)
+    if "blood_glucose_level" in extracted or "blood_glucose_level" in form:
+        base.pop("glucose_context", None)
+    # Explicit empty fields in a partial update clear the corresponding values.
+    for key, value in form.items():
+        if value is None or value == "":
+            base.pop(key, None)
+    p = validate_profile({**base, **validate_profile(extracted), **submitted})
     return p, [f for f in SCREENING if f not in p], notes

@@ -1,8 +1,15 @@
 import re
 import unicodedata
+
 from pydantic import BaseModel, Field
 
 DOMAINS = {
+    "HAS_POSSIBLE_CAUSE": ({"Disease"}, {"Disease"}),
+    "HAS_LABEL_RESTRICTION": ({"Drug"}, {"Precaution"}),
+    "OBSERVED_AT": ({"Disease"}, {"Test"}),
+    "HAS_MONITORING_THRESHOLD": ({"TestContext"}, {"Test"}),
+    "IS_A": ({"Disease"}, {"Disease"}),
+    "AFFECTS_RECEPTOR": ({"PhysiologicalContext"}, {"Target"}),
     "HAS_SYMPTOM": ({"Disease"}, {"Symptom"}),
     "HAS_RISK_FACTOR": ({"Disease"}, {"RiskFactor", "Disease"}),
     "HAS_COMPLICATION": ({"Disease"}, {"Disease"}),
@@ -12,6 +19,17 @@ DOMAINS = {
     "HAS_SIDE_EFFECT": ({"Drug", "DrugClass"}, {"SideEffect"}),
     "CONTRAINDICATED_IN": ({"Drug", "DrugClass"}, {"Disease"}),
     "BELONGS_TO": ({"Drug"}, {"DrugClass"}),
+    "HAS_DIETARY_CONTEXT": ({"Disease"}, {"Lifestyle"}),
+    "HAS_DIETARY_GOAL": ({"Disease"}, {"Lifestyle"}),
+    "MONITORED_BY": ({"Disease"}, {"Test"}),
+    "SCREENED_BY": ({"Disease"}, {"Test"}),
+    "AFFECTS_TEST_RESULT": ({"TestContext"}, {"Test"}),
+    "HAS_PRECAUTION": ({"Drug", "DrugClass"}, {"Precaution"}),
+    "INTERACTS_WITH": ({"Drug"}, {"Drug", "DrugClass", "Substance"}),
+    "INCREASES_RISK_OF": ({"Disease"}, {"Disease"}),
+    "ASSOCIATED_WITH": ({"Disease"}, {"Disease"}),
+    "HAS_ACTIVE_INGREDIENT": ({"Drug"}, {"Drug"}),
+    "INHIBITS": ({"Drug"}, {"Target"}),
 }
 
 

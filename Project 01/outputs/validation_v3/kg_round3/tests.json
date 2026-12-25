@@ -1,0 +1,23 @@
+{
+  "tests-local": {
+    "tests": 178,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 1,
+    "passed": 177,
+    "skip_details": [
+      [
+        "test_neo4j_no_old_or_duplicate_edges",
+        "Neo4j integration"
+      ]
+    ]
+  },
+  "tests-neo4j": {
+    "tests": 178,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "passed": 178,
+    "skip_details": []
+  }
+}

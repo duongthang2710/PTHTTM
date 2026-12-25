@@ -11,4 +11,7 @@ runtime/
 .jupyter/
 .tool-cache/
 outputs/sessions.sqlite*
+outputs/audit.sqlite*
+outputs/validation_v3/tmp-*/
+outputs/validation_v3/pytest-cache/
 outputs/llm_cache/

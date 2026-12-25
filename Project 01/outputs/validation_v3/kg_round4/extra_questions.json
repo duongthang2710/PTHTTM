@@ -1,0 +1,42 @@
+[
+  {
+    "id": 25,
+    "question": "Chụp CT tim cho hình ảnh của những phần nào theo bài chẩn đoán bệnh tim mạch?",
+    "criterion": "Nêu cả tim và lồng ngực.",
+    "pattern": "lồng ngực",
+    "reference": "EVdc6e106fcc",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html"
+  },
+  {
+    "id": 26,
+    "question": "Trong chế độ ăn cho người tiểu đường, nhóm thực phẩm nào được nêu là nguồn vitamin và khoáng chất?",
+    "criterion": "Nêu rõ cả rau và trái cây trong bối cảnh bổ sung vitamin và khoáng chất.",
+    "pattern": "rau và trái cây",
+    "reference": "EV837fbdde30",
+    "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html"
+  },
+  {
+    "id": 27,
+    "question": "Bài viết về nguy cơ tiểu đường tuýp 1 lấy ví dụ hai bệnh tự miễn nào?",
+    "criterion": "Nêu xơ cứng bì và Basedow trong đúng bối cảnh.",
+    "pattern": "xơ cứng bì|basedow",
+    "reference": "EVf2a1b6ab15",
+    "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html"
+  },
+  {
+    "id": 28,
+    "question": "Theo mục dược lực học, dapagliflozin ức chế chọn lọc chất vận chuyển nào?",
+    "criterion": "Nêu SGLT2 và tác động ức chế theo nguồn.",
+    "pattern": "SGLT2",
+    "reference": "EV89c73c07bb",
+    "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html"
+  },
+  {
+    "id": 29,
+    "question": "Tờ thông tin Forxiga trong kho xếp trường hợp đang lọc máu vào mục nào?",
+    "criterion": "Nêu đúng mục chống chỉ định của tài liệu lưu trong kho.",
+    "pattern": "lọc máu",
+    "reference": "EV683a7ffa8c",
+    "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html"
+  }
+]

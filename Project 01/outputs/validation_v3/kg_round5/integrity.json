@@ -1,0 +1,114 @@
+{
+  "entities": 842,
+  "evidence_paths": 1105,
+  "semantic_edges": 1105,
+  "provenance_preserved": 1105,
+  "changed": 9,
+  "before": {
+    "entities": 839,
+    "relations": 1105,
+    "evidence": 1105,
+    "source_urls": 20,
+    "thresholds": 45,
+    "rejected": 4,
+    "reviewed": 1197,
+    "corrected": 177,
+    "quarantined": 92,
+    "relation_types": {
+      "HAS_RISK_FACTOR": 206,
+      "AFFECTS_RECEPTOR": 1,
+      "HAS_SYMPTOM": 189,
+      "HAS_COMPLICATION": 126,
+      "DIAGNOSED_BY": 98,
+      "TREATED_BY": 117,
+      "PREVENTED_BY": 98,
+      "MONITORED_BY": 5,
+      "INCREASES_RISK_OF": 5,
+      "HAS_DIETARY_CONTEXT": 77,
+      "OBSERVED_AT": 1,
+      "IS_A": 1,
+      "SCREENED_BY": 1,
+      "AFFECTS_TEST_RESULT": 14,
+      "HAS_MONITORING_THRESHOLD": 1,
+      "ASSOCIATED_WITH": 5,
+      "HAS_DIETARY_GOAL": 2,
+      "HAS_SIDE_EFFECT": 112,
+      "CONTRAINDICATED_IN": 23,
+      "HAS_PRECAUTION": 9,
+      "HAS_ACTIVE_INGREDIENT": 1,
+      "BELONGS_TO": 1,
+      "INTERACTS_WITH": 11,
+      "INHIBITS": 1
+    },
+    "embedding": "paraphrase-multilingual-MiniLM-L12-v2 (download manifest contains exact revision)",
+    "note": "Rebuilt from attributed extracted evidence; original full-page chunks unavailable in reference"
+  },
+  "after": {
+    "entities": 842,
+    "relations": 1105,
+    "evidence": 1105,
+    "source_urls": 20,
+    "thresholds": 45,
+    "rejected": 4,
+    "reviewed": 1197,
+    "corrected": 185,
+    "quarantined": 92,
+    "relation_types": {
+      "HAS_RISK_FACTOR": 205,
+      "AFFECTS_RECEPTOR": 1,
+      "HAS_POSSIBLE_CAUSE": 1,
+      "HAS_SYMPTOM": 189,
+      "HAS_COMPLICATION": 126,
+      "DIAGNOSED_BY": 98,
+      "TREATED_BY": 118,
+      "PREVENTED_BY": 97,
+      "MONITORED_BY": 5,
+      "INCREASES_RISK_OF": 5,
+      "HAS_DIETARY_CONTEXT": 77,
+      "OBSERVED_AT": 1,
+      "IS_A": 1,
+      "SCREENED_BY": 1,
+      "AFFECTS_TEST_RESULT": 14,
+      "HAS_MONITORING_THRESHOLD": 1,
+      "ASSOCIATED_WITH": 5,
+      "HAS_DIETARY_GOAL": 2,
+      "HAS_SIDE_EFFECT": 112,
+      "CONTRAINDICATED_IN": 22,
+      "HAS_LABEL_RESTRICTION": 1,
+      "HAS_PRECAUTION": 9,
+      "HAS_ACTIVE_INGREDIENT": 1,
+      "BELONGS_TO": 1,
+      "INTERACTS_WITH": 11,
+      "INHIBITS": 1
+    },
+    "embedding": "paraphrase-multilingual-MiniLM-L12-v2 (download manifest contains exact revision)",
+    "note": "Rebuilt from attributed extracted evidence; original full-page chunks unavailable in reference"
+  },
+  "indexes": [
+    {
+      "name": "project01_entity_id",
+      "type": "RANGE",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_id",
+      "type": "RANGE",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_search_v3",
+      "type": "FULLTEXT",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_text",
+      "type": "FULLTEXT",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_vector",
+      "type": "VECTOR",
+      "state": "ONLINE"
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "scenario": {
+    "id": "missing_bmi",
+    "question": "Đánh giá nguy cơ",
+    "profile": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never"
+    },
+    "expected": {
+      "intent": "assess",
+      "mode": null
+    }
+  },
+  "result": {
+    "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+    "started_utc": "2026-11-13T07:37:52.119291+00:00",
+    "started_perf": 6308.8861135,
+    "status": "error",
+    "routed": false,
+    "agent_messages": [
+      {
+        "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+        "agent": "PatientDataAgent",
+        "status": "error",
+        "payload": {
+          "profile": {
+            "gender": "Female",
+            "age": 46.0,
+            "hypertension": 0.0,
+            "heart_disease": 0.0,
+            "smoking_history": "never"
+          },
+          "missing": [
+            "bmi"
+          ],
+          "notes": [],
+          "validated": false
+        },
+        "evidence": [],
+        "version": "3.0.0",
+        "error": {
+          "code": "missing_features",
+          "message": "Cần bổ sung các trường bmi"
+        },
+        "elapsed_ms": 0.28
+      },
+      {
+        "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+        "agent": "ExplanationAgent",
+        "status": "error",
+        "payload": {
+          "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+          "status": "error",
+          "system_version": "3.0.0",
+          "patient_data": {
+            "features": {
+              "gender": "Female",
+              "age": 46.0,
+              "hypertension": 0.0,
+              "heart_disease": 0.0,
+              "smoking_history": "never"
+            },
+            "missing": [
+              "bmi"
+            ]
+          },
+          "prediction": null,
+          "model": null,
+          "rule_results": {},
+          "retrieved_evidence": [],
+          "explanation": {
+            "summary": ""
+          },
+          "limitations": [
+            "Đầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+            "Các quy tắc và dữ liệu nguồn cần được thẩm định chuyên môn trước khi áp dụng thực tế.",
+            "Lượt xử lý này chưa có bằng chứng truy xuất để hỗ trợ phần giải thích."
+          ],
+          "errors": [
+            {
+              "agent": "PatientDataAgent",
+              "code": "missing_features",
+              "message": "Cần bổ sung các trường bmi"
+            }
+          ],
+          "agent_messages": [
+            {
+              "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+              "agent": "PatientDataAgent",
+              "status": "error",
+              "payload": {
+                "profile": {
+                  "gender": "Female",
+                  "age": 46.0,
+                  "hypertension": 0.0,
+                  "heart_disease": 0.0,
+                  "smoking_history": "never"
+                },
+                "missing": [
+                  "bmi"
+                ],
+                "notes": [],
+                "validated": false
+              },
+              "evidence": [],
+              "version": "3.0.0",
+              "error": {
+                "code": "missing_features",
+                "message": "Cần bổ sung các trường bmi"
+              },
+              "elapsed_ms": 0.28
+            }
+          ],
+          "answer": "Cần bổ sung các trường bmi\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai."
+        },
+        "evidence": [],
+        "version": "3.0.0",
+        "elapsed_ms": 0.03
+      },
+      {
+        "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+        "agent": "MonitoringAgent",
+        "status": "ok",
+        "payload": {
+          "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+          "recorded": true,
+          "database": "D:\\Code\\PTHTTM\\Project 01\\outputs\\audit.sqlite"
+        },
+        "evidence": [],
+        "version": "3.0.0",
+        "elapsed_ms": 6.43
+      }
+    ],
+    "report": {
+      "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+      "status": "error",
+      "system_version": "3.0.0",
+      "patient_data": {
+        "features": {
+          "gender": "Female",
+          "age": 46.0,
+          "hypertension": 0.0,
+          "heart_disease": 0.0,
+          "smoking_history": "never"
+        },
+        "missing": [
+          "bmi"
+        ]
+      },
+      "prediction": null,
+      "model": null,
+      "rule_results": {},
+      "retrieved_evidence": [],
+      "explanation": {
+        "summary": ""
+      },
+      "limitations": [
+        "Đầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "Các quy tắc và dữ liệu nguồn cần được thẩm định chuyên môn trước khi áp dụng thực tế.",
+        "Lượt xử lý này chưa có bằng chứng truy xuất để hỗ trợ phần giải thích."
+      ],
+      "errors": [
+        {
+          "agent": "PatientDataAgent",
+          "code": "missing_features",
+          "message": "Cần bổ sung các trường bmi"
+        }
+      ],
+      "agent_messages": [
+        {
+          "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+          "agent": "PatientDataAgent",
+          "status": "error",
+          "payload": {
+            "profile": {
+              "gender": "Female",
+              "age": 46.0,
+              "hypertension": 0.0,
+              "heart_disease": 0.0,
+              "smoking_history": "never"
+            },
+            "missing": [
+              "bmi"
+            ],
+            "notes": [],
+            "validated": false
+          },
+          "evidence": [],
+          "version": "3.0.0",
+          "error": {
+            "code": "missing_features",
+            "message": "Cần bổ sung các trường bmi"
+          },
+          "elapsed_ms": 0.28
+        },
+        {
+          "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+          "agent": "ExplanationAgent",
+          "status": "error",
+          "payload": {
+            "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+            "status": "error",
+            "system_version": "3.0.0",
+            "patient_data": {
+              "features": {
+                "gender": "Female",
+                "age": 46.0,
+                "hypertension": 0.0,
+                "heart_disease": 0.0,
+                "smoking_history": "never"
+              },
+              "missing": [
+                "bmi"
+              ]
+            },
+            "prediction": null,
+            "model": null,
+            "rule_results": {},
+            "retrieved_evidence": [],
+            "explanation": {
+              "summary": ""
+            },
+            "limitations": [
+              "Đầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+              "Các quy tắc và dữ liệu nguồn cần được thẩm định chuyên môn trước khi áp dụng thực tế.",
+              "Lượt xử lý này chưa có bằng chứng truy xuất để hỗ trợ phần giải thích."
+            ],
+            "errors": [
+              {
+                "agent": "PatientDataAgent",
+                "code": "missing_features",
+                "message": "Cần bổ sung các trường bmi"
+              }
+            ],
+            "agent_messages": [
+              {
+                "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+                "agent": "PatientDataAgent",
+                "status": "error",
+                "payload": {
+                  "profile": {
+                    "gender": "Female",
+                    "age": 46.0,
+                    "hypertension": 0.0,
+                    "heart_disease": 0.0,
+                    "smoking_history": "never"
+                  },
+                  "missing": [
+                    "bmi"
+                  ],
+                  "notes": [],
+                  "validated": false
+                },
+                "evidence": [],
+                "version": "3.0.0",
+                "error": {
+                  "code": "missing_features",
+                  "message": "Cần bổ sung các trường bmi"
+                },
+                "elapsed_ms": 0.28
+              }
+            ],
+            "answer": "Cần bổ sung các trường bmi\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai."
+          },
+          "evidence": [],
+          "version": "3.0.0",
+          "elapsed_ms": 0.03
+        },
+        {
+          "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+          "agent": "MonitoringAgent",
+          "status": "ok",
+          "payload": {
+            "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+            "recorded": true,
+            "database": "D:\\Code\\PTHTTM\\Project 01\\outputs\\audit.sqlite"
+          },
+          "evidence": [],
+          "version": "3.0.0",
+          "elapsed_ms": 6.43
+        }
+      ],
+      "answer": "Cần bổ sung các trường bmi\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+      "audit": {
+        "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+        "recorded": true,
+        "database": "D:\\Code\\PTHTTM\\Project 01\\outputs\\audit.sqlite"
+      }
+    },
+    "audit": {
+      "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+      "recorded": true,
+      "database": "D:\\Code\\PTHTTM\\Project 01\\outputs\\audit.sqlite"
+    },
+    "question": "Đánh giá nguy cơ",
+    "form": {
+      "gender": "Female",
+      "age": 46,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": "never"
+    },
+    "history": {},
+    "profile": {
+      "gender": "Female",
+      "age": 46.0,
+      "hypertension": 0.0,
+      "heart_disease": 0.0,
+      "smoking_history": "never"
+    },
+    "intent": "assess",
+    "missing": [
+      "bmi"
+    ],
+    "warnings": [],
+    "trace": [
+      {
+        "agent": "Intake",
+        "action": "collect",
+        "detail": {
+          "missing": [
+            "bmi"
+          ]
+        },
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "Finalize",
+        "action": "publish",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      },
+      {
+        "agent": "MonitoringAgent",
+        "action": "record",
+        "detail": {},
+        "usage": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cache_hits": 0,
+          "errors": 0
+        }
+      }
+    ],
+    "rounds": 0,
+    "searches": 0,
+    "answer": "Cần bổ sung các trường bmi\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+    "elapsed_seconds": 0.014096599999902537,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 0.0,
+      "cache_hits": 0,
+      "errors": 0
+    },
+    "tool_events": [],
+    "backend": "offline",
+    "subgraph": {
+      "nodes": [],
+      "edges": []
+    }
+  },
+  "metrics": {
+    "case": "missing_bmi",
+    "request_id": "req_86500f78657846b792f2d51ab2c022e1",
+    "status": "error",
+    "messages": 3,
+    "cypher_queries": 0,
+    "rules": 0,
+    "audit_recorded": true,
+    "route_correct": true,
+    "model_correct": true,
+    "citation_precision": null,
+    "cited_evidence": null,
+    "numeric_integrity": true,
+    "dosage_violation": false,
+    "diagnosis_violation": false,
+    "evidence_count": 0,
+    "llm_calls": 0,
+    "cache_hits": 0,
+    "output_tokens": 0,
+    "seconds": 0.014096599999902537,
+    "backend_errors": 0,
+    "schema_errors": 0,
+    "revisions": 0,
+    "extractive_fallback": false
+  }
+}

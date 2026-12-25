@@ -1,14 +1,18 @@
 import hashlib
 import json
 from collections import Counter
+
 import joblib
 import networkx as nx
 import numpy as np
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
-from .schema import entity_key, normalized, validate_record
-from ..settings import DATA, OUT, REPORT, MODELS, SEED, folders, save_json, read_json
+
+from ..settings import DATA, MODELS, OUT, REPORT, SEED, folders, read_json, save_json
+from .cleanup import review
+from .entities import resolve
+from .schema import normalized, validate_record
 
 
 def build_knowledge():
@@ -26,11 +30,15 @@ def build_knowledge():
     rejected = []
     seen = set()
     thresholds = []
+    decisions = read_json(DATA / "processed/kg_corrections.json")
+    redirects = {}
+    audit, quarantined = [], []
+    active = set()
     for row in rows:
         try:
             validate_record(row)
-        except Exception as exc:
-            rejected.append(dict(record=row, reason=str(exc)))
+        except ValueError as exc:
+            rejected.append({"record": row, "reason": str(exc)})
             continue
         key = (
             row["source_url"],
@@ -49,59 +57,81 @@ def build_knowledge():
                 :10
             ]
         )
-        for name, kind in [
-            (row["head"], row["head_type"]),
-            (row["tail"], row["tail_type"]),
-        ]:
-            node = entity_key(name, kind)
+        # The evidence ID still identifies the original extraction in old citations.
+        original = row
+        row, entry = review(eid, original, decisions)
+        audit.append(entry)
+        if row is None:
+            quarantined.append(
+                {"id": eid, "reason": entry["reason"], "record": original}
+            )
+            continue
+        assertion = (entry["head"], entry["relation"], entry["tail"], *key[4:], key[0])
+        if assertion in active or entry["head"] == entry["tail"]:
+            raise ValueError(f"Duplicate assertion or self-loop at {eid}")
+        active.add(assertion)
+        for side in ("head", "tail"):
+            name, kind = row[side], row[side + "_type"]
+            node, preferred = resolve(name, kind)
+            if entry[side] != node:
+                redirects[entry[side]] = node
+                entry["prior_" + side] = entry[side]
+                entry[side] = node
             if node not in graph:
-                graph.add_node(node, name=name, type=kind, aliases=[])
+                graph.add_node(node, name=preferred, type=kind, aliases=[])
             if name not in graph.nodes[node]["aliases"]:
                 graph.nodes[node]["aliases"].append(name)
-        head, tail = (
-            entity_key(row["head"], row["head_type"]),
-            entity_key(row["tail"], row["tail_type"]),
-        )
-        record = dict(
-            id=eid,
-            head=head,
-            tail=tail,
-            head_name=row["head"],
-            tail_name=row["tail"],
-            relation=row["relation"],
-            text=row["evidence"],
-            title=row.get("heading", ""),
-            source_url=row["source_url"],
-            origin=row.get("origin", "reference_machine_extraction"),
-            props=row.get("props", {}),
-        )
+        head, tail = entry["head"], entry["tail"]
+        if head == tail:
+            raise ValueError(f"Alias created a self-loop at {eid}")
+        record = {
+            "id": eid,
+            "head": head,
+            "tail": tail,
+            "head_name": row["head"],
+            "tail_name": row["tail"],
+            "relation": row["relation"],
+            "text": row["evidence"],
+            "title": row.get("heading", ""),
+            "source_url": row["source_url"],
+            "origin": row.get("origin", "reference_machine_extraction"),
+            "props": row.get("props", {}),
+        }
         evidence.append(record)
         graph.add_edge(head, tail, key=eid, relation=row["relation"], evidence_id=eid)
-        if record["props"]:
+        if record["props"] and record["relation"] == "DIAGNOSED_BY":
             thresholds.append(record)
-    payload = dict(
-        nodes=[dict(id=n, **d) for n, d in graph.nodes(data=True)],
-        edges=[
+    reviewed_ids = {r["id"] for r in audit}
+    if decisions.keys() - reviewed_ids or len(reviewed_ids) != len(audit):
+        raise ValueError("Unmatched KG correction or non-unique evidence ID")
+    payload = {
+        "redirects": redirects,
+        "nodes": [dict(id=n, **d) for n, d in graph.nodes(data=True)],
+        "edges": [
             dict(source=u, target=v, id=k, **d)
             for u, v, k, d in graph.edges(keys=True, data=True)
         ],
-    )
+    }
     save_json(OUT / "knowledge/graph.json", payload)
     save_json(OUT / "knowledge/evidence.json", evidence)
     save_json(OUT / "knowledge/thresholds.json", thresholds)
     save_json(OUT / "knowledge/rejected.json", rejected)
+    save_json(OUT / "knowledge/quarantined.json", quarantined)
+    pd.DataFrame(audit).to_csv(
+        OUT / "knowledge/cleanup_audit.csv", index=False, encoding="utf-8-sig"
+    )
     corpus = [
         normalized(" ".join([d["title"], d["head_name"], d["tail_name"], d["text"]]))
         for d in evidence
     ]
     word = TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)
     char = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=2)
-    bundle = dict(
-        word=word,
-        char=char,
-        word_matrix=word.fit_transform(corpus),
-        char_matrix=char.fit_transform(corpus),
-    )
+    bundle = {
+        "word": word,
+        "char": char,
+        "word_matrix": word.fit_transform(corpus),
+        "char_matrix": char.fit_transform(corpus),
+    }
     embedding = "not downloaded; lexical retrieval only"
     if (MODELS / "embedding/config.json").exists():
         from sentence_transformers import SentenceTransformer
@@ -133,28 +163,32 @@ def build_knowledge():
         for j in np.where(sim[i] > 0.88)[0]:
             if j > i and nodes[i][1]["type"] == nodes[j][1]["type"]:
                 candidates.append(
-                    dict(
-                        left=nodes[i][0],
-                        right=nodes[j][0],
-                        similarity=float(sim[i, j]),
-                        merge="",
-                        reason="",
-                    )
+                    {
+                        "left": nodes[i][0],
+                        "right": nodes[j][0],
+                        "similarity": float(sim[i, j]),
+                        "merge": "",
+                        "reason": "",
+                    }
                 )
     if not (REPORT / "entity_merge_review.csv").exists():
         pd.DataFrame(
             candidates, columns=["left", "right", "similarity", "merge", "reason"]
         ).to_csv(REPORT / "entity_merge_review.csv", index=False)
-    stats = dict(
-        entities=graph.number_of_nodes(),
-        relations=graph.number_of_edges(),
-        evidence=len(evidence),
-        source_urls=len(set(d["source_url"] for d in evidence)),
-        thresholds=len(thresholds),
-        rejected=len(rejected),
-        relation_types=dict(Counter(d["relation"] for d in evidence)),
-        embedding=embedding,
-        note="Rebuilt from attributed extracted evidence; original full-page chunks unavailable in reference",
-    )
+    stats = {
+        "entities": graph.number_of_nodes(),
+        "merged_ids": len(redirects),
+        "relations": graph.number_of_edges(),
+        "evidence": len(evidence),
+        "source_urls": len({d["source_url"] for d in evidence}),
+        "thresholds": len(thresholds),
+        "rejected": len(rejected),
+        "reviewed": len(audit),
+        "corrected": sum(r["status"] == "corrected" for r in audit),
+        "quarantined": len(quarantined),
+        "relation_types": dict(Counter(d["relation"] for d in evidence)),
+        "embedding": embedding,
+        "note": "Rebuilt from attributed extracted evidence; original full-page chunks unavailable in reference",
+    }
     save_json(OUT / "knowledge/stats.json", stats)
     return stats

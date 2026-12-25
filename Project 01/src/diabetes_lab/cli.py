@@ -20,6 +20,8 @@ def main():
             "notebooks",
             "doctor",
             "neo4j",
+            "export-cypher",
+            "evaluate-mas",
         ],
     )
     parser.add_argument("--question", default="Triệu chứng tiểu đường tuýp 2 là gì?")
@@ -81,6 +83,14 @@ def main():
         from .notebooks import build_notebooks
 
         result = build_notebooks()
+    elif args.command == "export-cypher":
+        from .knowledge.cypher import export_cypher
+
+        result = export_cypher()
+    elif args.command == "evaluate-mas":
+        from .evaluation.mas import evaluate_mas
+
+        result = evaluate_mas(args.backend or "offline", args.limit)
     elif args.command == "neo4j":
         from .knowledge.neo4j_store import publish
 
@@ -88,5 +98,5 @@ def main():
     else:
         from .agents.language import status
 
-        result = status()
+        result = status(backend=args.backend)
     print(json.dumps(result, ensure_ascii=False, indent=2, default=str))

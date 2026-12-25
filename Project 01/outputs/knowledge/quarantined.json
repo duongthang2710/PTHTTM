@@ -1,0 +1,1760 @@
+[
+  {
+    "id": "EV9c01cea48c",
+    "reason": "Nguồn dùng tên nhóm thuốc để so sánh cơ chế, không nêu chỉ định ở đoạn này.",
+    "record": {
+      "chunk_id": "a72b434e04fcaf22",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tieu-duong-289.html",
+      "heading": "Phương pháp điều trị bệnh tiểu đường hiệu quả",
+      "task": "guided",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Sulfonylureas",
+      "tail_type": "DrugClass",
+      "evidence": "Các thuốc kích thích tiết insulin tác dụng ngắn như (repaglinide, nateglinide) kích thích tiết insulin tương tự như sulfonylureas.",
+      "extracted": "sulfonylureas",
+      "extracted_type": "DrugClass",
+      "allowed_types": [
+        "Drug",
+        "DrugClass",
+        "Lifestyle"
+      ],
+      "confidence": 0.9,
+      "evidence_repaired": true
+    }
+  },
+  {
+    "id": "EVe2322fb95d",
+    "reason": "Tuyến tụy là vị trí trong mô tả cơ chế, không phải yếu tố độc lập.",
+    "record": {
+      "chunk_id": "cdcf05ad665c6df5",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+      "heading": "Giới thiệu",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 1",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tuyến tụy",
+      "tail_type": "RiskFactor",
+      "evidence": "Nguyên nhân chính là do hệ miễn dịch của cơ thể tấn công và phá hủy các tế bào beta trong tuyến tụy",
+      "extracted": "Tiểu đường tuýp 1 | tuyến tụy",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVf9155b885d",
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "2a95dd1476f5f350",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+      "heading": "Tiểu đường tuýp 1 là gì?",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 1",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tăng đường huyết",
+      "tail_type": "RiskFactor",
+      "evidence": "do đó dẫn đến hiện tượng tăng đường huyết",
+      "extracted": "Tiểu đường tuýp 1 | tăng đường huyết",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV1e86e2b51e",
+    "reason": "Nghiên cứu được đề cập nhưng đoạn không xác nhận là phương pháp điều trị đã áp dụng.",
+    "record": {
+      "chunk_id": "9aa2a57310784316",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+      "heading": "Tiểu đường tuýp 1 có chữa khỏi hoàn toàn không?",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 1",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Liệu pháp tế bào gốc",
+      "tail_type": "DrugClass",
+      "evidence": "Với sự tiến bộ trong nghiên cứu y học, đã có những bước tiến trong việc để cải thiện quản lý bệnh tiểu đường tuýp 1 bao gồm liệu pháp tế bào gốc và cấy ghép tế bào beta.",
+      "extracted": "Tiểu đường tuýp 1 | liệu pháp tế bào gốc",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV023d1607d7",
+    "reason": "Nghiên cứu được đề cập nhưng đoạn không xác nhận là phương pháp điều trị đã áp dụng.",
+    "record": {
+      "chunk_id": "9aa2a57310784316",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+      "heading": "Tiểu đường tuýp 1 có chữa khỏi hoàn toàn không?",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 1",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Cấy ghép tế bào beta",
+      "tail_type": "DrugClass",
+      "evidence": "Với sự tiến bộ trong nghiên cứu y học, đã có những bước tiến trong việc để cải thiện quản lý bệnh tiểu đường tuýp 1 bao gồm liệu pháp tế bào gốc và cấy ghép tế bào beta.",
+      "extracted": "Tiểu đường tuýp 1 | cấy ghép tế bào beta",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV81b5bed7b2",
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "c9bf898d66d644a9",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Tìm hiểu chung tiểu đường type 2",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Lượng glucose trong máu cao quá mức",
+      "tail_type": "Symptom",
+      "evidence": "Tiểu đường tuýp 2 (đái tháo đường type 2) là tình trạng bệnh xảy ra khi lượng glucose trong máu, còn gọi là đường huyết, cao quá mức.",
+      "extracted": "Tiểu đường tuýp 2 | lượng glucose trong máu cao quá mức",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV2aa2c95fbb",
+    "reason": "Cụm mạch máu khác bị tách khỏi danh sách, thiếu đối tượng cụ thể.",
+    "record": {
+      "chunk_id": "f59ce9c8070e65fa",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Tác động của bệnh tiểu đường type 2 đối với sức khỏe",
+      "task": "generic",
+      "head": "Tiểu đường type 2",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Mạch máu khác",
+      "tail_type": "Disease",
+      "evidence": "Người mắc tiểu đường type 2 tăng nguy cơ mắc các bệnh mạn tính khác như tăng huyết áp, rối loạn lipid máu, đột quỵ , nhồi máu cơ tim, bệnh lý thần kinh và mạch máu khác.",
+      "extracted": "tiểu đường type 2 | mạch máu khác",
+      "confidence": 0.7,
+      "evidence_repaired": true
+    }
+  },
+  {
+    "id": "EV5717cbb8ad",
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "record": {
+      "chunk_id": "b3d5d28be1048d5d",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Khi nào cần gặp bác sĩ?",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Yếu tố nguy cơ",
+      "tail_type": "RiskFactor",
+      "evidence": "Nếu có yếu tố nguy cơ mắc bệnh hay các triệu chứng nêu trên xảy ra, bạn nên liên hệ ngay với bác sĩ để được kiểm tra và tư vấn.",
+      "extracted": "Tiểu đường tuýp 2 | yếu tố nguy cơ",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV2e6189547f",
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "record": {
+      "chunk_id": "b3d5d28be1048d5d",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Khi nào cần gặp bác sĩ?",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "HAS_COMPLICATION",
+      "tail": "Biến chứng của bệnh",
+      "tail_type": "Disease",
+      "evidence": "Chẩn đoán và điều trị sớm sẽ chậm diễn tiến bệnh, giảm nguy cơ mắc các biến chứng của bệnh và giúp bạn nâng cao chất lượng sống của bản thân.",
+      "extracted": "Tiểu đường tuýp 2 | biến chứng của bệnh",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVa08b4134dc",
+    "reason": "Chế độ ăn hoặc sinh hoạt bị tách khỏi điều kiện tương tác giữa gen và môi trường.",
+    "record": {
+      "chunk_id": "bf8ddea66ca8e7a6",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Nguyên nhân tiểu đường type 2",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Chế độ ăn uống",
+      "tail_type": "RiskFactor",
+      "evidence": "có sự tương tác giữa yếu tố gen và yếu tố môi trường như chế độ ăn uống, sinh hoạt,... góp phần hình thành nguyên nhân bệnh",
+      "extracted": "chế độ ăn uống",
+      "extracted_type": "RiskFactor",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV8a1bdac120",
+    "reason": "Chế độ ăn hoặc sinh hoạt bị tách khỏi điều kiện tương tác giữa gen và môi trường.",
+    "record": {
+      "chunk_id": "bf8ddea66ca8e7a6",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Nguyên nhân tiểu đường type 2",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Sinh hoạt",
+      "tail_type": "RiskFactor",
+      "evidence": "có sự tương tác giữa yếu tố gen và yếu tố môi trường như chế độ ăn uống, sinh hoạt,... góp phần hình thành nguyên nhân bệnh",
+      "extracted": "sinh hoạt",
+      "extracted_type": "RiskFactor",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV9ec60e78bd",
+    "reason": "Một chi tiết của ví dụ giảm thời gian tĩnh tại bị biến thành hành động dự phòng độc lập.",
+    "record": {
+      "chunk_id": "33459058b461c12a",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Uống nước",
+      "tail_type": "Lifestyle",
+      "evidence": "Rút ngắn thời gian của các hoạt động tĩnh tại như xem tivi, lướt web hay ngồi làm việc một chỗ bằng việc hãy đứng dậy, đi lại trò chuyện, uống nước hoặc hoạt động vận động nhẹ nhàng mỗi 30 phút",
+      "extracted": "uống nước",
+      "extracted_type": "Lifestyle",
+      "allowed_types": [
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EVc5a8ff3c70",
+    "reason": "Một chi tiết của ví dụ giảm thời gian tĩnh tại bị biến thành hành động dự phòng độc lập.",
+    "record": {
+      "chunk_id": "33459058b461c12a",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Mỗi 30 phút",
+      "tail_type": "Lifestyle",
+      "evidence": "Rút ngắn thời gian của các hoạt động tĩnh tại như xem tivi, lướt web hay ngồi làm việc một chỗ bằng việc hãy đứng dậy, đi lại trò chuyện, uống nước hoặc hoạt động vận động nhẹ nhàng mỗi 30 phút",
+      "extracted": "mỗi 30 phút",
+      "extracted_type": "Lifestyle",
+      "allowed_types": [
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV363ba0edee",
+    "reason": "Nguồn có hai mệnh đề trái chiều về cùng loại chất béo. Chờ đối chiếu chuyên môn.",
+    "record": {
+      "chunk_id": "33459058b461c12a",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Chế độ ăn uống nên bao gồm nhiều loại thực phẩm có chất béo không bão hòa",
+      "tail_type": "Lifestyle",
+      "evidence": "Ăn chất béo tốt\nTiểu đường type 2 nên ăn gì ? Chế độ ăn uống nên bao gồm nhiều loại thực phẩm có chất béo không bão hòa và hạn chế tối đa các chất béo không bão hòa giúp giảm cholesterol xấu trong máu và giảm nguy cơ mắc các bệnh lý về tim mạch",
+      "extracted": "Chế độ ăn uống nên bao gồm nhiều loại thực phẩm có chất béo không bão hòa",
+      "extracted_type": "Lifestyle",
+      "allowed_types": [
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EVc686ce5caa",
+    "reason": "Nguồn có hai mệnh đề trái chiều về cùng loại chất béo. Chờ đối chiếu chuyên môn.",
+    "record": {
+      "chunk_id": "33459058b461c12a",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Hạn chế tối đa các chất béo không bão hòa",
+      "tail_type": "Lifestyle",
+      "evidence": "Ăn chất béo tốt\nTiểu đường type 2 nên ăn gì ? Chế độ ăn uống nên bao gồm nhiều loại thực phẩm có chất béo không bão hòa và hạn chế tối đa các chất béo không bão hòa giúp giảm cholesterol xấu trong máu và giảm nguy cơ mắc các bệnh lý về tim mạch",
+      "extracted": "hạn chế tối đa các chất béo không bão hòa",
+      "extracted_type": "Lifestyle",
+      "allowed_types": [
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV5f1ba526d7",
+    "reason": "Cụm bị thiếu từ trong bản trích và đã có bằng chứng riêng về bỏ hút thuốc.",
+    "record": {
+      "chunk_id": "2f4147682d815fcc",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Không hút lá chủ động và thụ động",
+      "tail_type": "Lifestyle",
+      "evidence": "Vì thế, nên bỏ hút thuốc hoặc không hút lá chủ động và thụ động giúp giảm đáng kể nguy cơ mắc đái tháo đường.",
+      "extracted": "không hút lá chủ động và thụ động",
+      "extracted_type": "Lifestyle",
+      "allowed_types": [
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV63a3b4d8b4",
+    "reason": "Mô tả lượng cồn, không đủ căn cứ khẳng định tác dụng dự phòng.",
+    "record": {
+      "chunk_id": "2f4147682d815fcc",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-2.html",
+      "heading": "Phương pháp phòng ngừa bệnh tiểu đường type 2 hiệu quả",
+      "task": "guided",
+      "head": "Đái tháo đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Lượng cồn vừa phải",
+      "tail_type": "Lifestyle",
+      "evidence": "Lượng cồn vừa phải ở nữ giới là khoảng 1 đơn vị mỗi ngày đối với nữ và tối đa 2 đơn vị mỗi ngày đối với nam.",
+      "extracted": "Lượng cồn vừa phải",
+      "extracted_type": "Lifestyle",
+      "allowed_types": [
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EVb603904720",
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "3a86b482dd7c28d6",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+      "heading": "Giới thiệu",
+      "task": "generic",
+      "head": "Hạ đường huyết",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Không có đủ đường (glucose) trong máu",
+      "tail_type": "Symptom",
+      "evidence": "Triệu chứng hạ đường huyết thường gặp ở người bệnh tiểu đường đang được điều trị bằng insulin hoặc các thuốc tiểu đường khác nhưng không theo chỉ định của bác sĩ.",
+      "extracted": "Hạ đường huyết | không có đủ đường (glucose) trong máu",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVaa889b5f58",
+    "reason": "Nguồn mô tả phản ứng sinh lý, không liệt kê triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "540522b62a667597",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+      "heading": "Tìm hiểu chung hạ đường huyết",
+      "task": "generic",
+      "head": "Hạ đường huyết",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Ngừng tiết insulin",
+      "tail_type": "Symptom",
+      "evidence": "Hạ đường huyết gây ngừng tiết insulin",
+      "extracted": "Hạ đường huyết | ngừng tiết insulin",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV29bc0161c5",
+    "reason": "Nguồn mô tả phản ứng sinh lý, không liệt kê triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "540522b62a667597",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+      "heading": "Tìm hiểu chung hạ đường huyết",
+      "task": "generic",
+      "head": "Hạ đường huyết",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Tăng tiết các hormone điều hòa khác như glucagon, adrenalin , cortison, ACTH và GH",
+      "tail_type": "Symptom",
+      "evidence": "Hạ đường huyết gây ngừng tiết insulin và làm tăng tiết các hormone điều hòa khác như glucagon, adrenalin , cortison, ACTH và GH",
+      "extracted": "Hạ đường huyết | tăng tiết các hormone điều hòa khác như glucagon, adrenalin , cortison, ACTH và GH",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV00bae3d753",
+    "reason": "Nguồn mô tả phản ứng sinh lý, không liệt kê triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "540522b62a667597",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+      "heading": "Tìm hiểu chung hạ đường huyết",
+      "task": "generic",
+      "head": "Hạ đường huyết",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Tăng tiết adrenalin",
+      "tail_type": "Symptom",
+      "evidence": "Những triệu chứng thể hiện là do sự tăng tiết adrenalin",
+      "extracted": "Hạ đường huyết | tăng tiết adrenalin",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV5b5239fa04",
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "record": {
+      "chunk_id": "c0add9b8d0e0ab1b",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Nguyên nhân bệnh tim mạch",
+      "task": "guided",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Đau tim",
+      "tail_type": "Disease",
+      "evidence": "Nhiều yếu tố có thể gây tổn thương cho tâm thất trái, như đau tim, nhiễm trùng, độc tố và một số loại thuốc, bao gồm cả thuốc điều trị ung thư.",
+      "extracted": "đau tim",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV43871a349f",
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "record": {
+      "chunk_id": "b6e64b4fc9a8fcdc",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Nguyên nhân bệnh tim mạch",
+      "task": "guided",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Bệnh cơ tim phì đại",
+      "tail_type": "Disease",
+      "evidence": "Bệnh cơ tim phì đại . Bệnh này có tính di truyền.",
+      "extracted": "Bệnh cơ tim phì đại",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV03557b5814",
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "record": {
+      "chunk_id": "b6e64b4fc9a8fcdc",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Nguyên nhân bệnh tim mạch",
+      "task": "guided",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Bệnh cơ tim hạn chế",
+      "tail_type": "Disease",
+      "evidence": "Bệnh cơ tim hạn chế. Ít phổ biến nhất và xảy ra mà không rõ lý do.",
+      "extracted": "Bệnh cơ tim hạn chế",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EVc6f04b9123",
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "record": {
+      "chunk_id": "b6e64b4fc9a8fcdc",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Nguyên nhân bệnh tim mạch",
+      "task": "guided",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Bệnh amyloidosis tim",
+      "tail_type": "Disease",
+      "evidence": "Đôi khi được gây ra bởi sự tích tụ của protein amyloid trong tim (bệnh amyloidosis tim) hoặc rối loạn mô liên kết.",
+      "extracted": "bệnh amyloidosis tim",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV62ef145611",
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "record": {
+      "chunk_id": "b6e64b4fc9a8fcdc",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Nguyên nhân bệnh tim mạch",
+      "task": "guided",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Nhiễm trùng tim",
+      "tail_type": "Disease",
+      "evidence": "Nguyên nhân của nhiễm trùng tim",
+      "extracted": "Nhiễm trùng tim",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV735720451c",
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "record": {
+      "chunk_id": "b6e64b4fc9a8fcdc",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Nguyên nhân bệnh tim mạch",
+      "task": "guided",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Viêm nội tâm mạc",
+      "tail_type": "Disease",
+      "evidence": "Nhiễm trùng tim, chẳng hạn như viêm nội tâm mạc, xảy ra khi vi khuẩn đến tim hoặc van tim.",
+      "extracted": "viêm nội tâm mạc",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "RiskFactor",
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV069450679e",
+    "reason": "Cả hai giới là phạm vi thống kê, không phải yếu tố làm tăng nguy cơ.",
+    "record": {
+      "chunk_id": "c86fbfefeace84dd",
+      "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+      "heading": "Bệnh tim mạch có phổ biến tại Việt Nam không?",
+      "task": "generic",
+      "head": "Bệnh tim mạch",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Cả hai giới",
+      "tail_type": "RiskFactor",
+      "evidence": "ở cả hai giới",
+      "extracted": "bệnh tim mạch | cả hai giới",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV0611cc40c1",
+    "reason": "Đoạn nêu hệ quả của đi tiểu thường xuyên. Thiếu ngữ cảnh để gán trực tiếp cho đái tháo đường.",
+    "record": {
+      "chunk_id": "0e0758774dbf4aad",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Đi tiểu thường xuyên",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Mất ngủ",
+      "tail_type": "Symptom",
+      "evidence": "dễ dẫn đến mất ngủ, mệt mỏi, và mất cân bằng điện giải",
+      "extracted": "tiểu đường | mất ngủ",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV6463d95261",
+    "reason": "Đoạn nêu hệ quả của đi tiểu thường xuyên. Thiếu ngữ cảnh để gán trực tiếp cho đái tháo đường.",
+    "record": {
+      "chunk_id": "0e0758774dbf4aad",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Đi tiểu thường xuyên",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Mệt mỏi",
+      "tail_type": "Symptom",
+      "evidence": "dễ dẫn đến mất ngủ, mệt mỏi, và mất cân bằng điện giải",
+      "extracted": "tiểu đường | mệt mỏi",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV6b9ab0e5b8",
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "711010e84d9faef8",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Nhìn mờ, thị lực kém",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Đường huyết cao",
+      "tail_type": "RiskFactor",
+      "evidence": "Đường huyết cao làm thay đổi dịch trong mắt, gây sưng thủy tinh thể và ảnh hưởng đến khả năng lấy nét.",
+      "extracted": "tiểu đường | Đường huyết cao",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV4066eafa22",
+    "reason": "Đoạn mô tả diễn biến vết thương, không đủ căn cứ coi là triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "618037e616fa5f5a",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Lâu lành vết thương",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Bội nhiễm",
+      "tail_type": "Symptom",
+      "evidence": "Người bệnh dễ bị bội nhiễm, sưng tấy và để lại sẹo xấu.",
+      "extracted": "tiểu đường | bội nhiễm",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV5f5bbf05e3",
+    "reason": "Đoạn mô tả diễn biến vết thương, không đủ căn cứ coi là triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "618037e616fa5f5a",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Lâu lành vết thương",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Sưng tấy",
+      "tail_type": "Symptom",
+      "evidence": "Người bệnh dễ bị bội nhiễm, sưng tấy và để lại sẹo xấu.",
+      "extracted": "tiểu đường | sưng tấy",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV31247e3c21",
+    "reason": "Đoạn mô tả diễn biến vết thương, không đủ căn cứ coi là triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "618037e616fa5f5a",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Lâu lành vết thương",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Để lại sẹo xấu",
+      "tail_type": "Symptom",
+      "evidence": "Người bệnh dễ bị bội nhiễm, sưng tấy và để lại sẹo xấu.",
+      "extracted": "tiểu đường | để lại sẹo xấu",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV63f00f9bc7",
+    "reason": "Đoạn thống kê thiếu đối chiếu nguy cơ hoặc thiếu chủ thể cụ thể.",
+    "record": {
+      "chunk_id": "39de744220390117",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Lợi ích của tầm soát định kỳ",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Người trưởng thành",
+      "tail_type": "RiskFactor",
+      "evidence": "tỷ lệ mắc tiểu đường ở người trưởng thành đã tăng gấp đôi trong 10 năm qua",
+      "extracted": "tiểu đường | người trưởng thành",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVc497075678",
+    "reason": "Nguồn chỉ nêu lợi ích tầm soát, không nêu hành động tự nó phòng được bệnh.",
+    "record": {
+      "chunk_id": "39de744220390117",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Lợi ích của tầm soát định kỳ",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Tầm soát định kỳ",
+      "tail_type": "Lifestyle",
+      "evidence": "tầm soát định kỳ là biện pháp hiệu quả để bảo vệ sức khỏe",
+      "extracted": "tiểu đường | tầm soát định kỳ",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV219f861dd5",
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "record": {
+      "chunk_id": "4b56bb7a40ae0a7c",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Các tình huống nên đi khám",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_SYMPTOM",
+      "tail": "Triệu chứng tiểu đường giai đoạn đầu",
+      "tail_type": "Symptom",
+      "evidence": "Xuất hiện từ 2 - 3 triệu chứng tiểu đường giai đoạn đầu trở lên.",
+      "extracted": "tiểu đường | triệu chứng tiểu đường giai đoạn đầu",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV3a1097c28a",
+    "reason": "Đoạn mô tả kiểm soát hoặc mức đường huyết, không đủ căn cứ dùng làm ngưỡng chẩn đoán theo nhãn đã trích.",
+    "record": {
+      "chunk_id": "c5f32883931760ce",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/nhan-biet-ve-trieu-chung-benh-tieu-duong-giai-doan-dau.html",
+      "heading": "Các xét nghiệm cần thực hiện",
+      "task": "threshold",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "DIAGNOSED_BY",
+      "tail": "HbA1c",
+      "tail_type": "Test",
+      "evidence": "HbA1c: ≥ 6,5% cho thấy kiểm soát đường huyết kém trong 2 - 3 tháng gần đây.",
+      "extracted": "HbA1c",
+      "props": {
+        "op": ">=",
+        "value": 6.5,
+        "value_max": null,
+        "unit": "%"
+      },
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV10aabe437b",
+    "reason": "Đoạn thống kê thiếu đối chiếu nguy cơ hoặc thiếu chủ thể cụ thể.",
+    "record": {
+      "chunk_id": "80c965c41ffe359c",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+      "heading": "Giới thiệu",
+      "task": "generic",
+      "head": "Tiền tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Bệnh tiểu đường tuýp 2",
+      "tail_type": "Disease",
+      "evidence": "một nửa trong số họ có nguy cơ mắc bệnh tiểu đường tuýp 2 trong 5-10 năm tới",
+      "extracted": "tiền tiểu đường | bệnh tiểu đường tuýp 2",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVcda186db96",
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "94d3d2b745e771d8",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+      "heading": "Chỉ số đường huyết tiền tiểu đường trong xét nghiệm đường huyết lúc đói (FPG)",
+      "task": "generic",
+      "head": "Tiền tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Đường huyết cao",
+      "tail_type": "RiskFactor",
+      "evidence": "100 đến 125 mg/dL (5,6 đến 6,9 mmol/L) là chỉ số của tiền tiểu đường.",
+      "extracted": "Tiền tiểu đường | Đường huyết cao",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV688a47ca68",
+    "reason": "Đoạn chỉ nói người nguy cơ cao, không chứng minh điều trị tuýp 2 trong ngữ cảnh này.",
+    "record": {
+      "chunk_id": "97d024b8749bb7ce",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+      "heading": "Phòng ngừa bệnh tiền tiểu đường",
+      "task": "generic",
+      "head": "Tiểu đường tuýp 2",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Metformin",
+      "tail_type": "Drug",
+      "evidence": "Nếu bạn có nguy cơ mắc bệnh tiểu đường cao hơn, bác sĩ có thể khuyên bạn nên dùng thuốc, chẳng hạn như metformin.",
+      "extracted": "tiểu đường tuýp 2 | metformin",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVc419f545ad",
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "record": {
+      "chunk_id": "5462821918e86736",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Xét nghiệm HbA1c là gì?",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Rối loạn chuyển hóa làm tăng đường huyết",
+      "tail_type": "RiskFactor",
+      "evidence": "Ở người mắc đái tháo đường hoặc các rối loạn chuyển hóa làm tăng đường huyết",
+      "extracted": "Đái tháo đường | rối loạn chuyển hóa làm tăng đường huyết",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVfed3a53be3",
+    "reason": "Đoạn mô tả kiểm soát hoặc mức đường huyết, không đủ căn cứ dùng làm ngưỡng chẩn đoán theo nhãn đã trích.",
+    "record": {
+      "chunk_id": "c438c040e92ea8df",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+      "task": "threshold",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "DIAGNOSED_BY",
+      "tail": "HbA1c",
+      "tail_type": "Test",
+      "evidence": "Khi HbA1c trên 6,5%, điều đó cho thấy lượng glucose trong máu đang ở mức cao và không được kiểm soát tốt.",
+      "extracted": "HbA1c",
+      "props": {
+        "op": ">",
+        "value": 6.5,
+        "value_max": null,
+        "unit": "%"
+      },
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EVa46ffa901b",
+    "reason": "Đoạn mô tả kiểm soát hoặc mức đường huyết, không đủ căn cứ dùng làm ngưỡng chẩn đoán theo nhãn đã trích.",
+    "record": {
+      "chunk_id": "c438c040e92ea8df",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Ý nghĩa của chỉ số HbA1c đối với sức khỏe",
+      "task": "threshold",
+      "head": "Hạ đường huyết",
+      "head_type": "Disease",
+      "relation": "DIAGNOSED_BY",
+      "tail": "HbA1c",
+      "tail_type": "Test",
+      "evidence": "Ngược lại, HbA1c dưới 4% phản ánh tình trạng đường huyết thấp.",
+      "extracted": "HbA1c",
+      "props": {
+        "op": "<",
+        "value": 4.0,
+        "value_max": null,
+        "unit": "%"
+      },
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV87ce5b1f2a",
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "record": {
+      "chunk_id": "33b795603a68ea3d",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Người đã được chẩn đoán đái tháo đường",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Đường huyết khó kiểm soát",
+      "tail_type": "RiskFactor",
+      "evidence": "Trường hợp đường huyết khó kiểm soát hoặc mới điều chỉnh phác đồ điều trị, bác sĩ có thể chỉ định xét nghiệm thường xuyên hơn để theo dõi đáp ứng điều trị.",
+      "extracted": "đái tháo đường | Đường huyết khó kiểm soát",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV441cdede1c",
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "record": {
+      "chunk_id": "33b795603a68ea3d",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Người đã được chẩn đoán đái tháo đường",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Mới điều chỉnh phác đồ điều trị",
+      "tail_type": "RiskFactor",
+      "evidence": "Trường hợp đường huyết khó kiểm soát hoặc mới điều chỉnh phác đồ điều trị, bác sĩ có thể chỉ định xét nghiệm thường xuyên hơn để theo dõi đáp ứng điều trị.",
+      "extracted": "đái tháo đường | mới điều chỉnh phác đồ điều trị",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV2e12f1aa71",
+    "reason": "Đoạn chung về điều chỉnh theo xét nghiệm, đích không đủ thông tin để khẳng định điều trị.",
+    "record": {
+      "chunk_id": "b58cb4c71ac7f443",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Người đang mắc đái tháo đường",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Chế độ ăn uống",
+      "tail_type": "Lifestyle",
+      "evidence": "Hỗ trợ bác sĩ điều chỉnh chế độ ăn uống, sinh hoạt và phác đồ điều trị phù hợp.",
+      "extracted": "đái tháo đường | chế độ ăn uống",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV9b38a91798",
+    "reason": "Đoạn chung về điều chỉnh theo xét nghiệm, đích không đủ thông tin để khẳng định điều trị.",
+    "record": {
+      "chunk_id": "b58cb4c71ac7f443",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Người đang mắc đái tháo đường",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Sinh hoạt",
+      "tail_type": "Lifestyle",
+      "evidence": "Hỗ trợ bác sĩ điều chỉnh chế độ ăn uống, sinh hoạt và phác đồ điều trị phù hợp.",
+      "extracted": "đái tháo đường | sinh hoạt",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV8529ae47ee",
+    "reason": "Đoạn chung về điều chỉnh theo xét nghiệm, đích không đủ thông tin để khẳng định điều trị.",
+    "record": {
+      "chunk_id": "b58cb4c71ac7f443",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Người đang mắc đái tháo đường",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Phác đồ điều trị",
+      "tail_type": "Lifestyle",
+      "evidence": "Hỗ trợ bác sĩ điều chỉnh chế độ ăn uống, sinh hoạt và phác đồ điều trị phù hợp.",
+      "extracted": "đái tháo đường | phác đồ điều trị",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV54003b5bb8",
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "record": {
+      "chunk_id": "77b65265737d9ad8",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Lựa chọn thực phẩm thông minh hơn",
+      "task": "generic",
+      "head": "Glucose",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Chất xơ",
+      "tail_type": "Lifestyle",
+      "evidence": "Tăng cường rau xanh để bổ sung chất xơ, hỗ trợ kiểm soát glucose tự nhiên",
+      "extracted": "glucose | chất xơ",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV833ce3123e",
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "record": {
+      "chunk_id": "77b65265737d9ad8",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Lựa chọn thực phẩm thông minh hơn",
+      "task": "generic",
+      "head": "Glucose",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Rau xanh",
+      "tail_type": "Lifestyle",
+      "evidence": "Tăng cường rau xanh để bổ sung chất xơ, hỗ trợ kiểm soát glucose tự nhiên",
+      "extracted": "glucose | rau xanh",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV6376895dae",
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "record": {
+      "chunk_id": "f60195c983b16aad",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Vận động phù hợp, nhẹ nhàng nhưng đều đặn",
+      "task": "generic",
+      "head": "HbA1c",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Đi bộ 10 - 15 phút sau bữa ăn, đặc biệt sau bữa trưa",
+      "tail_type": "Lifestyle",
+      "evidence": "Đi bộ 10 - 15 phút sau bữa ăn, đặc biệt sau bữa trưa, giúp cơ thể sử dụng glucose hiệu quả hơn.",
+      "extracted": "HbA1c | đi bộ 10 - 15 phút sau bữa ăn, đặc biệt sau bữa trưa",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV99bd4cc3db",
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "record": {
+      "chunk_id": "f60195c983b16aad",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Vận động phù hợp, nhẹ nhàng nhưng đều đặn",
+      "task": "generic",
+      "head": "HbA1c",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Đi bộ nhanh",
+      "tail_type": "Lifestyle",
+      "evidence": "Các hình thức vận động như đi bộ nhanh, yoga, đạp xe đều cải thiện độ nhạy insulin và hỗ trợ chuyển hóa đường.",
+      "extracted": "HbA1c | đi bộ nhanh",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV1f4dfdf6f0",
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "record": {
+      "chunk_id": "f60195c983b16aad",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Vận động phù hợp, nhẹ nhàng nhưng đều đặn",
+      "task": "generic",
+      "head": "HbA1c",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Yoga",
+      "tail_type": "Lifestyle",
+      "evidence": "Các hình thức vận động như đi bộ nhanh, yoga, đạp xe đều cải thiện độ nhạy insulin và hỗ trợ chuyển hóa đường.",
+      "extracted": "HbA1c | yoga",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV6f29d3b7e1",
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "record": {
+      "chunk_id": "f60195c983b16aad",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Vận động phù hợp, nhẹ nhàng nhưng đều đặn",
+      "task": "generic",
+      "head": "HbA1c",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Đạp xe",
+      "tail_type": "Lifestyle",
+      "evidence": "Các hình thức vận động như đi bộ nhanh, yoga, đạp xe đều cải thiện độ nhạy insulin và hỗ trợ chuyển hóa đường.",
+      "extracted": "HbA1c | đạp xe",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV2d16145313",
+    "reason": "Đoạn nêu tuân thủ điều trị, không chỉ rõ thuốc.",
+    "record": {
+      "chunk_id": "10bb3b7ca76b2a78",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-hb-a1c-binh-thuong-la-bao-nhieu-khi-nao-nen-lam-xet-nghiem-hb-a1-c.html",
+      "heading": "Làm thế nào để HbA1c dưới 6,5%?",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Thuốc",
+      "tail_type": "DrugClass",
+      "evidence": "Tuân thủ điều trị theo hướng dẫn của bác sĩ nếu đã được chẩn đoán tiểu đường.",
+      "extracted": "tiểu đường | thuốc",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVabe68d60cd",
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "record": {
+      "chunk_id": "02173ca88bc2c06e",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+      "heading": "Đọc chỉ số HbA1c",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_COMPLICATION",
+      "tail": "Biến chứng liên quan đến tiểu đường",
+      "tail_type": "Disease",
+      "evidence": "HbA1c > 7.0%: Cho thấy nguy cơ cao của các biến chứng liên quan đến tiểu đường",
+      "extracted": "tiểu đường | biến chứng liên quan đến tiểu đường",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV48c034e455",
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "record": {
+      "chunk_id": "02173ca88bc2c06e",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+      "heading": "Đọc chỉ số HbA1c",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Phương pháp điều trị",
+      "tail_type": "Lifestyle",
+      "evidence": "HbA1c > 7.0%: Cho thấy nguy cơ cao của các biến chứng liên quan đến tiểu đường, đòi hỏi sự điều chỉnh lối sống và phương pháp điều trị để cải thiện kiểm soát đường huyết.",
+      "extracted": "tiểu đường | phương pháp điều trị",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV7a9224435e",
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "record": {
+      "chunk_id": "ad9dbf33cc38ab9d",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+      "heading": "Cách duy trì chỉ số đường huyết ổn định cho người tiểu đường",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_COMPLICATION",
+      "tail": "Biến chứng liên quan đến bệnh tiểu đường",
+      "tail_type": "Disease",
+      "evidence": "Một chỉ số đường huyết ổn định không chỉ giúp giảm thiểu các biến chứng liên quan đến bệnh tiểu đường",
+      "extracted": "tiểu đường | biến chứng liên quan đến bệnh tiểu đường",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVee69936b3b",
+    "reason": "Giá trị đo và nguy cơ bệnh bị đảo chiều, đoạn không định rõ ngưỡng.",
+    "record": {
+      "chunk_id": "47206e58c7b3301d",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-doc-chi-so-duong-huyet-chinh-xac-va-don-gian-nhat.html",
+      "heading": "Chỉ số đường huyết lúc đói và sau ăn có khác nhau không?",
+      "task": "generic",
+      "head": "Đường huyết lúc đói",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tiểu đường",
+      "tail_type": "Disease",
+      "evidence": "nếu vượt quá ngưỡng an toàn, điều này có thể cho thấy bạn có nguy cơ mắc tiểu đường.",
+      "extracted": "đường huyết lúc đói | tiểu đường",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVc6a38d5b72",
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "record": {
+      "chunk_id": "bc3fd70fae5c21ae",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/6-bien-chung-benh-tieu-duong-thuong-gap-va-cach-phong-ngua.html",
+      "heading": "Giới thiệu",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_COMPLICATION",
+      "tail": "Biến chứng bệnh tiểu đường",
+      "tail_type": "Disease",
+      "evidence": "Biến chứng bệnh tiểu đường là nguyên nhân hàng đầu làm suy giảm chất lượng cuộc sống và tuổi thọ của người bệnh.",
+      "extracted": "Tiểu đường | biến chứng bệnh tiểu đường",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV2e67670989",
+    "reason": "Nguồn nêu cơ chế xơ vữa chứ không giải thích nguyên nhân mắc đái tháo đường.",
+    "record": {
+      "chunk_id": "d05382044944fd24",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/6-bien-chung-benh-tieu-duong-thuong-gap-va-cach-phong-ngua.html",
+      "heading": "Biến chứng mạch máu lớn",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Rối loạn chuyển hóa đường, mỡ và tình trạng viêm mạn tính",
+      "tail_type": "RiskFactor",
+      "evidence": "Đái tháo đường thúc đẩy quá trình xơ vữa động mạch thông qua rối loạn chuyển hóa đường, mỡ và tình trạng viêm mạn tính",
+      "extracted": "Đái tháo đường | rối loạn chuyển hóa đường, mỡ và tình trạng viêm mạn tính",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV59f97fecf8",
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "record": {
+      "chunk_id": "ae1bb26273e6ed41",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+      "heading": "Giới thiệu",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tăng glucose huyết",
+      "tail_type": "RiskFactor",
+      "evidence": "Đặc điểm tăng glucose huyết do khiếm khuyết về tiết insulin, tác dụng của insulin hoặc cả hai.",
+      "extracted": "đái tháo đường | tăng glucose huyết",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV3d6231924c",
+    "reason": "Đích quá chung, không xác định hành vi hoặc tình trạng bệnh cụ thể.",
+    "record": {
+      "chunk_id": "3dcd412fb97a609e",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+      "heading": "Một số thói quen sinh hoạt lành mạnh để giảm nguy cơ mắc bệnh",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Chế độ ăn uống hàng ngày",
+      "tail_type": "Lifestyle",
+      "evidence": "chế độ ăn uống hàng ngày cần tuân thủ các nguyên tắc sau",
+      "extracted": "đái tháo đường | chế độ ăn uống hàng ngày",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVf6df4ae72a",
+    "reason": "Đích quá chung, không xác định hành vi hoặc tình trạng bệnh cụ thể.",
+    "record": {
+      "chunk_id": "8da558d3f8677d91",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/benh-tieu-duong-co-lien-quan-den-hut-thuoc-la-khong-50643.html",
+      "heading": "Đái tháo đường là bệnh gì?",
+      "task": "generic",
+      "head": "Đái tháo đường",
+      "head_type": "Disease",
+      "relation": "HAS_COMPLICATION",
+      "tail": "Huyết áp",
+      "tail_type": "Disease",
+      "evidence": "Từ đó, người bệnh dễ mắc các bệnh tim mạch, huyết áp",
+      "extracted": "Đái tháo đường | huyết áp",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVab81be9965",
+    "reason": "Đối tượng trong đoạn là người béo phì, không suy chỉ định cho tiểu đường từ tiêu đề.",
+    "record": {
+      "chunk_id": "b4b81a1d892cc536",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/khang-insulin-va-beo-phi-co-moi-lien-he-gi-doi-tuong-nao-de-mac-tieu-duong-do-beo-phi.html",
+      "heading": "Điều trị đái tháo đường cho người béo phì",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "SGLT2i",
+      "tail_type": "Drug",
+      "evidence": "Một số loại thuốc thường được kê cho người béo phì như thuốc SGLT2i, metformin, thuốc đồng vận GLP1…",
+      "extracted": "tiểu đường | SGLT2i",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV83d17e96e1",
+    "reason": "Đối tượng trong đoạn là người béo phì, không suy chỉ định cho tiểu đường từ tiêu đề.",
+    "record": {
+      "chunk_id": "b4b81a1d892cc536",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/khang-insulin-va-beo-phi-co-moi-lien-he-gi-doi-tuong-nao-de-mac-tieu-duong-do-beo-phi.html",
+      "heading": "Điều trị đái tháo đường cho người béo phì",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Metformin",
+      "tail_type": "Drug",
+      "evidence": "Một số loại thuốc thường được kê cho người béo phì như thuốc SGLT2i, metformin, thuốc đồng vận GLP1…",
+      "extracted": "tiểu đường | metformin",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVe754914cf6",
+    "reason": "Đối tượng trong đoạn là người béo phì, không suy chỉ định cho tiểu đường từ tiêu đề.",
+    "record": {
+      "chunk_id": "b4b81a1d892cc536",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/khang-insulin-va-beo-phi-co-moi-lien-he-gi-doi-tuong-nao-de-mac-tieu-duong-do-beo-phi.html",
+      "heading": "Điều trị đái tháo đường cho người béo phì",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Thuốc đồng vận GLP1",
+      "tail_type": "Drug",
+      "evidence": "Một số loại thuốc thường được kê cho người béo phì như thuốc SGLT2i, metformin, thuốc đồng vận GLP1…",
+      "extracted": "tiểu đường | thuốc đồng vận GLP1",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV5c986e0cc8",
+    "reason": "Nguồn dùng điều kiện loại trừ hoặc điều chỉnh dinh dưỡng, không xác định nguy cơ hoặc suy thận.",
+    "record": {
+      "chunk_id": "02ae06f5ac6447cc",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+      "heading": "Chất đạm (Protein)",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Protein niệu",
+      "tail_type": "RiskFactor",
+      "evidence": "Khuyến cáo chế độ ăn của người tiểu đường không có protein niệu, không có suy thận là 1 - 1,2g protein/kg cân nặng/ngày.",
+      "extracted": "tiểu đường | protein niệu",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVfafe9ea80d",
+    "reason": "Nguồn dùng điều kiện loại trừ hoặc điều chỉnh dinh dưỡng, không xác định nguy cơ hoặc suy thận.",
+    "record": {
+      "chunk_id": "02ae06f5ac6447cc",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+      "heading": "Chất đạm (Protein)",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Suy thận",
+      "tail_type": "RiskFactor",
+      "evidence": "Khuyến cáo chế độ ăn của người tiểu đường không có protein niệu, không có suy thận là 1 - 1,2g protein/kg cân nặng/ngày.",
+      "extracted": "tiểu đường | suy thận",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVd4f5d03549",
+    "reason": "Nguồn dùng điều kiện loại trừ hoặc điều chỉnh dinh dưỡng, không xác định nguy cơ hoặc suy thận.",
+    "record": {
+      "chunk_id": "02ae06f5ac6447cc",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+      "heading": "Chất đạm (Protein)",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "HAS_COMPLICATION",
+      "tail": "Suy thận",
+      "tail_type": "Disease",
+      "evidence": "Nếu có biến chứng thận, mức cung cấp protein là 0,8g/kg cân nặng/ngày.",
+      "extracted": "tiểu đường | suy thận",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV9c9d942e92",
+    "reason": "Câu phủ định sự cần thiết trong một nhóm cụ thể. Không chuyển thành chỉ định chia bữa.",
+    "record": {
+      "chunk_id": "168836f5a8e028ac",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+      "heading": "Cách phân bố bữa ăn cho người tiểu đường",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Chia nhỏ bữa ăn",
+      "tail_type": "Lifestyle",
+      "evidence": "Đối với bệnh nhân kiểm soát tốt đường huyết, việc chia nhỏ bữa ăn là không cần thiết.",
+      "extracted": "tiểu đường | chia nhỏ bữa ăn",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV1a5adb494b",
+    "reason": "Giảm cân chỉ là ngữ cảnh của tình huống trong nguồn.",
+    "record": {
+      "chunk_id": "168836f5a8e028ac",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+      "heading": "Cách phân bố bữa ăn cho người tiểu đường",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Giảm cân",
+      "tail_type": "Lifestyle",
+      "evidence": "Với bệnh nhân thừa cân hoặc đang trong quá trình giảm cân, nếu có dấu hiệu hạ đường huyết giữa các bữa ăn, cần báo cho bác sĩ để được điều chỉnh kế hoạch điều trị.",
+      "extracted": "tiểu đường | giảm cân",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV37b3e302b9",
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "record": {
+      "chunk_id": "f006760db688fbae",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+      "heading": "Xây dựng chế độ dinh dưỡng phù hợp",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Hạn chế đồ ngọt",
+      "tail_type": "Lifestyle",
+      "evidence": "Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.",
+      "extracted": "tiểu đường | Hạn chế đồ ngọt",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV4e05e7f762",
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "record": {
+      "chunk_id": "f006760db688fbae",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+      "heading": "Xây dựng chế độ dinh dưỡng phù hợp",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Kiểm soát lượng carbohydrate",
+      "tail_type": "Lifestyle",
+      "evidence": "Dưới đây là những nguyên tắc chung của chế độ dinh dưỡng để giúp phòng bệnh tiểu đường:",
+      "extracted": "tiểu đường | Kiểm soát lượng carbohydrate",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVe0cb6bbff6",
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "record": {
+      "chunk_id": "f006760db688fbae",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+      "heading": "Xây dựng chế độ dinh dưỡng phù hợp",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Thực phẩm giàu chất xơ",
+      "tail_type": "Lifestyle",
+      "evidence": "Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.",
+      "extracted": "tiểu đường | Thực phẩm giàu chất xơ",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV290777709c",
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "record": {
+      "chunk_id": "f006760db688fbae",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+      "heading": "Xây dựng chế độ dinh dưỡng phù hợp",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Chất béo lành mạnh",
+      "tail_type": "Lifestyle",
+      "evidence": "Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.",
+      "extracted": "tiểu đường | Chất béo lành mạnh",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV1e214bbc8b",
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "record": {
+      "chunk_id": "f006760db688fbae",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+      "heading": "Xây dựng chế độ dinh dưỡng phù hợp",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Điều chỉnh lượng protein",
+      "tail_type": "Lifestyle",
+      "evidence": "Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.",
+      "extracted": "tiểu đường | Điều chỉnh lượng protein",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVb7bcc4d990",
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "record": {
+      "chunk_id": "f006760db688fbae",
+      "source_url": "https://nhathuoclongchau.com.vn/bai-viet/huong-dan-cach-phong-ngua-benh-tieu-duong.html",
+      "heading": "Xây dựng chế độ dinh dưỡng phù hợp",
+      "task": "generic",
+      "head": "Tiểu đường",
+      "head_type": "Disease",
+      "relation": "PREVENTED_BY",
+      "tail": "Chia bữa ăn hợp lý",
+      "tail_type": "Lifestyle",
+      "evidence": "Chế độ dinh dưỡng chính là một phần quan trọng trong cách phòng bệnh tiểu đường.",
+      "extracted": "tiểu đường | Chia bữa ăn hợp lý",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVb82313f7bf",
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "record": {
+      "chunk_id": "6dd9f403fea89d63",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/metformin-1000mg-stella-6x10-30260.html",
+      "heading": "Giới thiệu",
+      "task": "generic",
+      "head": "Đái tháo đường type 2",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Thừa cân",
+      "tail_type": "RiskFactor",
+      "evidence": "đặc biệt ở bệnh nhân thừa cân, khi chế độ ăn kiêng và tập thể dục đơn thuần không thể kiểm soát nồng độ đường huyết thỏa đáng",
+      "extracted": "đái tháo đường type 2 | thừa cân",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVeb66957fa4",
+    "reason": "Mệnh đề có hoặc không có hôn mê không đủ xác lập chống chỉ định độc lập.",
+    "record": {
+      "chunk_id": "fd8c58b41befa07b",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/metformin-1000mg-stella-6x10-30260.html",
+      "heading": "Chống chỉ định",
+      "task": "guided",
+      "head": "Metformin",
+      "head_type": "Drug",
+      "relation": "CONTRAINDICATED_IN",
+      "tail": "Hôn mê",
+      "tail_type": "Disease",
+      "evidence": "Bệnh nhân nhiễm acid chuyển hóa cấp tính hoặc mạn tính, có hoặc không có hôn mê (kể cả nhiễm acid – ceton do đái tháo đường).",
+      "extracted": "hôn mê",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV36ba27ea8a",
+    "reason": "Nội dung giảm nguy cơ kết cục trong quần thể cụ thể, không suy thành chỉ định điều trị chung.",
+    "record": {
+      "chunk_id": "ba4818538ca8abae",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Chỉ định",
+      "task": "guided",
+      "head": "Suy tim",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Dapagliflozin",
+      "tail_type": "Drug",
+      "evidence": "Forxiga được chỉ định để làm giảm nguy cơ nhập viện do suy tim ở bệnh nhân trưởng thành bị đái tháo đường týp 2 và hoặc có tiền sử bệnh lý tim mạch hoặc nhiều yếu tố nguy cơ tim mạch.",
+      "extracted": "Suy tim",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV6027a4b751",
+    "reason": "Nội dung giảm nguy cơ kết cục trong quần thể cụ thể, không suy thành chỉ định điều trị chung.",
+    "record": {
+      "chunk_id": "ba4818538ca8abae",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Chỉ định",
+      "task": "guided",
+      "head": "Bệnh thận mạn tính",
+      "head_type": "Disease",
+      "relation": "TREATED_BY",
+      "tail": "Dapagliflozin",
+      "tail_type": "Drug",
+      "evidence": "Forxiga được chỉ định để làm giảm nguy cơ suy giảm eGFR kéo dài, bệnh thận giai đoạn cuối, tử vong tim mạch và nhập viện do suy tim ở bệnh nhân trưởng thành bị bệnh thận mạn tính có nguy cơ tiến triển.",
+      "extracted": "Bệnh thận mạn tính",
+      "extracted_type": "Disease",
+      "allowed_types": [
+        "Disease"
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "EV3e8fed3741",
+    "reason": "Thông tin cách dùng hoặc dược động học bị diễn giải sai thành phân lớp hoặc tác dụng phụ.",
+    "record": {
+      "chunk_id": "97759696970d4367",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Dược động học",
+      "task": "generic",
+      "head": "Dapagliflozin",
+      "head_type": "Drug",
+      "relation": "BELONGS_TO",
+      "tail": "FORXIGA",
+      "tail_type": "DrugClass",
+      "evidence": "Do đó, FORXIGA có thể uống trong hoặc ngoài bữa ăn.",
+      "extracted": "Dapagliflozin | FORXIGA",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVf2d703b953",
+    "reason": "Thông tin cách dùng hoặc dược động học bị diễn giải sai thành phân lớp hoặc tác dụng phụ.",
+    "record": {
+      "chunk_id": "66a79aaed81fcbce",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Dược động học",
+      "task": "generic",
+      "head": "Dapagliflozin",
+      "head_type": "Drug",
+      "relation": "HAS_SIDE_EFFECT",
+      "tail": "Tăng nồng độ và thời gian tiếp xúc",
+      "tail_type": "SideEffect",
+      "evidence": "bệnh nhân đái tháo đường týp 2 bị suy giảm chức năng thận nhẹ, trung bình hoặc nặng (được xác định bằng độ thanh thải huyết thanh iohexol) có nồng độ và thời gian tiếp xúc trung bình của dapagliflozin cao hơn tương ứng 32%, 60% và 87% so với bệnh nhân đái tháo đường týp 2 có chức năng thận bình thường",
+      "extracted": "dapagliflozin | tăng nồng độ và thời gian tiếp xúc",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV93c1d6c089",
+    "reason": "Thông tin cách dùng hoặc dược động học bị diễn giải sai thành phân lớp hoặc tác dụng phụ.",
+    "record": {
+      "chunk_id": "66a79aaed81fcbce",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Dược động học",
+      "task": "generic",
+      "head": "Dapagliflozin",
+      "head_type": "Drug",
+      "relation": "HAS_SIDE_EFFECT",
+      "tail": "Giảm lượng glucose bài tiết",
+      "tail_type": "SideEffect",
+      "evidence": "Sự bài tiết glucose qua nước tiểu ở trạng thái ổn định 24 giờ phụ thuộc nhiều vào chức năng thận và lượng glucose bài tiết ở bệnh nhân đái tháo đường týp 2 có chức năng thận bình thường, suy giảm chức năng thận nhẹ, trung bình hoặc nặng tương ứng là 85, 52, 18 và 11 g glucose/ngày",
+      "extracted": "dapagliflozin | giảm lượng glucose bài tiết",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVae9db23fb2",
+    "reason": "Một quan sát trong nghiên cứu bị đảo chiều thành nguyên nhân bệnh.",
+    "record": {
+      "chunk_id": "67cac18670a995df",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Thận trọng khi sử dụng",
+      "task": "generic",
+      "head": "Đái tháo đường típ 2",
+      "head_type": "Disease",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Cắt cụt chi dưới",
+      "tail_type": "Disease",
+      "evidence": "Sự gia tăng các trường hợp cắt cụt chi dưới (chủ yếu là ngón chân) đã được quan sát thấy trong các nghiên cứu lâm sàng dài hạn ở bệnh nhân đái tháo đường týp 2 với thuốc ức chế SGLT2.",
+      "extracted": "đái tháo đường típ 2 | cắt cụt chi dưới",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV7303b18b0c",
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "record": {
+      "chunk_id": "dc8ce6b16104fee6",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Tương tác thuốc",
+      "task": "generic",
+      "head": "Dapagliflozin",
+      "head_type": "Drug",
+      "relation": "HAS_SIDE_EFFECT",
+      "tail": "Giảm nồng độ lithi trong máu",
+      "tail_type": "SideEffect",
+      "evidence": "nồng độ lithi trong máu có thể giảm",
+      "extracted": "dapagliflozin | giảm nồng độ lithi trong máu",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVf2b22dab50",
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "record": {
+      "chunk_id": "325a8e5c4ff16d7e",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Bệnh nhân đang lọc máu có sử dụng thuốc Forxiga được không?",
+      "task": "generic",
+      "head": "Forxiga",
+      "head_type": "Drug",
+      "relation": "CONTRAINDICATED_IN",
+      "tail": "Bệnh nhân đang lọc máu",
+      "tail_type": "Disease",
+      "evidence": "Thuốc Forxiga chống chỉ định với bệnh nhân đang lọc máu.",
+      "extracted": "Forxiga | bệnh nhân đang lọc máu",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EV2909c9be68",
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "record": {
+      "chunk_id": "a830a18d99cb9fea",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Bệnh nhân suy gan có cần chỉnh liều khi dùng thuốc Forxiga không?",
+      "task": "generic",
+      "head": "Dapagliflozin",
+      "head_type": "Drug",
+      "relation": "HAS_SIDE_EFFECT",
+      "tail": "Mất nước",
+      "tail_type": "SideEffect",
+      "evidence": "Thành phần dapagliflozin trong thuốc Forxiga có thể làm tăng tác dụng lợi tiểu của thiazid, thuốc lợi tiểu quai và có thể làm tăng nguy cơ mất nước",
+      "extracted": "dapagliflozin | mất nước",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVe879621966",
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "record": {
+      "chunk_id": "14dfdffe08cd90e5",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Thuốc lợi tiểu và thuốc Forxiga có tương tác như thế nào?",
+      "task": "generic",
+      "head": "Dapagliflozin",
+      "head_type": "Drug",
+      "relation": "HAS_SIDE_EFFECT",
+      "tail": "Mất nước",
+      "tail_type": "SideEffect",
+      "evidence": "Thành phần dapagliflozin trong thuốc Forxiga có thể làm tăng tác dụng lợi tiểu của thiazid, thuốc lợi tiểu quai và có thể làm tăng nguy cơ mất nước và hạ huyết áp.",
+      "extracted": "dapagliflozin | mất nước",
+      "confidence": 0.7
+    }
+  },
+  {
+    "id": "EVd1ec484d92",
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "record": {
+      "chunk_id": "14dfdffe08cd90e5",
+      "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+      "heading": "Thuốc lợi tiểu và thuốc Forxiga có tương tác như thế nào?",
+      "task": "generic",
+      "head": "Dapagliflozin",
+      "head_type": "Drug",
+      "relation": "HAS_SIDE_EFFECT",
+      "tail": "Hạ huyết áp",
+      "tail_type": "SideEffect",
+      "evidence": "Thành phần dapagliflozin trong thuốc Forxiga có thể làm tăng tác dụng lợi tiểu của thiazid, thuốc lợi tiểu quai và có thể làm tăng nguy cơ mất nước và hạ huyết áp.",
+      "extracted": "dapagliflozin | hạ huyết áp",
+      "confidence": 0.7
+    }
+  }
+]

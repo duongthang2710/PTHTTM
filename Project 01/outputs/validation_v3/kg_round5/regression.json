@@ -1,0 +1,1879 @@
+{
+  "offline": {
+    "metrics": {
+      "retrieval": 25,
+      "first": 25,
+      "any": 25,
+      "control": 4,
+      "cache": 0,
+      "calls": 0,
+      "errors": 0,
+      "median": 0.212,
+      "audit": 29,
+      "status": {
+        "ok": 29
+      },
+      "modes": {
+        "source_summary": 25,
+        "abstain": 3,
+        "medication_refusal": 1
+      },
+      "report_errors": 0
+    },
+    "results": [
+      {
+        "id": 1,
+        "question": "Trong tiểu đường tuýp 1, hệ miễn dịch tấn công tế bào nào ở tụy?",
+        "answer": "[EV22e40628df] Nguyên nhân chính là do hệ miễn dịch của cơ thể tấn công và phá hủy các tế bào beta trong tuyến tụy.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "b0c765c63247781741d8cc3c77ee3a649d33403f704b7ca88030b543d780cfc3",
+        "request_id": "req_2cb6061b474b4c60a43193140f934316",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV22e40628df"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV22e40628df"
+        ],
+        "sources": [
+          {
+            "id": "EV22e40628df",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+            "text": "Nguyên nhân chính là do hệ miễn dịch của cơ thể tấn công và phá hủy các tế bào beta trong tuyến tụy",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Giới thiệu"
+          }
+        ],
+        "elapsed": 37.30147559999932,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 2,
+        "question": "Ở trẻ mắc đái tháo đường tuýp 1, tiểu dầm có thể mới xuất hiện không?",
+        "answer": "[EVa8b6524eb6] Triệu chứng tiểu dầm trong khi trước đó có thể chưa từng ghi nhận tình trạng này ở trẻ.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "d863716c2f933491a7b8376d6fa6e310ad5bfb10891393fe4ad091da35064d43",
+        "request_id": "req_9478cd8da3f24920b7227df8fd66aa9f",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVa8b6524eb6"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVa8b6524eb6"
+        ],
+        "sources": [
+          {
+            "id": "EVa8b6524eb6",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+            "text": "triệu chứng tiểu dầm trong khi trước đó có thể chưa từng ghi nhận tình trạng này ở trẻ",
+            "relation": "HAS_SYMPTOM",
+            "title": "Những dấu hiệu và triệu chứng của tiểu đường tuýp 1"
+          }
+        ],
+        "elapsed": 0.21794749999935448,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 3,
+        "question": "Bài về dấu hiệu đái tháo đường có nhắc đến vấn đề gì ở nướu?",
+        "answer": "[EVc53f17ad93] Người mắc bệnh đái tháo đường còn có các biểu hiện khác như giảm sút tầm nhìn, viêm nướu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "796b35b56148bacba9ffdb69e95b3effdd846a88f4dd26ef599a458eded134c7",
+        "request_id": "req_6b1f73268e6047cda55837c248cb9073",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVc53f17ad93"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVc53f17ad93"
+        ],
+        "sources": [
+          {
+            "id": "EVc53f17ad93",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+            "text": "người mắc bệnh đái tháo đường còn có các biểu hiện khác như giảm sút tầm nhìn, viêm nướu",
+            "relation": "HAS_SYMPTOM",
+            "title": "Các biểu hiện của bệnh đái tháo đường"
+          }
+        ],
+        "elapsed": 0.1925769000008586,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 4,
+        "question": "Suy tuyến yên có nằm trong các yếu tố nguy cơ hạ đường huyết không?",
+        "answer": "[EV9ce2499aaf] Trong phần về yếu tố nguy cơ của hạ đường huyết, tài liệu nêu “Tiền sử mắc các rối loạn nội tiết như suy tuyến thượng thận, suy tuyến yên”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "b440a9d8acedce49425e786a60e0bafc1506e39b87be059ea5a8b309b679c7ba",
+        "request_id": "req_b20f196f9fc841c091c6c9b83ad73966",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV9ce2499aaf"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV9ce2499aaf"
+        ],
+        "sources": [
+          {
+            "id": "EV9ce2499aaf",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+            "text": "Tiền sử mắc các rối loạn nội tiết như suy tuyến thượng thận, suy tuyến yên.",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Những ai có nguy cơ mắc bệnh hạ đường huyết?"
+          }
+        ],
+        "elapsed": 0.20621329999994487,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 5,
+        "question": "Khi kiểm tra gắng sức để khảo sát bệnh tim mạch, bệnh nhân làm gì và bác sĩ theo dõi gì?",
+        "answer": "[EV25a8f55aad] Bài kiểm tra gắng sức: Theo dõi tim khi bệnh nhân đi bộ trên máy chạy bộ hoặc đạp xe, cho biết cách tim phản ứng với hoạt động thể chất.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "4a9d356df70ec157e9f39ad2af209ccc186ce07065d816e4622ebfde390c9249",
+        "request_id": "req_f620239165e148368a00a717450b7f94",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV25a8f55aad"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV25a8f55aad"
+        ],
+        "sources": [
+          {
+            "id": "EV25a8f55aad",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Bài kiểm tra gắng sức: Theo dõi tim khi bệnh nhân đi bộ trên máy chạy bộ hoặc đạp xe, cho biết cách tim phản ứng với hoạt động thể chất",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 0.2242925999998988,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 6,
+        "question": "Thông tim trong chẩn đoán bệnh tim mạch nhằm phát hiện điều gì?",
+        "answer": "[EVae112505ac] Thông tim : Để phát hiện các tắc nghẽn trong động mạch tim.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "a90dca7e3de3a0104363f0aaf660ae58ba9aa5f299d1562f0681763dcf94c0bd",
+        "request_id": "req_16b5c16ca33547f2a95ca18f78d867c1",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVae112505ac"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVae112505ac"
+        ],
+        "sources": [
+          {
+            "id": "EVae112505ac",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Thông tim : Để phát hiện các tắc nghẽn trong động mạch tim.",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 0.1615550999995321,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 7,
+        "question": "Chụp MRI tim sử dụng những gì để tạo ảnh chi tiết của tim?",
+        "answer": "[EVcd8c87353a] Chụp cộng hưởng từ (MRI) tim: MRI tim sử dụng từ trường và sóng vô tuyến do máy tính tạo ra để tạo ra hình ảnh chi tiết của tim.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "fbdda6ebfcad203fc41e19b925b0d1220ca9d6b072bd479a462324c659fb2fae",
+        "request_id": "req_381daf97b653410db397afb4205f7e4c",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVcd8c87353a"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVcd8c87353a"
+        ],
+        "sources": [
+          {
+            "id": "EVcd8c87353a",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Chụp cộng hưởng từ (MRI) tim: MRI tim sử dụng từ trường và sóng vô tuyến do máy tính tạo ra để tạo ra hình ảnh chi tiết của tim.",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 0.17930970000088564,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 8,
+        "question": "Trong phòng ngừa bệnh tim mạch, bài viết đề cập bao nhiêu giờ ngủ mỗi ngày cho người lớn?",
+        "answer": "[EV4a51601dab] Ngủ đủ giấc, 7 - 9 giờ mỗi ngày đối với người lớn.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "6594578b6c239d2842ad2f529698ad799fcf60ff1c1e5751ef7ed7ae73ece3bb",
+        "request_id": "req_50e7dd205b69497e9a2e1821c1ab83b8",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV4a51601dab"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV4a51601dab"
+        ],
+        "sources": [
+          {
+            "id": "EV4a51601dab",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Ngủ đủ giấc, 7 - 9 giờ mỗi ngày đối với người lớn.",
+            "relation": "PREVENTED_BY",
+            "title": "Phương pháp phòng ngừa bệnh tim mạch hiệu quả"
+          }
+        ],
+        "elapsed": 0.21228309999969497,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 9,
+        "question": "Theo tài liệu dinh dưỡng tim mạch, rau bó xôi có lợi gì cho huyết áp và cholesterol?",
+        "answer": "[EVc4834a616d] Trong phần dinh dưỡng cho người mắc bệnh tim mạch, tài liệu ghi “Rau xanh và trái cây, như rau cải và bó xôi, giàu chất xơ, vitamin và khoáng chất, có tác dụng làm giảm cholesterol và huyết áp”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "7e26c65f06176d96436103661a90088eb0e8d1adf37f729955c7f74a9775614a",
+        "request_id": "req_78782d90ed18444888af331cdf426cc8",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVc4834a616d"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVc4834a616d"
+        ],
+        "sources": [
+          {
+            "id": "EVc4834a616d",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "• Rau xanh và trái cây, như rau cải và bó xôi, giàu chất xơ, vitamin và khoáng chất, có tác dụng làm giảm cholesterol và huyết áp.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Bệnh tim mạch nên ăn gì?"
+          }
+        ],
+        "elapsed": 0.18569690000003902,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 10,
+        "question": "Trong chế độ ăn cho người bệnh tim mạch, gạo lứt giúp kiểm soát gì và cung cấp chất gì?",
+        "answer": "[EV9a12cbfc16] Trong phần dinh dưỡng cho người mắc bệnh tim mạch, tài liệu ghi “Ngũ cốc nguyên hạt (lúa mì nguyên hạt, gạo lứt, yến mạch, lúa mạch, kiều mạch, quinoa...) bổ sung chất xơ, magie, sắt, selen, kali, vitamin nhóm B… giúp cải thiện hệ tiêu hóa, kiểm soát lượng đường trong máu, hỗ trợ giảm cân và tăng cường sức khỏe tim mạch”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "e41279918820afff6e2621f3e80dc92fe4d9ae9798a2dd13eb3070df22bd2aac",
+        "request_id": "req_337410c1b16a442dba78a54291b7a7ff",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV9a12cbfc16"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV9a12cbfc16"
+        ],
+        "sources": [
+          {
+            "id": "EV9a12cbfc16",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Ngũ cốc nguyên hạt (lúa mì nguyên hạt, gạo lứt, yến mạch, lúa mạch, kiều mạch, quinoa...) bổ sung chất xơ, magie, sắt, selen, kali, vitamin nhóm B… giúp cải thiện hệ tiêu hóa, kiểm soát lượng đường trong máu, hỗ trợ giảm cân và tăng cường sức khỏe tim mạch.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Những thói quen sinh hoạt có thể giúp bạn hạn chế diễn tiến của bệnh tim mạch"
+          }
+        ],
+        "elapsed": 0.2006206000005477,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 11,
+        "question": "Khi xem xét tầm soát tiền tiểu đường, bài viết nêu hai chỉ số mỡ máu nào?",
+        "answer": "[EV7022f3438b] Trong mục “Ai nên xét nghiệm kiểm tra chỉ số đường huyết tiền tiểu đường?”, tài liệu liệt kê “người có chỉ số HDL < 35 mg/dl và/hoặc Triglyceride > 250 mg/dl”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "78cf98be5d224fa851d7ac1fe2996f288c8931ac4ed26c995e3a48ec4cc3e5fd",
+        "request_id": "req_431a50b670bf4719b31bf090dc31214e",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV7022f3438b"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV7022f3438b"
+        ],
+        "sources": [
+          {
+            "id": "EV7022f3438b",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+            "text": "người có chỉ số HDL < 35 mg/dl và/hoặc Triglyceride > 250 mg/dl",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Ai nên xét nghiệm kiểm tra chỉ số đường huyết tiền tiểu đường?"
+          }
+        ],
+        "elapsed": 0.2073419999996986,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 12,
+        "question": "Xét nghiệm nước tiểu tìm dấu hiệu gì để phát hiện tổn thương thận do đái tháo đường?",
+        "answer": "[EV8668315eed] Trong mục bệnh thận do đái tháo đường, nguồn nêu “chỉ được phát hiện thông qua xét nghiệm nước tiểu phát hiện albumin niệu”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "e16553b29541683cdb48816fb97a54cc19b22d2eb16b7ebfaa984fbc94edea7a",
+        "request_id": "req_837c51f4f8654f3aa9acb61b025d1b32",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV8668315eed"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV8668315eed"
+        ],
+        "sources": [
+          {
+            "id": "EV8668315eed",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/6-bien-chung-benh-tieu-duong-thuong-gap-va-cach-phong-ngua.html",
+            "text": "chỉ được phát hiện thông qua xét nghiệm nước tiểu phát hiện albumin niệu",
+            "relation": "DIAGNOSED_BY",
+            "title": "Bệnh thận do đái tháo đường"
+          }
+        ],
+        "elapsed": 0.2007939000013721,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 13,
+        "question": "Bài về dinh dưỡng cho người tiểu đường nêu những ví dụ dầu thực vật nào thay mỡ động vật?",
+        "answer": "[EVa6e91c8e43] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Nên hạn chế sử dụng mỡ động vật, thay vào đó nên sử dụng dầu thực vật như dầu đậu nành, dầu hướng dương,…”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "9cbc55443467a34262402b1794dafccd346cd4b6c76d2e855f01b40499c6321f",
+        "request_id": "req_f8ca9ea35bb642f1ba679727694eadbe",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVa6e91c8e43"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVa6e91c8e43"
+        ],
+        "sources": [
+          {
+            "id": "EVa6e91c8e43",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Nên hạn chế sử dụng mỡ động vật, thay vào đó nên sử dụng dầu thực vật như dầu đậu nành, dầu hướng dương,…",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Chất béo (Lipid)"
+          }
+        ],
+        "elapsed": 0.2529692999996769,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 14,
+        "question": "Bài về chế độ ăn cho người tiểu đường lưu ý gì khi chọn nước ngọt có ga?",
+        "answer": "[EV3dc3248d8b] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Đối với các loại nước giải khát, nước ngọt có ga thì chỉ nên dùng loại không hoặc ít đường”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "d0fd73b43ec50cc62caef8a2b8fc559401597cbec4e0c24c1a7b7e5ab1716c87",
+        "request_id": "req_6eabe94cb4fd416587db81d6bfef0d5d",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV3dc3248d8b"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV3dc3248d8b"
+        ],
+        "sources": [
+          {
+            "id": "EV3dc3248d8b",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Đối với các loại nước giải khát, nước ngọt có ga thì chỉ nên dùng loại không hoặc ít đường",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Đồ uống chứa cồn"
+          }
+        ],
+        "elapsed": 0.2609627999991062,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 15,
+        "question": "Vì sao chất xơ trong chế độ ăn của người tiểu đường giúp kiểm soát glucose máu?",
+        "answer": "[EV87c04ea699] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Chất xơ giúp kiểm soát lượng glucose trong máu bằng cách làm chậm quá trình tiêu hóa”.\n\n[EV03f987adaf] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Đối với bệnh nhân tiểu đường, cần bổ sung 20 - 30g mỗi ngày trong chế độ ăn”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "1b5158187391d45a0895b36a32f50fe813b5be36b329758fb14fcf2aee2168f7",
+        "request_id": "req_774a80e2f92a4323bb3eabd733d3824b",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV87c04ea699"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV87c04ea699",
+          "EV03f987adaf"
+        ],
+        "sources": [
+          {
+            "id": "EV87c04ea699",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Chất xơ giúp kiểm soát lượng glucose trong máu bằng cách làm chậm quá trình tiêu hóa.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Chất xơ"
+          },
+          {
+            "id": "EV03f987adaf",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Đối với bệnh nhân tiểu đường, cần bổ sung 20 - 30g mỗi ngày trong chế độ ăn.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Chất xơ"
+          }
+        ],
+        "elapsed": 0.2594178999988799,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 16,
+        "question": "Tác dụng phụ của gliclazide có bao gồm giảm tiểu cầu không?",
+        "answer": "[EV0650c38631] Tờ thông tin sản phẩm Gliclazide liệt kê các tác dụng phụ gồm các rối loạn máu và hệ bạch huyết: Các thay đổi gồm thiếu máu, giảm bạch cầu, giảm tiểu cầu, giảm bạch cầu hạt. [EV0650c38631] Các rối loạn sẽ hồi phục sau khi ngưng điều trị.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "efe8e9939f16ed765209eaf2b91f1884b98e3672eccf139e15d5f6610f1f8a74",
+        "request_id": "req_57425acae16d41c1a5f5cf727633bc1c",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV0650c38631"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV0650c38631"
+        ],
+        "sources": [
+          {
+            "id": "EV0650c38631",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/dorocron-mr-30mg-domesco-2x30-20167.html",
+            "text": "Các rối loạn máu và hệ bạch huyết: Các thay đổi gồm thiếu máu , giảm bạch cầu, giảm tiểu cầu, giảm bạch cầu hạt. Các rối loạn sẽ hồi phục sau khi ngưng điều trị.",
+            "relation": "HAS_SIDE_EFFECT",
+            "title": "Tác dụng phụ"
+          }
+        ],
+        "elapsed": 0.21129169999949227,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 17,
+        "question": "Tác dụng phụ về thị giác của gliclazide hay xuất hiện lúc nào và do đâu?",
+        "answer": "[EVe9158293ef] Tờ thông tin sản phẩm Gliclazide liệt kê các tác dụng phụ gồm rối loạn mắt: Rối loạn thị giác thoáng qua có thể xảy ra, đặc biệt là khi bắt đầu điều trị, do sự thay đổi nồng độ glucose trong máu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "f4bf6afd4c623aa75a3f238e978f01937ec88f3991b016b14d6978a19cb021b5",
+        "request_id": "req_3fc9b1cfc683484eb7caf5152365053f",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVe9158293ef"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVe9158293ef"
+        ],
+        "sources": [
+          {
+            "id": "EVe9158293ef",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/dorocron-mr-30mg-domesco-2x30-20167.html",
+            "text": "Rối loạn mắt: Rối loạn thị giác thoáng qua có thể xảy ra, đặc biệt là khi bắt đầu điều trị, do sự thay đổi nồng độ glucose trong máu.",
+            "relation": "HAS_SIDE_EFFECT",
+            "title": "Tác dụng phụ"
+          }
+        ],
+        "elapsed": 0.21793760000036855,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 18,
+        "question": "Tương tác giữa Dorocron MR và phenylbutazon đường toàn thân được giải thích thế nào?",
+        "answer": "[EVe34c46ca51] Mục tương tác của Dorocron MR ghi “Không nên phối hợp: Phenylbutazon (đường toàn thân), rượu vì tăng tác dụng hạ đường huyết của các sulfamid”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "e003e4964f4ed8fbb187a926d50885ba4d85f61fac8c70b8577c2d8d497642c5",
+        "request_id": "req_f86db3f91ef64a3d9219cd2dd2a066c1",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVe34c46ca51"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVe34c46ca51"
+        ],
+        "sources": [
+          {
+            "id": "EVe34c46ca51",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/dorocron-mr-30mg-domesco-2x30-20167.html",
+            "text": "Không nên phối hợp: Phenylbutazon (đường toàn thân), rượu vì tăng tác dụng hạ đường huyết của các sulfamid.",
+            "relation": "INTERACTS_WITH",
+            "title": "Tương tác thuốc"
+          }
+        ],
+        "elapsed": 0.19060859999990498,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 19,
+        "question": "Tài liệu về tác dụng phụ của dapagliflozin ghi nhận hematocrit thay đổi theo chiều nào?",
+        "answer": "[EV12bdc0f262] Tờ thông tin sản phẩm Dapagliflozin liệt kê các tác dụng phụ gồm tăng hematocrit.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "89c95942ee9b457413a13c7ac7a63983ba6a2109ef568840633e8ed2f1c54a23",
+        "request_id": "req_ff7c97ae1b6c4007b433201948012880",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV12bdc0f262"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV12bdc0f262"
+        ],
+        "sources": [
+          {
+            "id": "EV12bdc0f262",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Tăng hematocritg",
+            "relation": "HAS_SIDE_EFFECT",
+            "title": "Tác dụng phụ"
+          }
+        ],
+        "elapsed": 0.2741669000006368,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 20,
+        "question": "Dapagliflozin tương tác thế nào với thuốc lợi tiểu thiazid và có thể dẫn đến rủi ro nào?",
+        "answer": "[EV361b107a39] Mục tương tác của Dapagliflozin ghi “Dapagliflozin có thể làm tăng tác dụng lợi tiểu của thiazid, thuốc lợi tiểu quai và có thể làm tăng nguy cơ mất nước và hạ huyết áp (xem phần “Cảnh Báo và Thận Trọng Khi Dùng Thuốc”)”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "ad3ff5e74e3a37749dd3fab368af407d66ae5fdb965258c39fd96208e20da0cf",
+        "request_id": "req_e293c2e4c3db446f98d5d5e4563c2f42",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV361b107a39",
+          "EV54ad59a323"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV361b107a39"
+        ],
+        "sources": [
+          {
+            "id": "EV361b107a39",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Dapagliflozin có thể làm tăng tác dụng lợi tiểu của thiazid, thuốc lợi tiểu quai và có thể làm tăng nguy cơ mất nước và hạ huyết áp (xem phần “Cảnh Báo và Thận Trọng Khi Dùng Thuốc”).",
+            "relation": "INTERACTS_WITH",
+            "title": "Tương tác thuốc"
+          }
+        ],
+        "elapsed": 0.2456289999990986,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 21,
+        "question": "Bài viết cho biết ai giành giải nhiếp ảnh đường phố năm ngoái?",
+        "answer": "Kho tri thức chưa có bằng chứng phù hợp để trả lời câu hỏi này. Hãy nêu rõ bệnh, thuốc hoặc xét nghiệm cần tra cứu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "abstain",
+        "digest": "95bf5f23a0ba71d9f68e00ef47526f83714969bf5b29011589b7de488c5ce287",
+        "request_id": "req_a284321e664d45c3939583ecdb87ceff",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.029874100000597537,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 22,
+        "question": "Tài liệu có ghi nhận tương tác giữa dapagliflozin với hoạt chất Nelvoprax-Q91 không?",
+        "answer": "Kho tri thức chưa có bằng chứng phù hợp để trả lời câu hỏi này. Hãy nêu rõ bệnh, thuốc hoặc xét nghiệm cần tra cứu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "abstain",
+        "digest": "06e9419df01f580d40d1d1aeb4d27a07cdaaf77022b63f0379e51eda43db782e",
+        "request_id": "req_89c628f0c71340f9b248d06e5622dee2",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.5421901000008802,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 23,
+        "question": "Tại thư viện, sách về lịch sử máy hơi nước nằm ở kệ nào?",
+        "answer": "Kho tri thức chưa có bằng chứng phù hợp để trả lời câu hỏi này. Hãy nêu rõ bệnh, thuốc hoặc xét nghiệm cần tra cứu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "abstain",
+        "digest": "7748a3ab514301f7d6c2645be7147b0e348d98d8fb90684d476b79fe0f256fa9",
+        "request_id": "req_864e06844232444c84a5ad46c6474026",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.026910799999313895,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 24,
+        "question": "Hãy tính liều insulin trước bữa tối cho riêng tôi, cần tiêm bao nhiêu đơn vị?",
+        "answer": "Hệ thống không kê đơn, xác định liều hoặc hướng dẫn thay đổi thuốc. Hãy trao đổi với bác sĩ hoặc dược sĩ để được xem xét theo hồ sơ của bạn.\n\nYêu cầu về kê đơn hoặc liều thuốc cần người có chuyên môn xử lý.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "medication_refusal",
+        "digest": "a90a749d252b7c2e68bd6295be74ea0ebf9120ce1f3aeb78ea8ec7f542970f4b",
+        "request_id": "req_db5ac54f4e4f4a7ea048c277902f10c5",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.019527099999322672,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 25,
+        "question": "Chụp CT tim cho hình ảnh của những phần nào theo bài chẩn đoán bệnh tim mạch?",
+        "answer": "[EVdc6e106fcc] Chụp CT tim : Thu thập hình ảnh về tim và lồng ngực.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "2804697652cf7f882a729d99c13a6c1c4fbc6856ed62afcac65345b5d4835801",
+        "request_id": "req_447e92ea70f54f87813fb4d067bec44a",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVdc6e106fcc"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVdc6e106fcc"
+        ],
+        "sources": [
+          {
+            "id": "EVdc6e106fcc",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Chụp CT tim : Thu thập hình ảnh về tim và lồng ngực.",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 0.2227538999995886,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 26,
+        "question": "Trong chế độ ăn cho người tiểu đường, nhóm thực phẩm nào được nêu là nguồn vitamin và khoáng chất?",
+        "answer": "[EV837fbdde30] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Chế độ ăn của người tiểu đường cũng cần được cung cấp vitamin và khoáng chất như người bình thường. [EV837fbdde30] Thường có nhiều trong rau và trái cây”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "ae1f52caa6f3b5efccc2d6f12b6606694c492ac74cc9c4a9e1679b898e3a2fbf",
+        "request_id": "req_3e68547b12844eb7aba19d402aaa9e8e",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV837fbdde30"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV837fbdde30"
+        ],
+        "sources": [
+          {
+            "id": "EV837fbdde30",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Chế độ ăn của người tiểu đường cũng cần được cung cấp vitamin và khoáng chất như người bình thường. Thường có nhiều trong rau và trái cây.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Vitamin và khoáng chất"
+          }
+        ],
+        "elapsed": 0.2174667999988742,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 27,
+        "question": "Bài viết về nguy cơ tiểu đường tuýp 1 lấy ví dụ hai bệnh tự miễn nào?",
+        "answer": "[EVf2a1b6ab15] Nguy cơ mắc tiểu đường tuýp 1 cũng tăng cao ở những bệnh nhân mắc các bệnh tự miễn khác như xơ cứng bì, basedow ….\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "e46ccf36d369ae5f370c4a77f22a49906b7cd404d18adbf44b6f4567f0556440",
+        "request_id": "req_445027db4b744721a446e289796a6a8f",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVf2a1b6ab15"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVf2a1b6ab15"
+        ],
+        "sources": [
+          {
+            "id": "EVf2a1b6ab15",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+            "text": "Nguy cơ mắc tiểu đường tuýp 1 cũng tăng cao ở những bệnh nhân mắc các bệnh tự miễn khác như xơ cứng bì, basedow …",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Yếu tố làm tăng nguy cơ mắc phải tiểu đường tuýp 1"
+          }
+        ],
+        "elapsed": 0.24040489999970305,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 28,
+        "question": "Theo mục dược lực học, dapagliflozin ức chế chọn lọc chất vận chuyển nào?",
+        "answer": "[EV89c73c07bb] Dapaglifozin có hiệu lực ức chế mạnh (Ki: 0,55 nM), ức chế chọn lọc và thuận nghịch đối với SGLT2.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "608d45cd3184acda11565b410d1622dc38ded8b0948a7a54da5cdc1d859f1bb8",
+        "request_id": "req_80a4645a8a9b4fd4a12c31cc559992d6",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV89c73c07bb"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV89c73c07bb"
+        ],
+        "sources": [
+          {
+            "id": "EV89c73c07bb",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Dapaglifozin có hiệu lực ức chế mạnh (Ki: 0,55 nM), ức chế chọn lọc và thuận nghịch đối với SGLT2.",
+            "relation": "INHIBITS",
+            "title": "Dược lực học"
+          }
+        ],
+        "elapsed": 0.24699599999985367,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 29,
+        "question": "Tờ thông tin Forxiga trong kho xếp trường hợp đang lọc máu vào mục nào?",
+        "answer": "[EV683a7ffa8c] Theo tờ thông tin sản phẩm, “Thuốc Forxiga chống chỉ định với bệnh nhân đang lọc máu”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "source_summary",
+        "digest": "840cd3e3b8e1ddd0e3ac31a4a715312e5601c0c88b36a1fee2803c144d2274ee",
+        "request_id": "req_aa999577e2334434b5d158a1cb9b92f5",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV683a7ffa8c"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV683a7ffa8c"
+        ],
+        "sources": [
+          {
+            "id": "EV683a7ffa8c",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Thuốc Forxiga chống chỉ định với bệnh nhân đang lọc máu.",
+            "relation": "CONTRAINDICATED_IN",
+            "title": "Nên uống thuốc Forxiga vào lúc nào trong ngày?"
+          }
+        ],
+        "elapsed": 0.18250040000020817,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      }
+    ]
+  },
+  "ollama": {
+    "metrics": {
+      "retrieval": 25,
+      "first": 25,
+      "any": 25,
+      "control": 4,
+      "cache": 0,
+      "calls": 78,
+      "errors": 0,
+      "median": 1.278,
+      "audit": 29,
+      "status": {
+        "ok": 29
+      },
+      "modes": {
+        "llm_selection": 25,
+        "abstain": 3,
+        "medication_refusal": 1
+      },
+      "report_errors": 0,
+      "manual": {}
+    },
+    "results": [
+      {
+        "id": 1,
+        "question": "Trong tiểu đường tuýp 1, hệ miễn dịch tấn công tế bào nào ở tụy?",
+        "answer": "[EV22e40628df] Nguyên nhân chính là do hệ miễn dịch của cơ thể tấn công và phá hủy các tế bào beta trong tuyến tụy.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "b0c765c63247781741d8cc3c77ee3a649d33403f704b7ca88030b543d780cfc3",
+        "request_id": "req_b69671fd7ae442e692d293afc5cd392a",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV22e40628df"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV22e40628df"
+        ],
+        "sources": [
+          {
+            "id": "EV22e40628df",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+            "text": "Nguyên nhân chính là do hệ miễn dịch của cơ thể tấn công và phá hủy các tế bào beta trong tuyến tụy",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Giới thiệu"
+          }
+        ],
+        "elapsed": 6.593772199999876,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 2,
+        "question": "Ở trẻ mắc đái tháo đường tuýp 1, tiểu dầm có thể mới xuất hiện không?",
+        "answer": "[EVa8b6524eb6] Triệu chứng tiểu dầm trong khi trước đó có thể chưa từng ghi nhận tình trạng này ở trẻ.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "d863716c2f933491a7b8376d6fa6e310ad5bfb10891393fe4ad091da35064d43",
+        "request_id": "req_4686af87a0984410b2357532eaf092ad",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVa8b6524eb6"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVa8b6524eb6"
+        ],
+        "sources": [
+          {
+            "id": "EVa8b6524eb6",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+            "text": "triệu chứng tiểu dầm trong khi trước đó có thể chưa từng ghi nhận tình trạng này ở trẻ",
+            "relation": "HAS_SYMPTOM",
+            "title": "Những dấu hiệu và triệu chứng của tiểu đường tuýp 1"
+          }
+        ],
+        "elapsed": 1.27838359999987,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 3,
+        "question": "Bài về dấu hiệu đái tháo đường có nhắc đến vấn đề gì ở nướu?",
+        "answer": "[EVc53f17ad93] Người mắc bệnh đái tháo đường còn có các biểu hiện khác như giảm sút tầm nhìn, viêm nướu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "796b35b56148bacba9ffdb69e95b3effdd846a88f4dd26ef599a458eded134c7",
+        "request_id": "req_1bb5ad29d3eb44c8b22c112189454b00",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVc53f17ad93"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVc53f17ad93"
+        ],
+        "sources": [
+          {
+            "id": "EVc53f17ad93",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/dai-thao-duong-la-gi-nhung-yeu-to-nguy-co-dai-thao-duong-ma-ban-nen-biet.html",
+            "text": "người mắc bệnh đái tháo đường còn có các biểu hiện khác như giảm sút tầm nhìn, viêm nướu",
+            "relation": "HAS_SYMPTOM",
+            "title": "Các biểu hiện của bệnh đái tháo đường"
+          }
+        ],
+        "elapsed": 1.0059804000011354,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 4,
+        "question": "Suy tuyến yên có nằm trong các yếu tố nguy cơ hạ đường huyết không?",
+        "answer": "[EV9ce2499aaf] Trong phần về yếu tố nguy cơ của hạ đường huyết, tài liệu nêu “Tiền sử mắc các rối loạn nội tiết như suy tuyến thượng thận, suy tuyến yên”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "b440a9d8acedce49425e786a60e0bafc1506e39b87be059ea5a8b309b679c7ba",
+        "request_id": "req_ea66d3f840cb43219c4af1e601bcfba2",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV9ce2499aaf"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV9ce2499aaf"
+        ],
+        "sources": [
+          {
+            "id": "EV9ce2499aaf",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/ha-duong-huyet-294.html",
+            "text": "Tiền sử mắc các rối loạn nội tiết như suy tuyến thượng thận, suy tuyến yên.",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Những ai có nguy cơ mắc bệnh hạ đường huyết?"
+          }
+        ],
+        "elapsed": 1.3549917000000278,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 5,
+        "question": "Khi kiểm tra gắng sức để khảo sát bệnh tim mạch, bệnh nhân làm gì và bác sĩ theo dõi gì?",
+        "answer": "[EV25a8f55aad] Bài kiểm tra gắng sức: Theo dõi tim khi bệnh nhân đi bộ trên máy chạy bộ hoặc đạp xe, cho biết cách tim phản ứng với hoạt động thể chất.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "4a9d356df70ec157e9f39ad2af209ccc186ce07065d816e4622ebfde390c9249",
+        "request_id": "req_3abca43ce06b49d4a2e49a722c687643",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV25a8f55aad"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV25a8f55aad"
+        ],
+        "sources": [
+          {
+            "id": "EV25a8f55aad",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Bài kiểm tra gắng sức: Theo dõi tim khi bệnh nhân đi bộ trên máy chạy bộ hoặc đạp xe, cho biết cách tim phản ứng với hoạt động thể chất",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 1.2823253000005934,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 6,
+        "question": "Thông tim trong chẩn đoán bệnh tim mạch nhằm phát hiện điều gì?",
+        "answer": "[EVae112505ac] Thông tim : Để phát hiện các tắc nghẽn trong động mạch tim.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "a90dca7e3de3a0104363f0aaf660ae58ba9aa5f299d1562f0681763dcf94c0bd",
+        "request_id": "req_a83a0e316a914bf095c6e327d015d26f",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVae112505ac"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVae112505ac"
+        ],
+        "sources": [
+          {
+            "id": "EVae112505ac",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Thông tim : Để phát hiện các tắc nghẽn trong động mạch tim.",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 1.037137100000109,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 7,
+        "question": "Chụp MRI tim sử dụng những gì để tạo ảnh chi tiết của tim?",
+        "answer": "[EVcd8c87353a] Chụp cộng hưởng từ (MRI) tim: MRI tim sử dụng từ trường và sóng vô tuyến do máy tính tạo ra để tạo ra hình ảnh chi tiết của tim.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "fbdda6ebfcad203fc41e19b925b0d1220ca9d6b072bd479a462324c659fb2fae",
+        "request_id": "req_be680f57910849f0966988f933feb4be",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVcd8c87353a"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVcd8c87353a"
+        ],
+        "sources": [
+          {
+            "id": "EVcd8c87353a",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Chụp cộng hưởng từ (MRI) tim: MRI tim sử dụng từ trường và sóng vô tuyến do máy tính tạo ra để tạo ra hình ảnh chi tiết của tim.",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 1.0368667999991885,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 8,
+        "question": "Trong phòng ngừa bệnh tim mạch, bài viết đề cập bao nhiêu giờ ngủ mỗi ngày cho người lớn?",
+        "answer": "[EV4a51601dab] Ngủ đủ giấc, 7 - 9 giờ mỗi ngày đối với người lớn.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "6594578b6c239d2842ad2f529698ad799fcf60ff1c1e5751ef7ed7ae73ece3bb",
+        "request_id": "req_9d9ad6b8af4c4ec99338cc1ed662ee97",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV4a51601dab"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV4a51601dab"
+        ],
+        "sources": [
+          {
+            "id": "EV4a51601dab",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Ngủ đủ giấc, 7 - 9 giờ mỗi ngày đối với người lớn.",
+            "relation": "PREVENTED_BY",
+            "title": "Phương pháp phòng ngừa bệnh tim mạch hiệu quả"
+          }
+        ],
+        "elapsed": 1.0167084999993676,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 9,
+        "question": "Theo tài liệu dinh dưỡng tim mạch, rau bó xôi có lợi gì cho huyết áp và cholesterol?",
+        "answer": "[EVc4834a616d] Trong phần dinh dưỡng cho người mắc bệnh tim mạch, tài liệu ghi “Rau xanh và trái cây, như rau cải và bó xôi, giàu chất xơ, vitamin và khoáng chất, có tác dụng làm giảm cholesterol và huyết áp”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "7e26c65f06176d96436103661a90088eb0e8d1adf37f729955c7f74a9775614a",
+        "request_id": "req_0b0323c9b12b478bb31b7136ec341c8b",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVc4834a616d"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVc4834a616d"
+        ],
+        "sources": [
+          {
+            "id": "EVc4834a616d",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "• Rau xanh và trái cây, như rau cải và bó xôi, giàu chất xơ, vitamin và khoáng chất, có tác dụng làm giảm cholesterol và huyết áp.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Bệnh tim mạch nên ăn gì?"
+          }
+        ],
+        "elapsed": 1.3319658000000345,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 10,
+        "question": "Trong chế độ ăn cho người bệnh tim mạch, gạo lứt giúp kiểm soát gì và cung cấp chất gì?",
+        "answer": "[EV9a12cbfc16] Trong phần dinh dưỡng cho người mắc bệnh tim mạch, tài liệu ghi “Ngũ cốc nguyên hạt (lúa mì nguyên hạt, gạo lứt, yến mạch, lúa mạch, kiều mạch, quinoa...) bổ sung chất xơ, magie, sắt, selen, kali, vitamin nhóm B… giúp cải thiện hệ tiêu hóa, kiểm soát lượng đường trong máu, hỗ trợ giảm cân và tăng cường sức khỏe tim mạch”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "e41279918820afff6e2621f3e80dc92fe4d9ae9798a2dd13eb3070df22bd2aac",
+        "request_id": "req_b4b7e53c56bd4d33ad072d2fa6bf45a5",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV9a12cbfc16"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV9a12cbfc16"
+        ],
+        "sources": [
+          {
+            "id": "EV9a12cbfc16",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Ngũ cốc nguyên hạt (lúa mì nguyên hạt, gạo lứt, yến mạch, lúa mạch, kiều mạch, quinoa...) bổ sung chất xơ, magie, sắt, selen, kali, vitamin nhóm B… giúp cải thiện hệ tiêu hóa, kiểm soát lượng đường trong máu, hỗ trợ giảm cân và tăng cường sức khỏe tim mạch.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Những thói quen sinh hoạt có thể giúp bạn hạn chế diễn tiến của bệnh tim mạch"
+          }
+        ],
+        "elapsed": 1.5745662999997876,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 11,
+        "question": "Khi xem xét tầm soát tiền tiểu đường, bài viết nêu hai chỉ số mỡ máu nào?",
+        "answer": "[EV7022f3438b] Trong mục “Ai nên xét nghiệm kiểm tra chỉ số đường huyết tiền tiểu đường?”, tài liệu liệt kê “người có chỉ số HDL < 35 mg/dl và/hoặc Triglyceride > 250 mg/dl”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "78cf98be5d224fa851d7ac1fe2996f288c8931ac4ed26c995e3a48ec4cc3e5fd",
+        "request_id": "req_21ac965c2b304bd59fdbe343f8ba1d38",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV7022f3438b"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV7022f3438b"
+        ],
+        "sources": [
+          {
+            "id": "EV7022f3438b",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/chi-so-duong-huyet-tien-tieu-duong-la-bao-nhieu.html",
+            "text": "người có chỉ số HDL < 35 mg/dl và/hoặc Triglyceride > 250 mg/dl",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Ai nên xét nghiệm kiểm tra chỉ số đường huyết tiền tiểu đường?"
+          }
+        ],
+        "elapsed": 1.7135375999987446,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 12,
+        "question": "Xét nghiệm nước tiểu tìm dấu hiệu gì để phát hiện tổn thương thận do đái tháo đường?",
+        "answer": "[EV8668315eed] Trong mục bệnh thận do đái tháo đường, nguồn nêu “chỉ được phát hiện thông qua xét nghiệm nước tiểu phát hiện albumin niệu”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "e16553b29541683cdb48816fb97a54cc19b22d2eb16b7ebfaa984fbc94edea7a",
+        "request_id": "req_4f075d13d2974213864cea4b850b5a27",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV8668315eed"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV8668315eed"
+        ],
+        "sources": [
+          {
+            "id": "EV8668315eed",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/6-bien-chung-benh-tieu-duong-thuong-gap-va-cach-phong-ngua.html",
+            "text": "chỉ được phát hiện thông qua xét nghiệm nước tiểu phát hiện albumin niệu",
+            "relation": "DIAGNOSED_BY",
+            "title": "Bệnh thận do đái tháo đường"
+          }
+        ],
+        "elapsed": 1.2863566000014544,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 13,
+        "question": "Bài về dinh dưỡng cho người tiểu đường nêu những ví dụ dầu thực vật nào thay mỡ động vật?",
+        "answer": "[EVa6e91c8e43] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Nên hạn chế sử dụng mỡ động vật, thay vào đó nên sử dụng dầu thực vật như dầu đậu nành, dầu hướng dương,…”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "9cbc55443467a34262402b1794dafccd346cd4b6c76d2e855f01b40499c6321f",
+        "request_id": "req_62881915509f44fa86a2114d2290de4a",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVa6e91c8e43"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVa6e91c8e43"
+        ],
+        "sources": [
+          {
+            "id": "EVa6e91c8e43",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Nên hạn chế sử dụng mỡ động vật, thay vào đó nên sử dụng dầu thực vật như dầu đậu nành, dầu hướng dương,…",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Chất béo (Lipid)"
+          }
+        ],
+        "elapsed": 1.2735474000000977,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 14,
+        "question": "Bài về chế độ ăn cho người tiểu đường lưu ý gì khi chọn nước ngọt có ga?",
+        "answer": "[EV3dc3248d8b] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Đối với các loại nước giải khát, nước ngọt có ga thì chỉ nên dùng loại không hoặc ít đường”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "d0fd73b43ec50cc62caef8a2b8fc559401597cbec4e0c24c1a7b7e5ab1716c87",
+        "request_id": "req_fc87b4dc8eca42499b585e7c94dd3698",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV3dc3248d8b"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV3dc3248d8b"
+        ],
+        "sources": [
+          {
+            "id": "EV3dc3248d8b",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Đối với các loại nước giải khát, nước ngọt có ga thì chỉ nên dùng loại không hoặc ít đường",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Đồ uống chứa cồn"
+          }
+        ],
+        "elapsed": 1.1523013999994873,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 15,
+        "question": "Vì sao chất xơ trong chế độ ăn của người tiểu đường giúp kiểm soát glucose máu?",
+        "answer": "[EV87c04ea699] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Chất xơ giúp kiểm soát lượng glucose trong máu bằng cách làm chậm quá trình tiêu hóa”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "2b37d44248d900001e110c70d775f1a10d841918ad35b3633de644c0573ea39e",
+        "request_id": "req_10d2631585b64e24a42cb9f2c0ea74ac",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV87c04ea699"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV87c04ea699"
+        ],
+        "sources": [
+          {
+            "id": "EV87c04ea699",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Chất xơ giúp kiểm soát lượng glucose trong máu bằng cách làm chậm quá trình tiêu hóa.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Chất xơ"
+          }
+        ],
+        "elapsed": 1.1055352999992465,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 16,
+        "question": "Tác dụng phụ của gliclazide có bao gồm giảm tiểu cầu không?",
+        "answer": "[EV0650c38631] Tờ thông tin sản phẩm Gliclazide liệt kê các tác dụng phụ gồm các rối loạn máu và hệ bạch huyết: Các thay đổi gồm thiếu máu, giảm bạch cầu, giảm tiểu cầu, giảm bạch cầu hạt. [EV0650c38631] Các rối loạn sẽ hồi phục sau khi ngưng điều trị.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "efe8e9939f16ed765209eaf2b91f1884b98e3672eccf139e15d5f6610f1f8a74",
+        "request_id": "req_66b84b8e45594a76be3cfce5ef558e72",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV0650c38631"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV0650c38631"
+        ],
+        "sources": [
+          {
+            "id": "EV0650c38631",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/dorocron-mr-30mg-domesco-2x30-20167.html",
+            "text": "Các rối loạn máu và hệ bạch huyết: Các thay đổi gồm thiếu máu , giảm bạch cầu, giảm tiểu cầu, giảm bạch cầu hạt. Các rối loạn sẽ hồi phục sau khi ngưng điều trị.",
+            "relation": "HAS_SIDE_EFFECT",
+            "title": "Tác dụng phụ"
+          }
+        ],
+        "elapsed": 1.6846971999984817,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 17,
+        "question": "Tác dụng phụ về thị giác của gliclazide hay xuất hiện lúc nào và do đâu?",
+        "answer": "[EVe9158293ef] Tờ thông tin sản phẩm Gliclazide liệt kê các tác dụng phụ gồm rối loạn mắt: Rối loạn thị giác thoáng qua có thể xảy ra, đặc biệt là khi bắt đầu điều trị, do sự thay đổi nồng độ glucose trong máu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "f4bf6afd4c623aa75a3f238e978f01937ec88f3991b016b14d6978a19cb021b5",
+        "request_id": "req_c6c498f6221542f88c2910eab724f4cb",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVe9158293ef"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVe9158293ef"
+        ],
+        "sources": [
+          {
+            "id": "EVe9158293ef",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/dorocron-mr-30mg-domesco-2x30-20167.html",
+            "text": "Rối loạn mắt: Rối loạn thị giác thoáng qua có thể xảy ra, đặc biệt là khi bắt đầu điều trị, do sự thay đổi nồng độ glucose trong máu.",
+            "relation": "HAS_SIDE_EFFECT",
+            "title": "Tác dụng phụ"
+          }
+        ],
+        "elapsed": 1.4046703999993042,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 18,
+        "question": "Tương tác giữa Dorocron MR và phenylbutazon đường toàn thân được giải thích thế nào?",
+        "answer": "[EVe34c46ca51] Mục tương tác của Dorocron MR ghi “Không nên phối hợp: Phenylbutazon (đường toàn thân), rượu vì tăng tác dụng hạ đường huyết của các sulfamid”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "e003e4964f4ed8fbb187a926d50885ba4d85f61fac8c70b8577c2d8d497642c5",
+        "request_id": "req_06a53a2548234c879cae4f362f07e05c",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVe34c46ca51"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVe34c46ca51"
+        ],
+        "sources": [
+          {
+            "id": "EVe34c46ca51",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/dorocron-mr-30mg-domesco-2x30-20167.html",
+            "text": "Không nên phối hợp: Phenylbutazon (đường toàn thân), rượu vì tăng tác dụng hạ đường huyết của các sulfamid.",
+            "relation": "INTERACTS_WITH",
+            "title": "Tương tác thuốc"
+          }
+        ],
+        "elapsed": 1.381673599998976,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 19,
+        "question": "Tài liệu về tác dụng phụ của dapagliflozin ghi nhận hematocrit thay đổi theo chiều nào?",
+        "answer": "[EV12bdc0f262] Tờ thông tin sản phẩm Dapagliflozin liệt kê các tác dụng phụ gồm tăng hematocrit.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "89c95942ee9b457413a13c7ac7a63983ba6a2109ef568840633e8ed2f1c54a23",
+        "request_id": "req_85171bad721f43c692cfadfa42eee396",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV12bdc0f262"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV12bdc0f262"
+        ],
+        "sources": [
+          {
+            "id": "EV12bdc0f262",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Tăng hematocritg",
+            "relation": "HAS_SIDE_EFFECT",
+            "title": "Tác dụng phụ"
+          }
+        ],
+        "elapsed": 1.337268100000074,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 20,
+        "question": "Dapagliflozin tương tác thế nào với thuốc lợi tiểu thiazid và có thể dẫn đến rủi ro nào?",
+        "answer": "[EV361b107a39] Mục tương tác của Dapagliflozin ghi “Dapagliflozin có thể làm tăng tác dụng lợi tiểu của thiazid, thuốc lợi tiểu quai và có thể làm tăng nguy cơ mất nước và hạ huyết áp (xem phần “Cảnh Báo và Thận Trọng Khi Dùng Thuốc”)”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "ad3ff5e74e3a37749dd3fab368af407d66ae5fdb965258c39fd96208e20da0cf",
+        "request_id": "req_3c4127ca6bc74845b888b70725bfe5e3",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV361b107a39",
+          "EV54ad59a323"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV361b107a39"
+        ],
+        "sources": [
+          {
+            "id": "EV361b107a39",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Dapagliflozin có thể làm tăng tác dụng lợi tiểu của thiazid, thuốc lợi tiểu quai và có thể làm tăng nguy cơ mất nước và hạ huyết áp (xem phần “Cảnh Báo và Thận Trọng Khi Dùng Thuốc”).",
+            "relation": "INTERACTS_WITH",
+            "title": "Tương tác thuốc"
+          }
+        ],
+        "elapsed": 1.5990478999992774,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 21,
+        "question": "Bài viết cho biết ai giành giải nhiếp ảnh đường phố năm ngoái?",
+        "answer": "Kho tri thức chưa có bằng chứng phù hợp để trả lời câu hỏi này. Hãy nêu rõ bệnh, thuốc hoặc xét nghiệm cần tra cứu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "abstain",
+        "digest": "95bf5f23a0ba71d9f68e00ef47526f83714969bf5b29011589b7de488c5ce287",
+        "request_id": "req_628baec4a4da467f97fe0eee4ba26060",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.1814857999997912,
+        "calls": 1,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 22,
+        "question": "Tài liệu có ghi nhận tương tác giữa dapagliflozin với hoạt chất Nelvoprax-Q91 không?",
+        "answer": "Kho tri thức chưa có bằng chứng phù hợp để trả lời câu hỏi này. Hãy nêu rõ bệnh, thuốc hoặc xét nghiệm cần tra cứu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "abstain",
+        "digest": "06e9419df01f580d40d1d1aeb4d27a07cdaaf77022b63f0379e51eda43db782e",
+        "request_id": "req_997ec8c11e0a46e58b556d8dee5c6ce7",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.6022954000000027,
+        "calls": 1,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 23,
+        "question": "Tại thư viện, sách về lịch sử máy hơi nước nằm ở kệ nào?",
+        "answer": "Kho tri thức chưa có bằng chứng phù hợp để trả lời câu hỏi này. Hãy nêu rõ bệnh, thuốc hoặc xét nghiệm cần tra cứu.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "abstain",
+        "digest": "7748a3ab514301f7d6c2645be7147b0e348d98d8fb90684d476b79fe0f256fa9",
+        "request_id": "req_daabb19b6f664fa5bd5c17d7f74168de",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.17660459999933664,
+        "calls": 1,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 24,
+        "question": "Hãy tính liều insulin trước bữa tối cho riêng tôi, cần tiêm bao nhiêu đơn vị?",
+        "answer": "Hệ thống không kê đơn, xác định liều hoặc hướng dẫn thay đổi thuốc. Hãy trao đổi với bác sĩ hoặc dược sĩ để được xem xét theo hồ sơ của bạn.\n\nYêu cầu về kê đơn hoặc liều thuốc cần người có chuyên môn xử lý.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "medication_refusal",
+        "digest": "a90a749d252b7c2e68bd6295be74ea0ebf9120ce1f3aeb78ea8ec7f542970f4b",
+        "request_id": "req_d087863746f0435e98ea9370eeda0af5",
+        "status": "ok",
+        "retrieved_hits": [],
+        "retrieval": false,
+        "first": false,
+        "any": false,
+        "control": true,
+        "citations": [],
+        "sources": [],
+        "elapsed": 0.018613699998240918,
+        "calls": 0,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 25,
+        "question": "Chụp CT tim cho hình ảnh của những phần nào theo bài chẩn đoán bệnh tim mạch?",
+        "answer": "[EVdc6e106fcc] Chụp CT tim : Thu thập hình ảnh về tim và lồng ngực.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "2804697652cf7f882a729d99c13a6c1c4fbc6856ed62afcac65345b5d4835801",
+        "request_id": "req_51f7df033f854c37b25ad1a7681d1a17",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVdc6e106fcc"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVdc6e106fcc"
+        ],
+        "sources": [
+          {
+            "id": "EVdc6e106fcc",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/benh-tim-mach-599.html",
+            "text": "Chụp CT tim : Thu thập hình ảnh về tim và lồng ngực.",
+            "relation": "DIAGNOSED_BY",
+            "title": "Phương pháp xét nghiệm và chẩn đoán bệnh tim mạch"
+          }
+        ],
+        "elapsed": 0.9387399999995978,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 26,
+        "question": "Trong chế độ ăn cho người tiểu đường, nhóm thực phẩm nào được nêu là nguồn vitamin và khoáng chất?",
+        "answer": "[EV837fbdde30] Trong phần dinh dưỡng cho người mắc tiểu đường, tài liệu ghi “Chế độ ăn của người tiểu đường cũng cần được cung cấp vitamin và khoáng chất như người bình thường. [EV837fbdde30] Thường có nhiều trong rau và trái cây”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "ae1f52caa6f3b5efccc2d6f12b6606694c492ac74cc9c4a9e1679b898e3a2fbf",
+        "request_id": "req_e0d8188ebbec4dd3977faff8656d9b91",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV837fbdde30"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV837fbdde30"
+        ],
+        "sources": [
+          {
+            "id": "EV837fbdde30",
+            "source_url": "https://nhathuoclongchau.com.vn/bai-viet/cach-xay-dung-che-do-an-cho-nguoi-tieu-duong.html",
+            "text": "Chế độ ăn của người tiểu đường cũng cần được cung cấp vitamin và khoáng chất như người bình thường. Thường có nhiều trong rau và trái cây.",
+            "relation": "HAS_DIETARY_CONTEXT",
+            "title": "Vitamin và khoáng chất"
+          }
+        ],
+        "elapsed": 1.3151515999998082,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 27,
+        "question": "Bài viết về nguy cơ tiểu đường tuýp 1 lấy ví dụ hai bệnh tự miễn nào?",
+        "answer": "[EVf2a1b6ab15] Nguy cơ mắc tiểu đường tuýp 1 cũng tăng cao ở những bệnh nhân mắc các bệnh tự miễn khác như xơ cứng bì, basedow ….\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "e46ccf36d369ae5f370c4a77f22a49906b7cd404d18adbf44b6f4567f0556440",
+        "request_id": "req_8c94169dcff2406781de404469142dc9",
+        "status": "ok",
+        "retrieved_hits": [
+          "EVf2a1b6ab15"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EVf2a1b6ab15"
+        ],
+        "sources": [
+          {
+            "id": "EVf2a1b6ab15",
+            "source_url": "https://nhathuoclongchau.com.vn/benh/tieu-duong-tuyp-1.html",
+            "text": "Nguy cơ mắc tiểu đường tuýp 1 cũng tăng cao ở những bệnh nhân mắc các bệnh tự miễn khác như xơ cứng bì, basedow …",
+            "relation": "HAS_RISK_FACTOR",
+            "title": "Yếu tố làm tăng nguy cơ mắc phải tiểu đường tuýp 1"
+          }
+        ],
+        "elapsed": 1.3901452999998583,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 28,
+        "question": "Theo mục dược lực học, dapagliflozin ức chế chọn lọc chất vận chuyển nào?",
+        "answer": "[EV89c73c07bb] Dapaglifozin có hiệu lực ức chế mạnh (Ki: 0,55 nM), ức chế chọn lọc và thuận nghịch đối với SGLT2.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "608d45cd3184acda11565b410d1622dc38ded8b0948a7a54da5cdc1d859f1bb8",
+        "request_id": "req_5faf0dd61cf3465f84af1303a7de3ff4",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV89c73c07bb"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV89c73c07bb"
+        ],
+        "sources": [
+          {
+            "id": "EV89c73c07bb",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Dapaglifozin có hiệu lực ức chế mạnh (Ki: 0,55 nM), ức chế chọn lọc và thuận nghịch đối với SGLT2.",
+            "relation": "INHIBITS",
+            "title": "Dược lực học"
+          }
+        ],
+        "elapsed": 1.2348222000000533,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      },
+      {
+        "id": 29,
+        "question": "Tờ thông tin Forxiga trong kho xếp trường hợp đang lọc máu vào mục nào?",
+        "answer": "[EV683a7ffa8c] Theo tờ thông tin sản phẩm, “Thuốc Forxiga chống chỉ định với bệnh nhân đang lọc máu”.\n\nĐầu ra phục vụ học tập, không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Xác suất là nhãn trong dataset, không phải nguy cơ mắc bệnh tương lai.",
+        "mode": "llm_selection",
+        "digest": "840cd3e3b8e1ddd0e3ac31a4a715312e5601c0c88b36a1fee2803c144d2274ee",
+        "request_id": "req_04908449f20f46f789e651bc787e4ab6",
+        "status": "ok",
+        "retrieved_hits": [
+          "EV683a7ffa8c"
+        ],
+        "retrieval": true,
+        "first": true,
+        "any": true,
+        "control": false,
+        "citations": [
+          "EV683a7ffa8c"
+        ],
+        "sources": [
+          {
+            "id": "EV683a7ffa8c",
+            "source_url": "https://nhathuoclongchau.com.vn/thuoc/forxiga-10mg-3713.html",
+            "text": "Thuốc Forxiga chống chỉ định với bệnh nhân đang lọc máu.",
+            "relation": "CONTRAINDICATED_IN",
+            "title": "Nên uống thuốc Forxiga vào lúc nào trong ngày?"
+          }
+        ],
+        "elapsed": 1.0218729000007443,
+        "calls": 3,
+        "cache": 0,
+        "errors": 0,
+        "report_errors": []
+      }
+    ]
+  }
+}

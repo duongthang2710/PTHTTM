@@ -1,80 +1,143 @@
-"""Optional Neo4j projection; isolated Project01 labels, no broad deletion."""
+"""Run the checked-in Cypher scripts against the configured Neo4j database."""
 
+import csv
+import json
 import os
-from neo4j import GraphDatabase
-from ..settings import OUT, read_json
+import re
+import time
+
+from neo4j import GraphDatabase, Query
+
+from .cypher import CYPHER_ROOT, export_cypher, split_statements
 
 
-def publish():
-    graph = read_json(OUT / "knowledge/graph.json")
-    evidence = read_json(OUT / "knowledge/evidence.json")
+def connection():
     password = os.getenv("NEO4J_PASSWORD")
     local_demo = os.getenv("NEO4J_LOCAL_DEMO") == "1"
     if not password and not local_demo:
         raise RuntimeError(
-            "Set NEO4J_PASSWORD, or NEO4J_LOCAL_DEMO=1 for the isolated portable demo"
+            "Set NEO4J_PASSWORD or NEO4J_LOCAL_DEMO=1 for the portable local database"
         )
-    with GraphDatabase.driver(
+    return GraphDatabase.driver(
         os.getenv("NEO4J_URI", "bolt://127.0.0.1:17687"),
         auth=None if local_demo else (os.getenv("NEO4J_USER", "neo4j"), password),
-    ) as driver:
-        driver.verify_connectivity()
-        driver.execute_query(
-            "CREATE CONSTRAINT project01_entity_id IF NOT EXISTS FOR (e:Project01Entity) REQUIRE e.id IS UNIQUE"
-        )
-        driver.execute_query(
-            "CREATE CONSTRAINT project01_evidence_id IF NOT EXISTS FOR (e:Project01Evidence) REQUIRE e.id IS UNIQUE"
-        )
-        for start in range(0, len(graph["nodes"]), 200):
-            driver.execute_query(
-                "UNWIND $rows AS n MERGE (e:Project01Entity {id:n.id}) SET e.name=n.name,e.kind=n.type,e.aliases=n.aliases",
-                rows=graph["nodes"][start : start + 200],
-            )
-        for start in range(0, len(evidence), 100):
-            driver.execute_query(
-                "UNWIND $rows AS n MERGE (e:Project01Evidence {id:n.id}) SET e.text=n.text,e.url=n.source_url,e.relation=n.relation WITH e,n MATCH (h:Project01Entity {id:n.head}),(t:Project01Entity {id:n.tail}) MERGE (h)-[:PROJECT01_HEAD]->(e) MERGE (e)-[:PROJECT01_TAIL]->(t)",
-                rows=evidence[start : start + 100],
-            )
-        driver.execute_query(
-            "CREATE FULLTEXT INDEX project01_evidence_text IF NOT EXISTS FOR (n:Project01Evidence) ON EACH [n.text]"
-        )
-        import joblib
-
-        index = joblib.load(OUT / "knowledge/search_index.joblib")
-        if "dense" in index:
-            for start in range(0, len(evidence), 100):
-                rows = [
-                    dict(id=evidence[i]["id"], vector=index["dense"][i].tolist())
-                    for i in range(start, min(start + 100, len(evidence)))
-                ]
-                driver.execute_query(
-                    "UNWIND $rows AS row MATCH (e:Project01Evidence {id:row.id}) SET e.embedding=row.vector",
-                    rows=rows,
-                )
-            dimension = int(index["dense"].shape[1])
-            driver.execute_query(
-                'CREATE VECTOR INDEX project01_evidence_vector IF NOT EXISTS FOR (n:Project01Evidence) ON n.embedding OPTIONS {indexConfig: {`vector.dimensions`: $dimension, `vector.similarity_function`: "cosine"}}',
-                dimension=dimension,
-            )
-        records, _, _ = driver.execute_query(
-            "MATCH (n:Project01Entity) RETURN count(n) AS entities"
-        )
-    return dict(
-        entities=records[0]["entities"],
-        evidence=len(evidence),
-        note="Idempotent merge; no deletes; unrelated databases untouched",
+        connection_timeout=5,
+        max_transaction_retry_time=5,
     )
 
 
-def search_neighbors(entity_id):
-    with GraphDatabase.driver(
-        os.getenv("NEO4J_URI", "bolt://127.0.0.1:17687"),
-        auth=None
-        if os.getenv("NEO4J_LOCAL_DEMO") == "1"
-        else (os.getenv("NEO4J_USER", "neo4j"), os.getenv("NEO4J_PASSWORD", "")),
-    ) as driver:
+def execute_read(name, parameters, trace=None):
+    path = CYPHER_ROOT / "queries" / (name + ".cypher")
+    statements = split_statements(path.read_text(encoding="utf-8"))
+    if len(statements) != 1:
+        raise ValueError("Read query must contain exactly one statement")
+    started = time.perf_counter()
+    with connection() as driver:
         records, _, _ = driver.execute_query(
-            "MATCH (h:Project01Entity {id:$id})-[:PROJECT01_HEAD]->(e:Project01Evidence)-[:PROJECT01_TAIL]->(t:Project01Entity) RETURN e.id AS id,h.name AS head,e.relation AS relation,t.name AS tail,e.text AS evidence,e.url AS source LIMIT 30",
-            id=entity_id,
+            Query(statements[0], timeout=15),
+            parameters_=parameters,
+            database_=os.getenv("NEO4J_DATABASE", "neo4j"),
+            routing_="r",
         )
-        return [r.data() for r in records]
+    rows = [record.data() for record in records]
+    if trace is not None:
+        trace.append(
+            {
+                "file": str(path.relative_to(CYPHER_ROOT)),
+                "cypher": statements[0],
+                "parameters": parameters,
+                "rows": len(rows),
+                "elapsed_ms": round((time.perf_counter() - started) * 1000, 2),
+            }
+        )
+    return rows
+
+
+def publish():
+    exported = export_cypher()
+    statements = split_statements(
+        (CYPHER_ROOT / "DB_diabet.cypher").read_text(encoding="utf-8")
+    )
+    with connection() as driver:
+        driver.verify_connectivity()
+        with driver.session(database=os.getenv("NEO4J_DATABASE", "neo4j")) as session:
+            # Neo4j DDL must run separately. Cleanup and replacement data commit together.
+            data = []
+            for statement in statements:
+                if statement.startswith("CREATE "):
+                    session.run(Query(statement, timeout=90)).consume()
+                elif not statement.startswith("CALL db.awaitIndexes"):
+                    data.append(statement)
+            session.run("CALL db.awaitIndexes(60)").consume()
+            with session.begin_transaction(timeout=180) as tx:
+                _import_data(tx, data)
+                tx.commit()
+    return dict(
+        **execute_read("verify", {})[0], script=exported, statements=len(statements)
+    )
+
+
+def _import_data(tx, statements):
+    for position, statement in enumerate(statements):
+        load = re.match(
+            r"LOAD CSV WITH HEADERS FROM 'file:///([a-z0-9_]+\.csv)' AS row",
+            statement,
+        )
+        if load:
+            with (CYPHER_ROOT / "data" / load.group(1)).open(
+                encoding="utf-8", newline=""
+            ) as file:
+                rows = list(csv.DictReader(file))
+            parameterized = "UNWIND $rows AS row" + statement[load.end() :]
+            for start in range(0, len(rows), 50):
+                tx.run(
+                    parameterized,
+                    rows=rows[start : start + 50],
+                ).consume()
+        else:
+            try:
+                tx.run(statement).consume()
+            except Exception as exc:
+                raise RuntimeError(
+                    f"Cypher statement {position + 1} failed: {statement[:120]}"
+                ) from exc
+
+
+def search_neighbors(entity_id, relation=None, limit=12, trace=None):
+    return execute_read(
+        "neighbors",
+        {"entity_id": entity_id, "relation": relation, "limit": limit},
+        trace,
+    )
+
+
+def search_candidates(
+    query, entity_ids, embedding=None, relation=None, graph=True, limit=100, trace=None
+):
+    lucene_query = " OR ".join('"' + token + '"' for token in query.split()[:20])
+    rows = (
+        execute_read("fulltext", {"query": lucene_query, "limit": limit}, trace)
+        if lucene_query
+        else []
+    )
+    if embedding is not None:
+        rows += execute_read("vector", {"embedding": embedding, "limit": limit}, trace)
+    paths = (
+        execute_read(
+            "graph_paths",
+            {"entity_ids": entity_ids, "relation": relation, "limit": limit},
+            trace,
+        )
+        if graph and entity_ids
+        else []
+    )
+    return {row["id"] for row in rows + paths}, {
+        row["id"]: row["path"] for row in paths
+    }
+
+
+def fetch_evidence(ids, trace=None):
+    rows = execute_read("evidence_by_ids", {"ids": ids}, trace)
+    for row in rows:
+        row["props"] = json.loads(row.pop("props_json") or "{}")
+    return rows

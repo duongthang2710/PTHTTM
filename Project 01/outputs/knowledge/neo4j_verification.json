@@ -1,6 +1,6 @@
 {
-  "entities": 905,
-  "evidence": 1197,
+  "entities": 776,
+  "evidence": 1105,
   "indexes": [
     {
       "name": "project01_entity_id",
@@ -10,6 +10,11 @@
     {
       "name": "project01_evidence_id",
       "type": "RANGE",
+      "state": "ONLINE"
+    },
+    {
+      "name": "project01_evidence_search_v3",
+      "type": "FULLTEXT",
       "state": "ONLINE"
     },
     {
@@ -25,22 +30,22 @@
   ],
   "sample": [
     {
-      "head": "Hạ đường huyết",
+      "head": "Bệnh tim mạch",
       "relation": "HAS_RISK_FACTOR",
       "tail": "Đái tháo đường",
-      "id": "EVac5323e14c"
-    },
-    {
-      "head": "Đường huyết lúc đói",
-      "relation": "HAS_RISK_FACTOR",
-      "tail": "Đái tháo đường",
-      "id": "EVee69936b3b"
+      "id": "EV505a14c90c"
     },
     {
       "head": "Bệnh tim mạch",
       "relation": "HAS_RISK_FACTOR",
       "tail": "Đái tháo đường",
-      "id": "EV505a14c90c"
+      "id": "EV687eaa0cb4"
+    },
+    {
+      "head": "Đái tháo đường",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Thiếu sản xuất insulin của tuỵ",
+      "id": "EV839dede5d0"
     }
   ]
 }

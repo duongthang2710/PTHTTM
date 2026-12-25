@@ -1,11 +1,11 @@
 """Same tool registry used by collaborating roles and single-agent baseline."""
 
 
-def create_registry(models, knowledge, profile):
+def create_registry(models, knowledge, profile, strategy="selected"):
     return {
         "predict_risk": dict(
             description="Predict diabetes label for the current validated profile. arguments={}",
-            call=lambda: models.predict(profile),
+            call=lambda: models.predict(profile, strategy=strategy),
         ),
         "explain_risk": dict(
             description="SHAP feature contributions for raw XGBoost. arguments={}",
@@ -13,7 +13,7 @@ def create_registry(models, knowledge, profile):
         ),
         "what_if": dict(
             description='Sensitivity test. arguments={"changes":{"bmi":25}}; not causal.',
-            call=lambda changes: models.what_if(profile, changes),
+            call=lambda changes: models.what_if(profile, changes, strategy=strategy),
         ),
         "search_evidence": dict(
             description='Search evidence. arguments={"query":"Vietnamese question","graph":true}',

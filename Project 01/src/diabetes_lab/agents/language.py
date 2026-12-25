@@ -3,6 +3,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.request
 from functools import lru_cache
 from ..settings import MODELS, OUT, folders, save_json, read_json
@@ -48,14 +49,53 @@ def download_models():
     return manifest
 
 
-def status():
-    return {
+def ollama_config():
+    host = (os.getenv("OLLAMA_HOST") or "http://127.0.0.1:11434").strip().rstrip("/")
+    if "://" not in host:
+        host = "http://" + host
+    if host.endswith("/api"):
+        host = host[:-4]
+    model = (os.getenv("OLLAMA_MODEL") or "qwen2.5:3b").strip()
+    return host, model
+
+
+def check_ollama():
+    """Check server and configured model before starting the agent workflow."""
+    host, model = ollama_config()
+    try:
+        with urllib.request.urlopen(host + "/api/tags", timeout=5) as response:
+            result = json.load(response)
+    except (OSError, ValueError) as exc:
+        raise RuntimeError(
+            f"Không kết nối được Ollama tại {host}. Hãy cài/mở Ollama "
+            "(hoặc chạy 'ollama serve'), rồi kiểm tra OLLAMA_HOST trong .env."
+        ) from exc
+    names = {m.get("name") or m.get("model") for m in result.get("models", [])}
+    if model not in names and model + ":latest" not in names:
+        available = ", ".join(sorted(n for n in names if n)) or "chưa có model nào"
+        raise RuntimeError(
+            f"Ollama đang chạy nhưng chưa có model '{model}'. "
+            f"Chạy 'ollama pull {model}' hoặc sửa OLLAMA_MODEL trong .env "
+            f"theo 'ollama list'. Model hiện có: {available}."
+        )
+    return dict(ready=True, host=host, model=model)
+
+
+def status(backend=None):
+    result = {
         "language_downloaded": (MODELS / "language/config.json").exists(),
         "embedding_downloaded": (MODELS / "embedding/config.json").exists(),
         "trained": (OUT / "ml/registry.json").exists(),
         "graph_built": (OUT / "knowledge/graph.json").exists(),
         "note": "Use backend=offline only for deterministic regression tests; live uses transformers or Ollama",
     }
+    if backend == "ollama":
+        try:
+            result["ollama"] = check_ollama()
+        except RuntimeError as exc:
+            host, model = ollama_config()
+            result["ollama"] = dict(ready=False, host=host, model=model, error=str(exc))
+    return result
 
 
 @lru_cache(maxsize=1)
@@ -76,6 +116,8 @@ def local_model():
 class LanguageClient:
     def __init__(self, backend=None, cache=True):
         self.backend = backend or os.getenv("LLM_BACKEND", "transformers")
+        if self.backend not in {"transformers", "ollama", "offline"}:
+            raise ValueError("Backend không hợp lệ")
         self.cache = cache
         self.usage = dict(
             calls=0,
@@ -87,20 +129,24 @@ class LanguageClient:
         )
         self.events = []
 
-    def complete(self, system, user, max_tokens=180, on_text=None):
+    def complete(
+        self, system, user, max_tokens=180, on_text=None, *, response_format=None
+    ):
         if self.backend == "offline":
             raise RuntimeError("Offline mode does not generate LLM responses")
+        cache_input = [
+            self.backend,
+            ollama_config()
+            if self.backend == "ollama"
+            else os.getenv("HF_LLM_MODEL", DEFAULT_LLM),
+            system,
+            user,
+            max_tokens,
+        ]
+        if response_format is not None:
+            cache_input.append(response_format)
         key = hashlib.sha256(
-            json.dumps(
-                [
-                    self.backend,
-                    os.getenv("HF_LLM_MODEL", DEFAULT_LLM),
-                    system,
-                    user,
-                    max_tokens,
-                ],
-                ensure_ascii=False,
-            ).encode()
+            json.dumps(cache_input, ensure_ascii=False).encode()
         ).hexdigest()
         path = OUT / f"llm_cache/{key}.json"
         if self.cache and path.exists():
@@ -171,26 +217,39 @@ class LanguageClient:
                 output = tokenizer.decode(ids[0, length:], skip_special_tokens=True)
                 counts = (length, ids.shape[1] - length)
             else:
-                payload = json.dumps(
-                    dict(
-                        model=os.getenv("OLLAMA_MODEL", "qwen2.5:7b"),
-                        stream=False,
-                        messages=[
-                            dict(role="system", content=system),
-                            dict(role="user", content=user),
-                        ],
-                        options=dict(
-                            temperature=0, num_predict=max_tokens, num_ctx=4096
-                        ),
-                    )
-                ).encode()
+                host, model_name = ollama_config()
+                body = dict(
+                    model=model_name,
+                    stream=False,
+                    messages=[
+                        dict(role="system", content=system),
+                        dict(role="user", content=user),
+                    ],
+                    options=dict(temperature=0, num_predict=max_tokens, num_ctx=4096),
+                )
+                if response_format is not None:
+                    body["format"] = response_format
+                payload = json.dumps(body).encode()
                 req = urllib.request.Request(
-                    os.getenv("OLLAMA_HOST", "http://127.0.0.1:11434") + "/api/chat",
+                    host + "/api/chat",
                     data=payload,
                     headers={"Content-Type": "application/json"},
                 )
-                with urllib.request.urlopen(req, timeout=120) as response:
-                    result = json.load(response)
+                try:
+                    with urllib.request.urlopen(
+                        req, timeout=float(os.getenv("OLLAMA_TIMEOUT", "300"))
+                    ) as response:
+                        result = json.load(response)
+                except urllib.error.HTTPError as exc:
+                    detail = exc.read().decode("utf-8", errors="replace")[:1000]
+                    raise RuntimeError(
+                        f"Ollama HTTP {exc.code} (model {model_name}): {detail}"
+                    ) from exc
+                except OSError as exc:
+                    raise RuntimeError(
+                        f"Ollama không phản hồi tại {host} (model {model_name}). "
+                        "Kiểm tra dịch vụ, model và OLLAMA_TIMEOUT trong .env."
+                    ) from exc
                 output = result["message"]["content"]
                 counts = (
                     result.get("prompt_eval_count", 0),
@@ -218,16 +277,40 @@ class LanguageClient:
             self.usage["seconds"] += time.perf_counter() - start
 
     def structured(self, system, payload, schema=None, max_tokens=160):
-        text = self.complete(
-            system + " Return only a JSON object, no markdown.",
-            json.dumps(payload, ensure_ascii=False, default=str),
-            max_tokens,
-        )
-        match = re.search(r"\{.*\}", text, re.S)
-        value = json.loads(match.group() if match else text)
-        if not isinstance(value, dict):
-            raise ValueError("Expected JSON object")
-        return schema.model_validate(value).model_dump() if schema else value
+        prompt = system + " Return only a JSON object, no markdown."
+        response_format = schema.model_json_schema() if schema else "json"
+        if schema:
+            prompt += " Follow this JSON schema exactly: " + json.dumps(response_format)
+        for attempt in range(2):
+            text = self.complete(
+                prompt,
+                json.dumps(payload, ensure_ascii=False, default=str),
+                max_tokens,
+                response_format=response_format if self.backend == "ollama" else None,
+            )
+            try:
+                match = re.search(r"\{.*\}", text, re.S)
+                value = json.loads(match.group() if match else text)
+                if not isinstance(value, dict):
+                    raise ValueError("Expected JSON object")
+                return schema.model_validate(value).model_dump() if schema else value
+            except ValueError as exc:
+                if attempt:
+                    raise
+                if isinstance(exc, json.JSONDecodeError) and not text.rstrip().endswith(
+                    "}"
+                ):
+                    # A truncated verdict needs enough room to close the JSON on retry.
+                    # Do not accept a partial decision or retry without validation.
+                    max_tokens = max(max_tokens, min(2 * max_tokens, 320))
+                    prompt += (
+                        " Keep reason to one short sentence. Finish the JSON object."
+                    )
+                prompt += (
+                    " Your previous response failed validation. Return a corrected JSON object. "
+                    "Use exactly one allowed enum value; never combine alternatives. "
+                    + str(exc)[:400]
+                )
 
     def tools(self, system, payload, registry, max_steps=3):
         """JSON tool protocol works with both local Transformers and Ollama.

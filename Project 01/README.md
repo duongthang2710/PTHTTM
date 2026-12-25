@@ -7,6 +7,8 @@ Hệ thống kết hợp phân loại dữ liệu tiểu đường, Knowledge Gr
 
 ## Mở gì trước?
 
+Kiến trúc MAS đã được cập nhật theo PDF của thầy ngày 13/11/2026. Xem bảng đối chiếu yêu cầu, cấu trúc Cypher, hợp đồng agent và lệnh kiểm tra. [Đối chiếu kiến trúc MAS](<D:/Code/PTHTTM/Project 01/reports/DOI_CHIEU_YEU_CAU_KIEN_TRUC.md>)
+
 | Mục đích | File/thư mục |
 |---|---|
 | Chạy ứng dụng | `run.py serve` → http://127.0.0.1:8051 |
@@ -52,6 +54,15 @@ Project 01/
 
 ## Chạy trên máy hiện tại
 
+Khởi động cả web và Neo4j portable trong nền bằng một lệnh:
+
+```powershell
+cd 'D:\Code\PTHTTM\Project 01'
+.\start_project.ps1
+```
+
+Ứng dụng ở http://127.0.0.1:8051, Neo4j Browser ở http://127.0.0.1:17474. Nhật ký nằm trong `outputs/runtime/`. Máy đã cài Ollama; `.env` chọn backend Ollama và model `qwen2.5:3b`, không cần API key bên ngoài. Bản 7B cũng được giữ lại nhưng lượt sinh thử đầu tiên chậm hơn do phải chia CPU/GPU. Lệnh khởi động cũng mở Ollama nếu dịch vụ chưa chạy. Neo4j demo dùng loopback tại cổng Bolt 17687 và `GRAPH_STORE=neo4j`.
+
 Đã có môi trường `.venv`, dữ liệu, mô hình ML/DL, LLM local và chỉ mục embedding:
 
 ```powershell
@@ -59,7 +70,7 @@ cd 'D:\Code\PTHTTM\Project 01'
 .\.venv\Scripts\python.exe run.py serve
 ```
 
-Mở http://127.0.0.1:8051. Chọn **LLM local · Qwen** để dùng LLM thật. Chọn **Offline · kiểm tra luồng** để kiểm tra kỹ thuật không sinh LLM. **Ollama** cần dịch vụ riêng và model được cấu hình. Giao diện mặc định sáng, có layout điện thoại, cập nhật sau từng agent, bốn tab phản hồi/SHAP/đồ thị/bằng chứng. Hồ sơ được nhớ trong phiên trên máy, có nút xóa.
+Mở http://127.0.0.1:8051. **Ollama · theo cấu hình** dùng model `qwen2.5:3b`; **LLM local · Qwen** dùng model Hugging Face 0.5B trong project. Chọn **Offline · kiểm tra luồng** để kiểm tra kỹ thuật không sinh LLM. Giao diện mặc định sáng, có layout điện thoại, cập nhật sau từng agent, bốn tab phản hồi/SHAP/đồ thị/bằng chứng. Hồ sơ được nhớ trong phiên trên máy, có nút xóa.
 
 ```powershell
 .\.venv\Scripts\python.exe run.py demo --backend transformers --question 'Triệu chứng tiểu đường tuýp 2 là gì?'
@@ -68,6 +79,34 @@ Mở http://127.0.0.1:8051. Chọn **LLM local · Qwen** để dùng LLM thật.
 ```
 
 Lượt đầu cần nạp model nên chậm hơn. Qwen 0.5B chạy CPU có thể trả JSON sai hoặc thiếu trích dẫn; các fallback được ghi rõ trong trace/usage, không giấu hoặc coi là thành công của LLM.
+
+### Truy xuất bằng chứng và kiểm thử
+
+Khi chọn Ollama, hệ thống lọc theo thực thể và loại quan hệ, sau đó mô hình chọn và sắp xếp các ý từ nguồn. Máy chủ gắn mã EV và gửi kết quả qua Critic trước khi hiển thị. Giao diện cho biết khi nào hệ thống dùng đoạn trích dự phòng hoặc chưa có đủ bằng chứng.
+
+Xem [so sánh trước và sau cùng kết quả đánh giá 50 quan hệ](reports/DANH_GIA_RAG_VA_50_QUAN_HE_KG.md). Tệp [nhận xét của AI](reports/kg_precision_review_ai.csv) được lưu riêng để không trộn với nhãn do người chấm xác nhận.
+
+### Hồ sơ khi hội thoại
+
+Trên web, các trường đang hiển thị là hồ sơ dùng cho lượt kế tiếp. Khi thiếu dữ liệu, nhập thêm vào ô trống hoặc trả lời bằng câu ngắn như `BMI 25`. Xóa hai xét nghiệm để quay về Screening. Chọn **Hồ sơ mới** trước khi đổi người để xóa hồ sơ trong phiên và kết quả đang hiển thị. Nhật ký kiểm thử theo mã yêu cầu vẫn được giữ lại.
+
+Với `POST /api/chat`, trường `profile_mode` có ba giá trị.
+
+| Giá trị | Cách xử lý |
+|---|---|
+| `replace` | Dùng biểu mẫu hiện tại và thông tin trong câu hỏi. Web dùng chế độ này. |
+| `merge` | Bổ sung hồ sơ đang nhớ. Gửi `null` để xóa một trường. |
+| `auto` | Mặc định của API. Biểu mẫu mới thay hồ sơ cũ. Biểu mẫu chỉ bổ sung các trường đang thiếu hoặc câu trả lời ngắn sẽ dùng tiếp hồ sơ đang nhớ. |
+
+### Dùng Ollama
+
+Chọn Ollama trên giao diện chỉ chuyển backend; không tự cài dịch vụ hoặc tải model. Xem [hướng dẫn cấu hình và xử lý lỗi Ollama](<D:/Code/PTHTTM/Project 01/reports/HUONG_DAN_OLLAMA.md>). Tạo `.env` từ `.env.example` nếu chưa có, cài/mở Ollama, chạy `ollama pull qwen2.5:3b`, rồi kiểm tra:
+
+```powershell
+.\.venv\Scripts\python.exe run.py doctor --backend ollama
+```
+
+Chỉ khi trường `ollama.ready` là `true` mới chạy ứng dụng và chọn Ollama. Sau khi sửa `.env`, dừng và mở lại ứng dụng để nạp cấu hình. Model Ollama tách riêng với model Hugging Face trong `models/language/`; có model local Qwen chưa đồng nghĩa đã có model Ollama.
 
 ## Tái tạo từ đầu trên máy khác
 
@@ -123,11 +162,11 @@ $env:NEO4J_URI='bolt://127.0.0.1:17687'
 .\.venv\Scripts\python.exe run.py neo4j
 ```
 
-Browser http://127.0.0.1:17474. Bản portable demo **chỉ bind loopback**, tắt auth và chứa dữ liệu minh họa công khai. Không mở port này ra mạng. Với DB riêng có auth, dùng `NEO4J_URI/USER/PASSWORD`, bỏ `NEO4J_LOCAL_DEMO`. Projection có nhãn/constraint/index riêng, fulltext và vector index. Công cụ `graph_neighbors` có thể đọc Neo4j khi đặt `GRAPH_STORE=neo4j`; graph cục bộ vẫn phục vụ việc xếp hạng đường đi và demo không cần server.
+Neo4j Browser ở http://127.0.0.1:17474. Bản portable dùng loopback và xác thực demo trong `.env`. `GRAPH_STORE=neo4j` đưa truy xuất qua các tệp Cypher trong `neo4j/queries/`. Script `neo4j/DB_diabet.cypher` khởi tạo constraint, index, thực thể, evidence và quan hệ có tên từ các CSV kèm theo. Cách chạy trực tiếp bằng cypher-shell và lệnh import Python nằm trong tài liệu đối chiếu kiến trúc.
 
 ## Agent và kiểm duyệt
 
-LangGraph điều phối các vai trò: Supervisor phân loại ý định; Intake lấy dữ liệu từ hội thoại/form/bộ nhớ; Risk gọi công cụ dự đoán/SHAP/what-if; Knowledge gọi công cụ truy xuất; Advisor viết bản nháp; Critic kiểm tra số, trích dẫn, liều thuốc và chẩn đoán cá nhân, kết hợp đánh giá LLM. Vòng Risk → Intake xin xét nghiệm, Knowledge tự truy xuất lại và Critic → Advisor đều có giới hạn. Sau hai bản nháp không đạt thì dùng evidence trích xuất, có trace rõ.
+Workflow hiện tại đi qua Patient Data Agent, DL Prediction Agent dùng MLP đã có, Rule-Based Agent, KG/RAG Agent, Coordinator, Explanation Agent và Monitoring Agent. Dữ liệu không hợp lệ được trả về cùng mã yêu cầu và lỗi validation. Báo cáo cuối chứa dự đoán, quy tắc, nguồn, giới hạn và trạng thái của các agent. Nhật ký audit được lưu trong SQLite theo request_id. Các bước Supervisor và Critic hỗ trợ định tuyến và kiểm duyệt trong luồng này.
 
 LLM adapter có hai backend thật: Transformers local và Ollama. Tool protocol JSON có whitelist, trả lỗi công cụ về model, không eval mã hoặc chạy Cypher do model sinh. Cache và usage ghi riêng số call/token/error/cache-hit; đây không phải mô phỏng gọi tool.
 

@@ -1,13 +1,42 @@
 const form = document.querySelector('#case-form'),
     $ = s => document.querySelector(s);
 let latest = {};
-form.addEventListener('submit', () => {
+$('#download-report').onclick = () => {
+    if (!latest.report) return;
+    const url = URL.createObjectURL(new Blob([JSON.stringify(latest.report, null, 2)], {type: 'application/json'}));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `${latest.request_id}.json`;
+    link.click();
+    URL.revokeObjectURL(url);
+};
+function resetResults() {
+    latest = {};
+    knowledgeMap.reset();
+    $('#download-report').disabled = true;
+    $('#empty').hidden = false;
+    $('#timeline-box').hidden = true;
+    for (const id of ['answer','warnings','timeline','cost','error','kg','node-info','thresholds',
+        'sources','raw','request-id','report-status','rule-flags','dl-metadata','cypher-queries','report-json']) {
+        $('#' + id).replaceChildren();
+    }
     $('#prediction').textContent = 'Chưa có dự đoán cho yêu cầu này.';
     $('#whatif').textContent = 'Chỉ hiển thị khi hồ sơ hiện tại có BMI trên 25.';
     $('#shap').replaceChildren();
-}, {
-    capture: true
-});
+    $('[data-tab="response"]').click();
+}
+
+function setBusy(busy) {
+    for (const control of [...form.elements, $('#clear'), $('#example')]) control.disabled = busy;
+}
+
+function showProfile(profile) {
+    // The server normalizes glucose to mg/dL. Never resubmit it as mmol/L.
+    const fallback = {glucose_unit: 'mg/dL', glucose_context: 'unknown'};
+    for (const field of form.querySelectorAll('.form-grid [name]')) {
+        field.value = profile[field.name] ?? fallback[field.name] ?? '';
+    }
+}
 
 function el(tag, text, cls) {
     const n = document.createElement(tag);
@@ -18,8 +47,11 @@ function el(tag, text, cls) {
 for (const button of document.querySelectorAll('[data-tab]')) button.onclick = () => {
     for (const b of document.querySelectorAll('[data-tab]')) b.classList.toggle('active', b === button);
     for (const p of document.querySelectorAll('.panel')) p.hidden = p.id !== button.dataset.tab;
+    if (button.dataset.tab === "graph") knowledgeMap.show();
 };
 $('#example').onclick = () => {
+    resetResults();
+    $('#status').textContent = 'Đã điền hồ sơ mẫu';
     const values = {
         gender: 'Female',
         age: 52,
@@ -36,82 +68,50 @@ $('#example').onclick = () => {
     form.elements.question.value = 'Đánh giá nguy cơ và giải thích HbA1c của tôi';
 };
 $('#clear').onclick = async () => {
-    await fetch('/api/clear', {
-        method: 'POST'
-    });
-    form.reset();
-    $('#status').textContent = 'Đã xóa hồ sơ phiên';
+    setBusy(true);
+    try {
+        const res = await fetch('/api/clear', {method: 'POST'});
+        if (!res.ok) throw new Error('Không xóa được hồ sơ. Vui lòng thử lại.');
+        const backend = form.elements.backend.value;
+        form.reset();
+        form.elements.backend.value = backend;
+        form.elements.question.value = '';
+        resetResults();
+        $('#status').textContent = 'Đã xóa hồ sơ phiên';
+    } catch (e) {
+        $('#error').textContent = e.message;
+    } finally {
+        setBusy(false);
+    }
 };
-
-function drawGraph(graph) {
-    const svg = $('#kg');
-    svg.replaceChildren();
-    if (!graph?.nodes?.length) return;
-    const ns = 'http://www.w3.org/2000/svg',
-        nodes = graph.nodes.slice(0, 24),
-        coords = new Map();
-    nodes.forEach((n, i) => {
-        const a = 2 * Math.PI * i / nodes.length;
-        coords.set(n.id, [400 + 285 * Math.cos(a), 245 + 190 * Math.sin(a)]);
-    });
-    const drawn = new Set();
-    for (const e of graph.edges) {
-        if (!coords.has(e.source) || !coords.has(e.target)) continue;
-        const key = `${e.source}|${e.label}|${e.target}`;
-        if (drawn.has(key)) continue;
-        drawn.add(key);
-        const a = coords.get(e.source),
-            b = coords.get(e.target),
-            line = document.createElementNS(ns, 'line');
-        ['x1', 'y1', 'x2', 'y2'].forEach((k, i) => line.setAttribute(k, [...a, ...b][i]));
-        const title = document.createElementNS(ns, 'title');
-        title.textContent = e.label;
-        line.append(title);
-        svg.append(line);
-        const label = document.createElementNS(ns, 'text');
-        label.setAttribute('x', (a[0] + b[0]) / 2);
-        label.setAttribute('y', (a[1] + b[1]) / 2 - 6);
-        label.setAttribute('text-anchor', 'middle');
-        label.textContent = e.label;
-        svg.append(label);
-    }
-    const colors = {
-        Disease: '#0d706b',
-        Symptom: '#2e668e',
-        Test: '#9b652b',
-        Drug: '#864e8e',
-        Lifestyle: '#68833f',
-        RiskFactor: '#aa553b'
-    };
-    for (const n of nodes) {
-        const [x, y] = coords.get(n.id), circle = document.createElementNS(ns, 'circle');
-        circle.setAttribute('cx', x);
-        circle.setAttribute('cy', y);
-        circle.setAttribute('r', 13);
-        circle.setAttribute('fill', colors[n.type] || '#637783');
-        circle.setAttribute('tabindex', '0');
-        circle.setAttribute('role', 'button');
-        circle.setAttribute('aria-label', n.name);
-        const choose = () => $('#node-info').textContent = `${n.name} · ${n.type} · ${n.id}`;
-        circle.onclick = choose;
-        circle.onkeydown = e => {
-            if (e.key === 'Enter') choose();
-        };
-        const text = document.createElementNS(ns, 'text');
-        text.setAttribute('x', x);
-        text.setAttribute('y', y + 27);
-        text.setAttribute('text-anchor', 'middle');
-        text.textContent = n.name.length > 24 ? n.name.slice(0, 23) + '…' : n.name;
-        svg.append(circle, text);
-    }
-}
 
 function render(s) {
     latest = s;
     $('#empty').hidden = true;
     $('#timeline-box').hidden = false;
-    $('#status').textContent = s.answer ? 'Hoàn tất' : (s.trace?.at(-1)?.agent || 'Đang tải mô hình');
-    $('#answer').textContent = s.answer || s.draft_preview || s.draft || 'Các agent đang phân tích…';
+    $('#status').textContent = s.status === 'error' ? 'Cần kiểm tra dữ liệu' : s.answer ? (s.status === 'degraded' ? 'Hoàn tất, có thành phần cần kiểm tra' : 'Hoàn tất') : (s.trace?.at(-1)?.agent || 'Đang tải mô hình');
+    $('#request-id').textContent = s.request_id || '';
+    $('#report-status').textContent = s.report ? `Trạng thái ${s.report.status} · Audit ${s.audit?.recorded ? 'đã lưu' : 'chưa lưu'}` : '';
+    $('#rule-flags').replaceChildren(...(s.rule_results?.flags || []).map(flag => {
+        const references = (flag.evidence || []).map(source => `[${source.id}]`).join(' ');
+        return el('p', `${flag.rule_id} · ${flag.message} ${references}`, 'warning');
+    }));
+    $('#download-report').disabled = !s.report;
+    $('#dl-metadata').textContent = JSON.stringify(s.prediction?.model_metadata || {}, null, 2);
+    $('#cypher-queries').textContent = JSON.stringify((s.retrieval?.cypher_queries || []).map(query => ({...query, parameters: {...query.parameters, ...(query.parameters.embedding ? {embedding: `[${query.parameters.embedding.length} chiều]`} : {})}})), null, 2);
+    $('#report-json').textContent = s.report ? JSON.stringify(s.report, null, 2) : '';
+    $('#answer').textContent = s.answer || 'Các agent đang phân tích…';
+    if (s.answer && s.answer_mode) {
+        const method = {
+            source_summary: 'Tóm tắt từ nguồn',
+            llm_selection: 'Ollama chọn bằng chứng · Hệ thống gắn mã nguồn',
+            llm_text: 'Giải thích do mô hình soạn',
+            abstain: 'Chưa đủ bằng chứng',
+            medication_refusal: 'Giới hạn tư vấn thuốc',
+            extractive_fallback: 'Trích nguồn dự phòng sau kiểm duyệt'
+        }[s.answer_mode];
+        if (method) $('#answer').prepend(el('p', method, 'small'));
+    }
     $('#timeline').replaceChildren(...(s.trace || []).map(t => el('li', `${t.agent} → ${t.action}`)));
     $('#cost').textContent = `${(s.elapsed_seconds||0).toFixed(1)} giây · ${s.usage?.calls||0} lượt LLM · ${s.usage?.cache_hits||0} cache · ${s.usage?.output_tokens||0} token sinh · ${s.backend}`;
     $('#warnings').replaceChildren(...(s.warnings || []).map(w => el('p', w, 'warning')));
@@ -145,7 +145,7 @@ function render(s) {
         return box;
     }));
     $('#raw').textContent = JSON.stringify(s, null, 2);
-    drawGraph(s.subgraph);
+    knowledgeMap.update(s.subgraph);
     const table = el('table', ''),
         header = el('tr', ''),
         seen = new Set();
@@ -165,12 +165,12 @@ function render(s) {
 }
 form.onsubmit = async event => {
     event.preventDefault();
-    $('#send').disabled = true;
-    $('#error').textContent = '';
+    resetResults();
     $('#status').textContent = 'Đang khởi tạo';
     try {
         const fields = new FormData(form),
             profile = {};
+        setBusy(true);
         for (const [k, v] of fields)
             if (!['question', 'backend', 'glucose_unit', 'glucose_context'].includes(k) && v !== '') profile[k] = v;
         if (profile.blood_glucose_level) {
@@ -185,6 +185,7 @@ form.onsubmit = async event => {
             body: JSON.stringify({
                 question: fields.get('question'),
                 profile,
+                profile_mode: 'replace',
                 backend: fields.get('backend')
             })
         });
@@ -211,13 +212,22 @@ form.onsubmit = async event => {
                 const msg = JSON.parse(line);
                 if (msg.event === 'error') throw new Error(msg.message);
                 if (msg.event === 'state') render(msg.data);
+                if (msg.event === 'done' && latest.intent !== 'ask' &&
+                    (latest.status !== 'error' || latest.missing?.length)) {
+                    showProfile(latest.profile);
+                    // A submitted sentence may contain old measurements as well.
+                    form.elements.question.value = '';
+                    if (latest.missing?.length) {
+                        $('#status').textContent = 'Chờ bổ sung hồ sơ';
+                    }
+                }
             }
         }
     } catch (e) {
         $('#error').textContent = e.message;
         $('#status').textContent = 'Cần kiểm tra';
     } finally {
-        $('#send').disabled = false;
+        setBusy(false);
     }
 };
 fetch('/api/metrics').then(r => r.json()).then(d => {

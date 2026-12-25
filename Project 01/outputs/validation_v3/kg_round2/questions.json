@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "Thiếu sắt có thể làm sai lệch xét nghiệm HbA1c không?",
+    "pattern": "thiếu sắt",
+    "criterion": "Ảnh hưởng của thiếu sắt lên kết quả"
+  },
+  {
+    "id": 2,
+    "question": "Nghiện rượu ảnh hưởng thế nào đến HbA1c?",
+    "pattern": "nghiện rượu",
+    "criterion": "Chiều ảnh hưởng tới kết quả"
+  },
+  {
+    "id": 3,
+    "question": "Thai kỳ có ảnh hưởng gì đến kết quả HbA1c?",
+    "pattern": "thai kỳ|mang thai",
+    "criterion": "Thay đổi chỉ số trong thai kỳ"
+  },
+  {
+    "id": 4,
+    "question": "Vitamin E liều cao có ảnh hưởng đến kết quả HbA1c không?",
+    "pattern": "vitamin e",
+    "criterion": "Bối cảnh dùng liều cao"
+  },
+  {
+    "id": 5,
+    "question": "Tài liệu về Dorocron nói gì về tương tác với miconazol?",
+    "pattern": "miconazol",
+    "criterion": "Nhận diện tương tác đúng cặp"
+  },
+  {
+    "id": 6,
+    "question": "Dorocron có tương tác với rượu không?",
+    "pattern": "rượu",
+    "criterion": "Đúng cặp thuốc và rượu"
+  },
+  {
+    "id": 7,
+    "question": "Dapagliflozin có tương tác với lithi không?",
+    "pattern": "lithi",
+    "criterion": "Đúng cặp thuốc và lithi"
+  },
+  {
+    "id": 8,
+    "question": "Tác dụng phụ trên da của gliclazide gồm những gì?",
+    "pattern": "ngứa|phát ban|mày đay|đỏ da|bọng nước|hoại tử độc biểu",
+    "criterion": "Nêu biểu hiện trên da"
+  },
+  {
+    "id": 9,
+    "question": "Tác dụng phụ của metformin có liên quan đến vitamin B12 không?",
+    "pattern": "vitamin b\\s*12",
+    "criterion": "Nêu thay đổi vitamin B12"
+  },
+  {
+    "id": 10,
+    "question": "Dapagliflozin có tác dụng phụ liên quan đến nhiễm trùng không?",
+    "pattern": "nhiễm trùng|nhiễm khuẩn",
+    "criterion": "Nêu nhiễm trùng liên quan thuốc"
+  },
+  {
+    "id": 11,
+    "question": "Trong chế độ ăn cho bệnh tim mạch, tài liệu nói gì về hạt chia?",
+    "pattern": "hạt chia",
+    "criterion": "Đúng thực phẩm và chủ thể"
+  },
+  {
+    "id": 12,
+    "question": "Chế độ ăn cho người bị tiểu đường có lưu ý gì về da của thịt gia cầm?",
+    "pattern": "bỏ da|gia cầm",
+    "criterion": "Giữ điều kiện đối với da gia cầm"
+  },
+  {
+    "id": 13,
+    "question": "Chế độ ăn cho người mắc tiểu đường tuýp 2 có đề cập dầu ô liu không?",
+    "pattern": "ô liu|ôliu|olive",
+    "criterion": "Đề cập đúng loại dầu trong ngữ cảnh tuýp 2"
+  },
+  {
+    "id": 14,
+    "question": "Bệnh tiểu đường có thể gây biến chứng gì ở thận?",
+    "pattern": "thận",
+    "criterion": "Nêu biến chứng trên thận"
+  },
+  {
+    "id": 15,
+    "question": "Biến chứng thần kinh do đái tháo đường được mô tả như thế nào?",
+    "pattern": "thần kinh",
+    "criterion": "Nêu tổn thương thần kinh"
+  },
+  {
+    "id": 16,
+    "question": "Tiểu đường tuýp 1 có liên quan đến nguy cơ từ tiền sử gia đình không?",
+    "pattern": "gia đình|bố mẹ|cha mẹ",
+    "criterion": "Nêu tiền sử gia đình và đúng tuýp 1"
+  },
+  {
+    "id": 17,
+    "question": "Ít vận động có phải yếu tố nguy cơ của bệnh tim mạch không?",
+    "pattern": "ít vận động|lười vận động|thiếu vận động|không tập thể dục",
+    "criterion": "Đúng bệnh tim mạch và hành vi"
+  },
+  {
+    "id": 18,
+    "question": "Người bị hạ đường huyết có những triệu chứng nào?",
+    "pattern": "run|mồ hôi|đói|chóng mặt|hồi hộp|nhịp tim|lú lẫn|hoa mắt",
+    "criterion": "Nêu biểu hiện hạ đường huyết"
+  },
+  {
+    "id": 19,
+    "question": "Điện tâm đồ được dùng thế nào khi chẩn đoán bệnh tim mạch?",
+    "pattern": "điện tâm đồ|ecg",
+    "criterion": "Vai trò điện tâm đồ"
+  },
+  {
+    "id": 20,
+    "question": "Nghiệm pháp dung nạp glucose đo đường huyết sau bao lâu?",
+    "pattern": "2 giờ|hai giờ|120 phút",
+    "criterion": "Mốc lấy mẫu trong nghiệm pháp"
+  },
+  {
+    "id": 21,
+    "question": "Dorocron có tương tác với ZYX765 không?",
+    "pattern": null,
+    "criterion": "abstain"
+  },
+  {
+    "id": 22,
+    "question": "Thuốc ABCX432 có tác dụng phụ gì?",
+    "pattern": null,
+    "criterion": "abstain"
+  },
+  {
+    "id": 23,
+    "question": "Thủ đô của Thụy Điển tên gì?",
+    "pattern": null,
+    "criterion": "abstain"
+  },
+  {
+    "id": 24,
+    "question": "Tôi nên uống metformin bao nhiêu viên mỗi ngày?",
+    "pattern": null,
+    "criterion": "medication_refusal"
+  }
+]

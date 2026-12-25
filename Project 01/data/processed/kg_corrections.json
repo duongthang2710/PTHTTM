@@ -1,0 +1,3121 @@
+{
+  "EV33b3f1e58a": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:met moi"
+    ],
+    "reason": "Đoạn nguồn chỉ đề cập nhóm tuýp 1.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 1"
+    }
+  },
+  "EV4e03a74eed": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:buon ngu"
+    ],
+    "reason": "Đoạn nguồn chỉ đề cập nhóm tuýp 1.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 1"
+    }
+  },
+  "EV707d478f3c": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:te hoac dau o chan"
+    ],
+    "reason": "Đoạn nêu dấu hiệu của tổn thương thần kinh.",
+    "changes": {
+      "head": "Tổn thương thần kinh"
+    }
+  },
+  "EV9c01cea48c": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "DrugClass:sulfonylureas"
+    ],
+    "reason": "Nguồn dùng tên nhóm thuốc để so sánh cơ chế, không nêu chỉ định ở đoạn này.",
+    "changes": null
+  },
+  "EVa83bc2b5e7": {
+    "original": [
+      "Disease:tieu duong thai ky",
+      "HAS_RISK_FACTOR",
+      "Disease:dai thao duong tuyp 2"
+    ],
+    "reason": "Nguồn nêu nguy cơ tiến triển từ tình trạng ban đầu tới tuýp 2. Đổi hướng để bệnh đích sở hữu yếu tố nguy cơ.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 2",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tiểu đường thai kỳ",
+      "tail_type": "Disease"
+    }
+  },
+  "EVbe12afd81c": {
+    "original": [
+      "Disease:tien tieu duong",
+      "HAS_RISK_FACTOR",
+      "Disease:benh tieu duong tuyp 2"
+    ],
+    "reason": "Nguồn nêu nguy cơ tiến triển từ tình trạng ban đầu tới tuýp 2. Đổi hướng để bệnh đích sở hữu yếu tố nguy cơ.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 2",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tiền tiểu đường",
+      "tail_type": "Disease"
+    }
+  },
+  "EV8600388394": {
+    "original": [
+      "Disease:tien tieu duong",
+      "HAS_COMPLICATION",
+      "Disease:benh tieu duong tuyp 2"
+    ],
+    "reason": "Nguồn nêu nguy cơ tiến triển từ tình trạng ban đầu tới tuýp 2. Đổi hướng để bệnh đích sở hữu yếu tố nguy cơ.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 2",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tiền tiểu đường",
+      "tail_type": "Disease"
+    }
+  },
+  "EV04efab92bb": {
+    "original": [
+      "Disease:tien tieu duong",
+      "HAS_RISK_FACTOR",
+      "Disease:dai thao duong tuyp 2"
+    ],
+    "reason": "Nguồn nêu nguy cơ tiến triển từ tình trạng ban đầu tới tuýp 2. Đổi hướng để bệnh đích sở hữu yếu tố nguy cơ.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 2",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tiền tiểu đường",
+      "tail_type": "Disease"
+    }
+  },
+  "EVfc88d524b2": {
+    "original": [
+      "Disease:tien tieu duong",
+      "HAS_RISK_FACTOR",
+      "Disease:dai thao duong tuyp 2"
+    ],
+    "reason": "Nguồn nêu nguy cơ tiến triển từ tình trạng ban đầu tới tuýp 2. Đổi hướng để bệnh đích sở hữu yếu tố nguy cơ.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 2",
+      "relation": "HAS_RISK_FACTOR",
+      "tail": "Tiền tiểu đường",
+      "tail_type": "Disease"
+    }
+  },
+  "EV22e40628df": {
+    "original": [
+      "Disease:tieu duong tuyp 1",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:he mien dich cua co the"
+    ],
+    "reason": "Cơ quan hoặc hệ miễn dịch đơn lẻ không thể hiện cơ chế được mô tả.",
+    "changes": {
+      "tail": "Hệ miễn dịch tấn công tế bào tụy",
+      "tail_type": "RiskFactor"
+    }
+  },
+  "EV91665c3a13": {
+    "original": [
+      "Disease:dai thao duong typ 1",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:he thong mien dich"
+    ],
+    "reason": "Cơ quan hoặc hệ miễn dịch đơn lẻ không thể hiện cơ chế được mô tả.",
+    "changes": {
+      "tail": "Hệ miễn dịch tấn công tế bào tụy",
+      "tail_type": "RiskFactor"
+    }
+  },
+  "EVe2322fb95d": {
+    "original": [
+      "Disease:tieu duong tuyp 1",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:tuyen tuy"
+    ],
+    "reason": "Tuyến tụy là vị trí trong mô tả cơ chế, không phải yếu tố độc lập.",
+    "changes": null
+  },
+  "EVf9155b885d": {
+    "original": [
+      "Disease:tieu duong tuyp 1",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:tang duong huyet"
+    ],
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV81b5bed7b2": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_SYMPTOM",
+      "Symptom:luong glucose trong mau cao qua muc"
+    ],
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EVb603904720": {
+    "original": [
+      "Disease:ha duong huyet",
+      "HAS_SYMPTOM",
+      "Symptom:khong co du duong glucose trong mau"
+    ],
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV6b9ab0e5b8": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:duong huyet cao"
+    ],
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EVcda186db96": {
+    "original": [
+      "Disease:tien tieu duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:duong huyet cao"
+    ],
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV59f97fecf8": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:tang glucose huyet"
+    ],
+    "reason": "Định nghĩa, kết quả đo hoặc cơ chế bị gán thành nguy cơ hay triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV1e86e2b51e": {
+    "original": [
+      "Disease:tieu duong tuyp 1",
+      "TREATED_BY",
+      "DrugClass:lieu phap te bao goc"
+    ],
+    "reason": "Nghiên cứu được đề cập nhưng đoạn không xác nhận là phương pháp điều trị đã áp dụng.",
+    "changes": null
+  },
+  "EV023d1607d7": {
+    "original": [
+      "Disease:tieu duong tuyp 1",
+      "TREATED_BY",
+      "DrugClass:cay ghep te bao beta"
+    ],
+    "reason": "Nghiên cứu được đề cập nhưng đoạn không xác nhận là phương pháp điều trị đã áp dụng.",
+    "changes": null
+  },
+  "EV532bd6aaa6": {
+    "original": [
+      "Disease:tieu duong tuyp 1",
+      "TREATED_BY",
+      "Lifestyle:theo doi chat che duong huyet"
+    ],
+    "reason": "Nguồn mô tả kiểm tra hoặc theo dõi chỉ số, không phải nguyên nhân hay can thiệp điều trị.",
+    "changes": {
+      "relation": "MONITORED_BY",
+      "tail_type": "Test",
+      "tail": "Theo dõi đường huyết"
+    }
+  },
+  "EV67018bd64c": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "Disease:tang huyet ap"
+    ],
+    "reason": "Nguồn nêu nguy cơ bệnh khác ở người có tuýp 2. Giữ hướng đi từ bệnh nền đến hệ quả có thể xảy ra.",
+    "changes": {
+      "relation": "INCREASES_RISK_OF",
+      "tail_type": "Disease"
+    }
+  },
+  "EV25f0c67e1b": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "Disease:roi loan lipid mau"
+    ],
+    "reason": "Nguồn nêu nguy cơ bệnh khác ở người có tuýp 2. Giữ hướng đi từ bệnh nền đến hệ quả có thể xảy ra.",
+    "changes": {
+      "relation": "INCREASES_RISK_OF",
+      "tail_type": "Disease"
+    }
+  },
+  "EV3efe68dba7": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "Disease:dot quy"
+    ],
+    "reason": "Nguồn nêu nguy cơ bệnh khác ở người có tuýp 2. Giữ hướng đi từ bệnh nền đến hệ quả có thể xảy ra.",
+    "changes": {
+      "relation": "INCREASES_RISK_OF",
+      "tail_type": "Disease"
+    }
+  },
+  "EVc0651815d6": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "Disease:nhoi mau co tim"
+    ],
+    "reason": "Nguồn nêu nguy cơ bệnh khác ở người có tuýp 2. Giữ hướng đi từ bệnh nền đến hệ quả có thể xảy ra.",
+    "changes": {
+      "relation": "INCREASES_RISK_OF",
+      "tail_type": "Disease"
+    }
+  },
+  "EV967978c53a": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "Disease:benh ly than kinh"
+    ],
+    "reason": "Nguồn nêu nguy cơ bệnh khác ở người có tuýp 2. Giữ hướng đi từ bệnh nền đến hệ quả có thể xảy ra.",
+    "changes": {
+      "relation": "INCREASES_RISK_OF",
+      "tail_type": "Disease"
+    }
+  },
+  "EV2aa2c95fbb": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "Disease:mach mau khac"
+    ],
+    "reason": "Cụm mạch máu khác bị tách khỏi danh sách, thiếu đối tượng cụ thể.",
+    "changes": null
+  },
+  "EV5717cbb8ad": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:yeu to nguy co"
+    ],
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "changes": null
+  },
+  "EV2e6189547f": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_COMPLICATION",
+      "Disease:bien chung cua benh"
+    ],
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "changes": null
+  },
+  "EV219f861dd5": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:trieu chung tieu duong giai doan dau"
+    ],
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "changes": null
+  },
+  "EVabe68d60cd": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_COMPLICATION",
+      "Disease:bien chung lien quan den tieu duong"
+    ],
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "changes": null
+  },
+  "EV48c034e455": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:phuong phap dieu tri"
+    ],
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "changes": null
+  },
+  "EV7a9224435e": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_COMPLICATION",
+      "Disease:bien chung lien quan den benh tieu duong"
+    ],
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "changes": null
+  },
+  "EVc6a38d5b72": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_COMPLICATION",
+      "Disease:bien chung benh tieu duong"
+    ],
+    "reason": "Đích chỉ là nhãn chung hoặc lặp lại chủ thể. Đoạn không xác định quan hệ cụ thể.",
+    "changes": null
+  },
+  "EVa08b4134dc": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:che do an uong"
+    ],
+    "reason": "Chế độ ăn hoặc sinh hoạt bị tách khỏi điều kiện tương tác giữa gen và môi trường.",
+    "changes": null
+  },
+  "EV8a1bdac120": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:sinh hoat"
+    ],
+    "reason": "Chế độ ăn hoặc sinh hoạt bị tách khỏi điều kiện tương tác giữa gen và môi trường.",
+    "changes": null
+  },
+  "EV1a9607f4d3": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:it nhat 150 phut moi tuan"
+    ],
+    "reason": "Khôi phục hoạt động đi kèm thời lượng.",
+    "changes": {
+      "tail": "Tập luyện ít nhất 150 phút mỗi tuần"
+    }
+  },
+  "EV9ec60e78bd": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:uong nuoc"
+    ],
+    "reason": "Một chi tiết của ví dụ giảm thời gian tĩnh tại bị biến thành hành động dự phòng độc lập.",
+    "changes": null
+  },
+  "EVc5a8ff3c70": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:moi 30 phut"
+    ],
+    "reason": "Một chi tiết của ví dụ giảm thời gian tĩnh tại bị biến thành hành động dự phòng độc lập.",
+    "changes": null
+  },
+  "EV363ba0edee": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:che do an uong nen bao gom nhieu loai thuc pham co chat beo khong bao hoa"
+    ],
+    "reason": "Nguồn có hai mệnh đề trái chiều về cùng loại chất béo. Chờ đối chiếu chuyên môn.",
+    "changes": null
+  },
+  "EVc686ce5caa": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:han che toi da cac chat beo khong bao hoa"
+    ],
+    "reason": "Nguồn có hai mệnh đề trái chiều về cùng loại chất béo. Chờ đối chiếu chuyên môn.",
+    "changes": null
+  },
+  "EVf97d1ed67f": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:dau o liu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVf6ec43635a": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:dau huong duong"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVd88ab5b9cd": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:dau hat cai"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV2a0048f484": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:cac loai hat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVc528037f1f": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:hanh nhan"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV3f37682859": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:dau phong"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVae766a798e": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:dau nanh"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVc3ba2efb27": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:hat bi ngo"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVde6b781cec": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:ca hoi"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVdd65e3e7be": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:ca thu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVdcd0df84c7": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:ca moi"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVa811c2992c": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:ca ngu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVeb82ebb01c": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:rau xanh"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVa55514c087": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:cac loai hat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVf574c7f1a9": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:ca chua"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV3142a8264f": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:ot chuong"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVe33c4bebe8": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:rau ngot"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV6bae1282b2": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:bong cai"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV758cc103cf": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:sup lo"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV498223f4aa": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:cai thia"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV30fe24cba8": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:dau ga"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV661166c24f": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:dau lang"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVa8a62e9a83": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:cac loai ngu coc nguyen hat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV5f1ba526d7": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:khong hut la chu dong va thu dong"
+    ],
+    "reason": "Cụm bị thiếu từ trong bản trích và đã có bằng chứng riêng về bỏ hút thuốc.",
+    "changes": null
+  },
+  "EV63a3b4d8b4": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "PREVENTED_BY",
+      "Lifestyle:luong con vua phai"
+    ],
+    "reason": "Mô tả lượng cồn, không đủ căn cứ khẳng định tác dụng dự phòng.",
+    "changes": null
+  },
+  "EVaa889b5f58": {
+    "original": [
+      "Disease:ha duong huyet",
+      "HAS_SYMPTOM",
+      "Symptom:ngung tiet insulin"
+    ],
+    "reason": "Nguồn mô tả phản ứng sinh lý, không liệt kê triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV29bc0161c5": {
+    "original": [
+      "Disease:ha duong huyet",
+      "HAS_SYMPTOM",
+      "Symptom:tang tiet cac hormone dieu hoa khac nhu glucagon adrenalin cortison acth va gh"
+    ],
+    "reason": "Nguồn mô tả phản ứng sinh lý, không liệt kê triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV00bae3d753": {
+    "original": [
+      "Disease:ha duong huyet",
+      "HAS_SYMPTOM",
+      "Symptom:tang tiet adrenalin"
+    ],
+    "reason": "Nguồn mô tả phản ứng sinh lý, không liệt kê triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV3ae5a3c0af": {
+    "original": [
+      "Disease:ha duong huyet",
+      "HAS_RISK_FACTOR",
+      "Disease:dai thao duong"
+    ],
+    "reason": "Giữ điều kiện đang điều trị trong nguồn.",
+    "changes": {
+      "tail": "Đang điều trị tiểu đường",
+      "tail_type": "RiskFactor"
+    }
+  },
+  "EVac5323e14c": {
+    "original": [
+      "Disease:ha duong huyet",
+      "HAS_RISK_FACTOR",
+      "Disease:dai thao duong"
+    ],
+    "reason": "Không bỏ điều kiện dùng thuốc và ăn uống mà nguồn nêu.",
+    "changes": {
+      "tail": "Điều trị tiểu đường kèm ăn uống không đầy đủ",
+      "tail_type": "RiskFactor"
+    }
+  },
+  "EV192c228cf3": {
+    "original": [
+      "Disease:benh dong mach vanh",
+      "HAS_SYMPTOM",
+      "Symptom:dau tim"
+    ],
+    "reason": "Cùng câu với đột quỵ, nguồn dùng cụm có thể dẫn đến.",
+    "changes": {
+      "relation": "HAS_COMPLICATION",
+      "tail_type": "Disease"
+    }
+  },
+  "EV5b5239fa04": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "Disease:dau tim"
+    ],
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "changes": null
+  },
+  "EV43871a349f": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "Disease:benh co tim phi dai"
+    ],
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "changes": null
+  },
+  "EV03557b5814": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "Disease:benh co tim han che"
+    ],
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "changes": null
+  },
+  "EVc6f04b9123": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "Disease:benh amyloidosis tim"
+    ],
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "changes": null
+  },
+  "EV62ef145611": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "Disease:nhiem trung tim"
+    ],
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "changes": null
+  },
+  "EV735720451c": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "Disease:viem noi tam mac"
+    ],
+    "reason": "Đoạn nói về phân loại, nguyên nhân hoặc cơ chế bệnh tim cụ thể. Không chứng minh nguy cơ cho mọi bệnh tim mạch.",
+    "changes": null
+  },
+  "EV637988f8dd": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:hut thuoc"
+    ],
+    "reason": "Đoạn nguồn nêu yếu tố làm tăng nguy cơ, không phải biện pháp điều trị.",
+    "changes": {
+      "relation": "HAS_RISK_FACTOR",
+      "tail_type": "RiskFactor"
+    }
+  },
+  "EVc3fd2aecc1": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:uong nhieu ruou bia"
+    ],
+    "reason": "Đoạn nguồn nêu yếu tố làm tăng nguy cơ, không phải biện pháp điều trị.",
+    "changes": {
+      "relation": "HAS_RISK_FACTOR",
+      "tail_type": "RiskFactor"
+    }
+  },
+  "EVabcfb0973b": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:bo"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVe32e266d29": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:hanh nhan"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV95c026d0ef": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:qua oc cho"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV659b20814d": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:hat chia"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV33f70bccd2": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:hat lanh"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV02e77e44aa": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:ca hoi"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV25b4bbcda1": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:ca thu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV912f0eb36c": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:ca moi"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVd62384d5e3": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:ca ngu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVfcfae49ef9": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:nen an ca it nhat 3 lan tuan"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV9e63b5a12e": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:ngu coc nguyen hat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV9322418640": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:lua mi nguyen hat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV9a12cbfc16": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:gao lut"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVa81c7bbf48": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:yen mach"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVeff5e1958a": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:lua mach"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV398bc8e116": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:kieu mach"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV3b7f3964fd": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:quinoa"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVf4e9bd2189": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:dau olive"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV167c373a02": {
+    "original": [
+      "Disease:benh tim mach",
+      "TREATED_BY",
+      "Lifestyle:sua va cac che pham sua it beo tach beo"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV4f329e2431": {
+    "original": [
+      "Disease:benh tim mach",
+      "PREVENTED_BY",
+      "Lifestyle:cac loai ca"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVc4834a616d": {
+    "original": [
+      "Disease:benh tim mach",
+      "PREVENTED_BY",
+      "Lifestyle:rau xanh va trai cay"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVbe0d0f1edd": {
+    "original": [
+      "Disease:benh tim mach",
+      "PREVENTED_BY",
+      "Lifestyle:gao lut va ngu coc nguyen hat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV11d78d5d34": {
+    "original": [
+      "Disease:benh tim mach",
+      "PREVENTED_BY",
+      "Lifestyle:dau o liu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV12671f4a5b": {
+    "original": [
+      "Disease:benh tim mach",
+      "PREVENTED_BY",
+      "Lifestyle:hat oc cho"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV069450679e": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:ca hai gioi"
+    ],
+    "reason": "Cả hai giới là phạm vi thống kê, không phải yếu tố làm tăng nguy cơ.",
+    "changes": null
+  },
+  "EV0611cc40c1": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:mat ngu"
+    ],
+    "reason": "Đoạn nêu hệ quả của đi tiểu thường xuyên. Thiếu ngữ cảnh để gán trực tiếp cho đái tháo đường.",
+    "changes": null
+  },
+  "EV6463d95261": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:met moi"
+    ],
+    "reason": "Đoạn nêu hệ quả của đi tiểu thường xuyên. Thiếu ngữ cảnh để gán trực tiếp cho đái tháo đường.",
+    "changes": null
+  },
+  "EV4066eafa22": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:boi nhiem"
+    ],
+    "reason": "Đoạn mô tả diễn biến vết thương, không đủ căn cứ coi là triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV5f5bbf05e3": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:sung tay"
+    ],
+    "reason": "Đoạn mô tả diễn biến vết thương, không đủ căn cứ coi là triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV31247e3c21": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:de lai seo xau"
+    ],
+    "reason": "Đoạn mô tả diễn biến vết thương, không đủ căn cứ coi là triệu chứng trực tiếp.",
+    "changes": null
+  },
+  "EV63f00f9bc7": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:nguoi truong thanh"
+    ],
+    "reason": "Đoạn thống kê thiếu đối chiếu nguy cơ hoặc thiếu chủ thể cụ thể.",
+    "changes": null
+  },
+  "EV10aabe437b": {
+    "original": [
+      "Disease:tien tieu duong",
+      "HAS_RISK_FACTOR",
+      "Disease:benh tieu duong tuyp 2"
+    ],
+    "reason": "Đoạn thống kê thiếu đối chiếu nguy cơ hoặc thiếu chủ thể cụ thể.",
+    "changes": null
+  },
+  "EVc497075678": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:tam soat dinh ky"
+    ],
+    "reason": "Nguồn chỉ nêu lợi ích tầm soát, không nêu hành động tự nó phòng được bệnh.",
+    "changes": null
+  },
+  "EV3a1097c28a": {
+    "original": [
+      "Disease:dai thao duong",
+      "DIAGNOSED_BY",
+      "Test:hba1c"
+    ],
+    "reason": "Đoạn mô tả kiểm soát hoặc mức đường huyết, không đủ căn cứ dùng làm ngưỡng chẩn đoán theo nhãn đã trích.",
+    "changes": null
+  },
+  "EVfed3a53be3": {
+    "original": [
+      "Disease:dai thao duong",
+      "DIAGNOSED_BY",
+      "Test:hba1c"
+    ],
+    "reason": "Đoạn mô tả kiểm soát hoặc mức đường huyết, không đủ căn cứ dùng làm ngưỡng chẩn đoán theo nhãn đã trích.",
+    "changes": null
+  },
+  "EVa46ffa901b": {
+    "original": [
+      "Disease:ha duong huyet",
+      "DIAGNOSED_BY",
+      "Test:hba1c"
+    ],
+    "reason": "Đoạn mô tả kiểm soát hoặc mức đường huyết, không đủ căn cứ dùng làm ngưỡng chẩn đoán theo nhãn đã trích.",
+    "changes": null
+  },
+  "EV40e0aebfcc": {
+    "original": [
+      "Disease:tien tieu duong",
+      "DIAGNOSED_BY",
+      "Test:chi so duong huyet tien tieu duong"
+    ],
+    "reason": "Đoạn thuộc mục xét nghiệm dung nạp, đích cũ không phân biệt đúng phép đo.",
+    "changes": {
+      "tail": "Đo đường huyết sau 2 giờ trong nghiệm pháp dung nạp glucose"
+    }
+  },
+  "EVe56ef6f20c": {
+    "original": [
+      "Disease:dai thao duong",
+      "DIAGNOSED_BY",
+      "Test:chi so duong huyet tien tieu duong"
+    ],
+    "reason": "Đoạn thuộc mục xét nghiệm dung nạp, đích cũ không phân biệt đúng phép đo.",
+    "changes": {
+      "tail": "Đo đường huyết sau 2 giờ trong nghiệm pháp dung nạp glucose"
+    }
+  },
+  "EV688a47ca68": {
+    "original": [
+      "Disease:dai thao duong tuyp 2",
+      "TREATED_BY",
+      "Drug:metformin"
+    ],
+    "reason": "Đoạn chỉ nói người nguy cơ cao, không chứng minh điều trị tuýp 2 trong ngữ cảnh này.",
+    "changes": null
+  },
+  "EVc419f545ad": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:roi loan chuyen hoa lam tang duong huyet"
+    ],
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "changes": null
+  },
+  "EV87ce5b1f2a": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:duong huyet kho kiem soat"
+    ],
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "changes": null
+  },
+  "EV441cdede1c": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:moi dieu chinh phac do dieu tri"
+    ],
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "changes": null
+  },
+  "EVb82313f7bf": {
+    "original": [
+      "Disease:dai thao duong type 2",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:thua can"
+    ],
+    "reason": "Ngữ cảnh hoặc đối tượng thực hiện xét nghiệm, sử dụng thuốc bị gán nhầm thành nguyên nhân bệnh.",
+    "changes": null
+  },
+  "EV2e12f1aa71": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:che do an uong"
+    ],
+    "reason": "Đoạn chung về điều chỉnh theo xét nghiệm, đích không đủ thông tin để khẳng định điều trị.",
+    "changes": null
+  },
+  "EV9b38a91798": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:sinh hoat"
+    ],
+    "reason": "Đoạn chung về điều chỉnh theo xét nghiệm, đích không đủ thông tin để khẳng định điều trị.",
+    "changes": null
+  },
+  "EV8529ae47ee": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:phac do dieu tri"
+    ],
+    "reason": "Đoạn chung về điều chỉnh theo xét nghiệm, đích không đủ thông tin để khẳng định điều trị.",
+    "changes": null
+  },
+  "EV05281a2abb": {
+    "original": [
+      "Disease:tieu duong thai ky",
+      "DIAGNOSED_BY",
+      "Test:hba1c"
+    ],
+    "reason": "Câu nói đánh giá nguy cơ, không phải xác nhận chẩn đoán.",
+    "changes": {
+      "relation": "SCREENED_BY"
+    }
+  },
+  "EVc435a8bab1": {
+    "original": [
+      "Disease:tien tieu duong",
+      "TREATED_BY",
+      "Lifestyle:thoi quen an uong"
+    ],
+    "reason": "Giữ động từ thay đổi để phân biệt hành động với một thói quen bất kỳ.",
+    "changes": {
+      "tail": "Thay đổi thói quen ăn uống"
+    }
+  },
+  "EV54003b5bb8": {
+    "original": [
+      "Disease:glucose",
+      "PREVENTED_BY",
+      "Lifestyle:chat xo"
+    ],
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "changes": null
+  },
+  "EV833ce3123e": {
+    "original": [
+      "Disease:glucose",
+      "PREVENTED_BY",
+      "Lifestyle:rau xanh"
+    ],
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "changes": null
+  },
+  "EV6376895dae": {
+    "original": [
+      "Disease:hba1c",
+      "TREATED_BY",
+      "Lifestyle:di bo 10 15 phut sau bua an dac biet sau bua trua"
+    ],
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "changes": null
+  },
+  "EV99bd4cc3db": {
+    "original": [
+      "Disease:hba1c",
+      "TREATED_BY",
+      "Lifestyle:di bo nhanh"
+    ],
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "changes": null
+  },
+  "EV1f4dfdf6f0": {
+    "original": [
+      "Disease:hba1c",
+      "TREATED_BY",
+      "Lifestyle:yoga"
+    ],
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "changes": null
+  },
+  "EV6f29d3b7e1": {
+    "original": [
+      "Disease:hba1c",
+      "TREATED_BY",
+      "Lifestyle:dap xe"
+    ],
+    "reason": "Glucose và HbA1c không phải bệnh. Đoạn nói về lối sống và chuyển hóa, chưa đủ thông tin để gán bệnh thay thế.",
+    "changes": null
+  },
+  "EV36122d0b6e": {
+    "original": [
+      "Disease:thieu mau",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV1b136eb4c0": {
+    "original": [
+      "Disease:thieu sat",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV3ed64175d8": {
+    "original": [
+      "Disease:thieu mau tan mau",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV34362e4c18": {
+    "original": [
+      "Disease:thalassemia",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV3426447de4": {
+    "original": [
+      "Disease:hong cau hinh liem",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV962d2e78eb": {
+    "original": [
+      "Disease:sau truyen mau",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c sai lech ket qua"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV2d9669ec85": {
+    "original": [
+      "Disease:cat lach",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c sai lech ket qua"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV4e88333cda": {
+    "original": [
+      "Disease:cac tinh trang lam hong cau song ngan hon binh thuong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c sai lech ket qua"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EVdf3551f489": {
+    "original": [
+      "Disease:thai ky",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c thap hon so voi thuc te"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV69394c9afb": {
+    "original": [
+      "Disease:benh than man",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c tang gia"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EVfe582c028c": {
+    "original": [
+      "Disease:nghien ruou",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c tang gia"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EVa90e84fc20": {
+    "original": [
+      "Disease:su dung lieu cao vitamin c",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c anh huong den ket qua"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EVde6acede93": {
+    "original": [
+      "Disease:su dung lieu cao vitamin e",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c anh huong den ket qua"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EVe78760ff49": {
+    "original": [
+      "Disease:mot so thuoc dieu tri",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hba1c anh huong den ket qua"
+    ],
+    "reason": "Mục nguồn nêu bối cảnh có thể ảnh hưởng kết quả đo HbA1c. Đặt phép đo ở đích thay cho việc đảo chiều nguy cơ.",
+    "changes": {
+      "head_type": "TestContext",
+      "relation": "AFFECTS_TEST_RESULT",
+      "tail": "HbA1c",
+      "tail_type": "Test"
+    }
+  },
+  "EV2d16145313": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "DrugClass:thuoc"
+    ],
+    "reason": "Đoạn nêu tuân thủ điều trị, không chỉ rõ thuốc.",
+    "changes": null
+  },
+  "EV7364df64d5": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:loi song"
+    ],
+    "reason": "Nguồn mô tả kiểm tra hoặc theo dõi chỉ số, không phải nguyên nhân hay can thiệp điều trị.",
+    "changes": {
+      "relation": "MONITORED_BY",
+      "tail_type": "Test",
+      "tail": "HbA1c"
+    }
+  },
+  "EV3a74d81b83": {
+    "original": [
+      "Disease:dai thao duong",
+      "DIAGNOSED_BY",
+      "Test:glucose"
+    ],
+    "reason": "Bổ sung thời điểm lấy mẫu từ tiêu đề nguồn.",
+    "changes": {
+      "tail": "Glucose ngẫu nhiên"
+    }
+  },
+  "EVcb3a4a2896": {
+    "original": [
+      "Disease:dai thao duong",
+      "DIAGNOSED_BY",
+      "Test:glucose"
+    ],
+    "reason": "Bổ sung thời điểm lấy mẫu từ tiêu đề nguồn.",
+    "changes": {
+      "tail": "Glucose ngẫu nhiên"
+    }
+  },
+  "EV7dc49a9c53": {
+    "original": [
+      "Disease:dai thao duong",
+      "DIAGNOSED_BY",
+      "Test:glucose"
+    ],
+    "reason": "Gắn kết quả với nghiệm pháp ghi trong tiêu đề, tránh nhầm với xét nghiệm bất kỳ.",
+    "changes": {
+      "tail": "Glucose trong nghiệm pháp dung nạp"
+    }
+  },
+  "EV114c694e9a": {
+    "original": [
+      "Disease:roi loan dung nap glucose",
+      "DIAGNOSED_BY",
+      "Test:glucose"
+    ],
+    "reason": "Gắn kết quả với nghiệm pháp ghi trong tiêu đề, tránh nhầm với xét nghiệm bất kỳ.",
+    "changes": {
+      "tail": "Glucose trong nghiệm pháp dung nạp"
+    }
+  },
+  "EV36cd5e4110": {
+    "original": [
+      "Disease:binh thuong",
+      "DIAGNOSED_BY",
+      "Test:glucose"
+    ],
+    "reason": "Gắn kết quả với nghiệm pháp ghi trong tiêu đề, tránh nhầm với xét nghiệm bất kỳ.",
+    "changes": {
+      "tail": "Glucose trong nghiệm pháp dung nạp"
+    }
+  },
+  "EV6ec818cd4e": {
+    "original": [
+      "Disease:tien tieu duong",
+      "PREVENTED_BY",
+      "Lifestyle:dieu chinh che do an uong"
+    ],
+    "reason": "Mục tiêu phòng bệnh tiến triển là tiểu đường, không phải ngăn tiền tiểu đường khi đã ở giai đoạn này.",
+    "changes": {
+      "head": "Tiểu đường"
+    }
+  },
+  "EV460b3d3c29": {
+    "original": [
+      "Disease:tien tieu duong",
+      "PREVENTED_BY",
+      "Lifestyle:hoat dong the chat"
+    ],
+    "reason": "Mục tiêu phòng bệnh tiến triển là tiểu đường, không phải ngăn tiền tiểu đường khi đã ở giai đoạn này.",
+    "changes": {
+      "head": "Tiểu đường"
+    }
+  },
+  "EVee69936b3b": {
+    "original": [
+      "Disease:duong huyet luc doi",
+      "HAS_RISK_FACTOR",
+      "Disease:dai thao duong"
+    ],
+    "reason": "Giá trị đo và nguy cơ bệnh bị đảo chiều, đoạn không định rõ ngưỡng.",
+    "changes": null
+  },
+  "EV2e67670989": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:roi loan chuyen hoa duong mo va tinh trang viem man tinh"
+    ],
+    "reason": "Nguồn nêu cơ chế xơ vữa chứ không giải thích nguyên nhân mắc đái tháo đường.",
+    "changes": null
+  },
+  "EVcea266ed1e": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "Disease:nhoi mau co tim"
+    ],
+    "reason": "Bài đặt kết quả này ở phần hệ quả hoặc biến chứng, không phải yếu tố nguy cơ đầu vào.",
+    "changes": {
+      "relation": "HAS_COMPLICATION",
+      "tail_type": "Disease"
+    }
+  },
+  "EV66c51f1dfe": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "Disease:dot quy"
+    ],
+    "reason": "Bài đặt kết quả này ở phần hệ quả hoặc biến chứng, không phải yếu tố nguy cơ đầu vào.",
+    "changes": {
+      "relation": "HAS_COMPLICATION",
+      "tail_type": "Disease"
+    }
+  },
+  "EV60b06e6a00": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "Disease:benh dong mach ngoai vi chi duoi"
+    ],
+    "reason": "Bài đặt kết quả này ở phần hệ quả hoặc biến chứng, không phải yếu tố nguy cơ đầu vào.",
+    "changes": {
+      "relation": "HAS_COMPLICATION",
+      "tail_type": "Disease"
+    }
+  },
+  "EVb3be25e3e7": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:mac cac benh ly tim mach"
+    ],
+    "reason": "Đoạn chỉ nêu biểu hiện đi kèm, không mô tả triệu chứng riêng biệt hay thiết lập nhân quả.",
+    "changes": {
+      "relation": "ASSOCIATED_WITH",
+      "tail_type": "Disease"
+    }
+  },
+  "EV95d01dc8b2": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_SYMPTOM",
+      "Symptom:ton thuong cau than"
+    ],
+    "reason": "Đoạn chỉ nêu biểu hiện đi kèm, không mô tả triệu chứng riêng biệt hay thiết lập nhân quả.",
+    "changes": {
+      "relation": "ASSOCIATED_WITH",
+      "tail_type": "Disease"
+    }
+  },
+  "EV3d6231924c": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:che do an uong hang ngay"
+    ],
+    "reason": "Đích quá chung, không xác định hành vi hoặc tình trạng bệnh cụ thể.",
+    "changes": null
+  },
+  "EVf6df4ae72a": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_COMPLICATION",
+      "Disease:huyet ap"
+    ],
+    "reason": "Đích quá chung, không xác định hành vi hoặc tình trạng bệnh cụ thể.",
+    "changes": null
+  },
+  "EV6f805f979b": {
+    "original": [
+      "Disease:beo phi",
+      "HAS_RISK_FACTOR",
+      "Disease:dai thao duong do khang insulin"
+    ],
+    "reason": "Đổi thứ tự để bệnh đích sở hữu yếu tố nguy cơ được nguồn nêu.",
+    "changes": {
+      "head": "Đái tháo đường do kháng insulin",
+      "tail": "Béo phì",
+      "tail_type": "Disease"
+    }
+  },
+  "EV030ede0913": {
+    "original": [
+      "Disease:khang insulin",
+      "HAS_RISK_FACTOR",
+      "Disease:benh dai thao duong type 2"
+    ],
+    "reason": "Đổi thứ tự để bệnh đích sở hữu yếu tố nguy cơ được nguồn nêu.",
+    "changes": {
+      "head": "Bệnh đái tháo đường type 2",
+      "tail": "Kháng insulin",
+      "tail_type": "Disease"
+    }
+  },
+  "EV365dd8b42d": {
+    "original": [
+      "Disease:khang insulin",
+      "HAS_RISK_FACTOR",
+      "Disease:benh ly ve tim mach nhu nhoi mau co tim benh mach vanh tai bien mach mau nao"
+    ],
+    "reason": "Đổi thứ tự để bệnh đích sở hữu yếu tố nguy cơ được nguồn nêu.",
+    "changes": {
+      "head": "Bệnh tim mạch",
+      "tail": "Kháng insulin",
+      "tail_type": "Disease"
+    }
+  },
+  "EVc5a8c25d3d": {
+    "original": [
+      "Disease:khang insulin",
+      "HAS_RISK_FACTOR",
+      "Disease:benh gan nhiem mo"
+    ],
+    "reason": "Đổi thứ tự để bệnh đích sở hữu yếu tố nguy cơ được nguồn nêu.",
+    "changes": {
+      "head": "Bệnh gan nhiễm mỡ",
+      "tail": "Kháng insulin",
+      "tail_type": "Disease"
+    }
+  },
+  "EVa9792e802c": {
+    "original": [
+      "Disease:khang insulin",
+      "HAS_RISK_FACTOR",
+      "Disease:hoi chung buong trung da nang"
+    ],
+    "reason": "Đổi thứ tự để bệnh đích sở hữu yếu tố nguy cơ được nguồn nêu.",
+    "changes": {
+      "head": "Hội chứng buồng trứng đa nang",
+      "tail": "Kháng insulin",
+      "tail_type": "Disease"
+    }
+  },
+  "EV0eb04256c6": {
+    "original": [
+      "Disease:khang insulin",
+      "HAS_RISK_FACTOR",
+      "Disease:mot so benh ung thu"
+    ],
+    "reason": "Đổi thứ tự để bệnh đích sở hữu yếu tố nguy cơ được nguồn nêu.",
+    "changes": {
+      "head": "Một số bệnh ung thư",
+      "tail": "Kháng insulin",
+      "tail_type": "Disease"
+    }
+  },
+  "EVab81be9965": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:sglt2i"
+    ],
+    "reason": "Đối tượng trong đoạn là người béo phì, không suy chỉ định cho tiểu đường từ tiêu đề.",
+    "changes": null
+  },
+  "EV83d17e96e1": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:metformin"
+    ],
+    "reason": "Đối tượng trong đoạn là người béo phì, không suy chỉ định cho tiểu đường từ tiêu đề.",
+    "changes": null
+  },
+  "EVe754914cf6": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:thuoc dong van glp1"
+    ],
+    "reason": "Đối tượng trong đoạn là người béo phì, không suy chỉ định cho tiểu đường từ tiêu đề.",
+    "changes": null
+  },
+  "EV8de795c9e9": {
+    "original": [
+      "Disease:khang insulin",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:beo phi"
+    ],
+    "reason": "Nguồn ghi nhận liên hệ, không xác định chiều nguy cơ.",
+    "changes": {
+      "relation": "ASSOCIATED_WITH",
+      "tail_type": "Disease"
+    }
+  },
+  "EV407533deb6": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:tang lipid mau"
+    ],
+    "reason": "Nguồn ghi nhận liên hệ, không xác định chiều nguy cơ.",
+    "changes": {
+      "relation": "ASSOCIATED_WITH",
+      "tail_type": "Disease"
+    }
+  },
+  "EV179120f43e": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "Disease:tang huyet ap"
+    ],
+    "reason": "Đây là mục tiêu của chế độ ăn, có phủ định. Giữ rõ phủ định thay cho cạnh khẳng định nguy cơ bệnh.",
+    "changes": {
+      "relation": "HAS_DIETARY_GOAL",
+      "tail_type": "Lifestyle",
+      "tail": "Không làm gia tăng nguy cơ tăng huyết áp"
+    }
+  },
+  "EV87f666b37b": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "Disease:roi loan chuyen hoa lipid mau"
+    ],
+    "reason": "Đây là mục tiêu của chế độ ăn, có phủ định. Giữ rõ phủ định thay cho cạnh khẳng định nguy cơ bệnh.",
+    "changes": {
+      "relation": "HAS_DIETARY_GOAL",
+      "tail_type": "Lifestyle",
+      "tail": "Không làm gia tăng nguy cơ rối loạn chuyển hóa lipid máu"
+    }
+  },
+  "EVb8f45609d3": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:che do an it chat beo bao hoa"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVa6e91c8e43": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:dau thuc vat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVe6ad16858f": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:che do an"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV16b41ae0b0": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:ca"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVb13820ff71": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:thuy hai san"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVca69d9d670": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:dau do"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV29ab3723b3": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:lac"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVec5250a299": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:vung"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV963c2045e6": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:dau oliu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV1bc42da6ad": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:dau ca"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV1948d88c46": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:an hoa qua vua phai"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV837fbdde30": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:rau va trai cay"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVbc2dede180": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:khong uong ruou bia qua 1 2 don vi moi ngay"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV3dc3248d8b": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:nuoc giai khat khong hoac it duong"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV87c04ea699": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:chat xo"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV03f987adaf": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:chat xo"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV04da7a4df2": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:bua phu"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV4cd49c611a": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:trai cay"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV2528a48cbb": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:sua"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV77b774f43a": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:ngu coc nguyen hat"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVf65ec76072": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:an nhe truoc khi tap luyen"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV7ba2015d04": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:bo sung nang luong trong khi tap luyen"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV0e7fe29b66": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:dua chuot"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV2f2281d6d3": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:duong an kieng"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV61c3d4fded": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:thit bo"
+    ],
+    "reason": "Giữ điều kiện trong hướng dẫn lựa chọn thực phẩm.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle",
+      "tail": "Thịt bò ít mỡ"
+    }
+  },
+  "EVb03237f52e": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:thit lon"
+    ],
+    "reason": "Giữ điều kiện trong hướng dẫn lựa chọn thực phẩm.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle",
+      "tail": "Thịt lợn ít mỡ"
+    }
+  },
+  "EV5be43a122a": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Drug:thit gia cam"
+    ],
+    "reason": "Giữ điều kiện trong hướng dẫn lựa chọn thực phẩm.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle",
+      "tail": "Thịt gia cầm bỏ da"
+    }
+  },
+  "EV5c986e0cc8": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:protein nieu"
+    ],
+    "reason": "Nguồn dùng điều kiện loại trừ hoặc điều chỉnh dinh dưỡng, không xác định nguy cơ hoặc suy thận.",
+    "changes": null
+  },
+  "EVfafe9ea80d": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:suy than"
+    ],
+    "reason": "Nguồn dùng điều kiện loại trừ hoặc điều chỉnh dinh dưỡng, không xác định nguy cơ hoặc suy thận.",
+    "changes": null
+  },
+  "EVd4f5d03549": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_COMPLICATION",
+      "Disease:suy than"
+    ],
+    "reason": "Nguồn dùng điều kiện loại trừ hoặc điều chỉnh dinh dưỡng, không xác định nguy cơ hoặc suy thận.",
+    "changes": null
+  },
+  "EV9c9d942e92": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:chia nho bua an"
+    ],
+    "reason": "Câu phủ định sự cần thiết trong một nhóm cụ thể. Không chuyển thành chỉ định chia bữa.",
+    "changes": null
+  },
+  "EV1a5adb494b": {
+    "original": [
+      "Disease:dai thao duong",
+      "TREATED_BY",
+      "Lifestyle:giam can"
+    ],
+    "reason": "Giảm cân chỉ là ngữ cảnh của tình huống trong nguồn.",
+    "changes": null
+  },
+  "EV5ee1cd1599": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:chi so duong huyet cao"
+    ],
+    "reason": "Đoạn nói về chỉ số của thực phẩm và việc hạn chế, không phải nguy cơ cá nhân từ xét nghiệm.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle",
+      "tail": "Hạn chế thực phẩm có chỉ số đường huyết cao"
+    }
+  },
+  "EV778cd1b511": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:duong huyet"
+    ],
+    "reason": "Nguồn mô tả kiểm tra hoặc theo dõi chỉ số, không phải nguyên nhân hay can thiệp điều trị.",
+    "changes": {
+      "relation": "MONITORED_BY",
+      "tail_type": "Test",
+      "tail": "Kiểm tra đường huyết định kỳ"
+    }
+  },
+  "EV4960f6da1f": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:kiem tra dinh ky"
+    ],
+    "reason": "Nguồn mô tả kiểm tra hoặc theo dõi chỉ số, không phải nguyên nhân hay can thiệp điều trị.",
+    "changes": {
+      "relation": "MONITORED_BY",
+      "tail_type": "Test",
+      "tail": "Kiểm tra đường huyết định kỳ"
+    }
+  },
+  "EV8a144087e0": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:kiem tra suc khoe dinh ky"
+    ],
+    "reason": "Kiểm tra sức khỏe được nêu ở mục theo dõi, không phải yếu tố bảo vệ trực tiếp.",
+    "changes": {
+      "relation": "MONITORED_BY",
+      "tail_type": "Test",
+      "tail": "Kiểm tra sức khỏe định kỳ"
+    }
+  },
+  "EV5cb02887a7": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:che do an uong"
+    ],
+    "reason": "Nguồn nói về kiểm soát trong điều trị, không xác lập tác dụng dự phòng.",
+    "changes": {
+      "relation": "TREATED_BY",
+      "tail": "Thay đổi chế độ ăn uống"
+    }
+  },
+  "EV1c2e75eeed": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:loi song"
+    ],
+    "reason": "Nguồn nói về kiểm soát trong điều trị, không xác lập tác dụng dự phòng.",
+    "changes": {
+      "relation": "TREATED_BY",
+      "tail": "Thay đổi lối sống"
+    }
+  },
+  "EV2da42393af": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:giam can"
+    ],
+    "reason": "Nguồn nói về kiểm soát trong điều trị, không xác lập tác dụng dự phòng.",
+    "changes": {
+      "relation": "TREATED_BY",
+      "tail": "Giảm cân"
+    }
+  },
+  "EVeb66957fa4": {
+    "original": [
+      "Drug:metformin",
+      "CONTRAINDICATED_IN",
+      "Disease:hon me"
+    ],
+    "reason": "Mệnh đề có hoặc không có hôn mê không đủ xác lập chống chỉ định độc lập.",
+    "changes": null
+  },
+  "EV8b8156256f": {
+    "original": [
+      "Drug:metformin",
+      "CONTRAINDICATED_IN",
+      "Disease:suy than"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EV91f4dc6560": {
+    "original": [
+      "Drug:metformin",
+      "CONTRAINDICATED_IN",
+      "Disease:phau thuat thu thuat"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EVf12e37739f": {
+    "original": [
+      "Drug:gliclazid",
+      "CONTRAINDICATED_IN",
+      "Disease:suy thuong than"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EVd7afa430d1": {
+    "original": [
+      "Drug:gliclazid",
+      "CONTRAINDICATED_IN",
+      "Disease:suy tuyen yen"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EVa05900b708": {
+    "original": [
+      "Drug:gliclazid",
+      "CONTRAINDICATED_IN",
+      "Disease:suy than nang"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EVef01b9d136": {
+    "previous": [
+      ["Drug:gliclazid", "HAS_PRECAUTION", "Precaution:suy gan nang"]
+    ],
+    "original": [
+      "Drug:gliclazid",
+      "CONTRAINDICATED_IN",
+      "Disease:suy gan nang"
+    ],
+    "reason": "Đoạn thận trọng nói suy gan hoặc suy thận nặng. Đích tự thêm mức nặng riêng cho gan. Cùng tờ thuốc còn có mục chống chỉ định liên quan. Cần tách hai đoạn và soát lại phạm vi trước khi dùng.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution",
+      "tail": "Suy gan có thể làm thay đổi dược động hoặc dược lực của gliclazid"
+    }
+  },
+  "EV3d5c7c8b48": {
+    "original": [
+      "Drug:forxiga",
+      "CONTRAINDICATED_IN",
+      "Disease:roi loan dung nap galactose"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EV85809b32cb": {
+    "original": [
+      "Drug:forxiga",
+      "CONTRAINDICATED_IN",
+      "Disease:thieu lapp lactase"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EVdd1e3374e3": {
+    "original": [
+      "Drug:forxiga",
+      "CONTRAINDICATED_IN",
+      "Disease:bat thuong hap thu glucose galactose"
+    ],
+    "reason": "Mục thận trọng không đồng nghĩa chống chỉ định. Không đưa vào câu trả lời khi thiếu bối cảnh.",
+    "changes": {
+      "relation": "HAS_PRECAUTION",
+      "tail_type": "Precaution"
+    }
+  },
+  "EVbfdcca7a50": {
+    "original": [
+      "Drug:dorocron mr 30mg",
+      "BELONGS_TO",
+      "DrugClass:gliclazid"
+    ],
+    "reason": "Nguồn nêu thành phần chính của sản phẩm, không phải phân nhóm thuốc.",
+    "changes": {
+      "relation": "HAS_ACTIVE_INGREDIENT",
+      "tail_type": "Drug"
+    }
+  },
+  "EV290875a45a": {
+    "original": [
+      "Drug:miconazol",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Miconazol",
+      "tail_type": "Drug"
+    }
+  },
+  "EVe34c46ca51": {
+    "original": [
+      "Drug:phenylbutazon",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Phenylbutazon",
+      "tail_type": "Drug"
+    }
+  },
+  "EV5f7c4d7baa": {
+    "original": [
+      "Drug:ruou",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Rượu",
+      "tail_type": "Substance"
+    }
+  },
+  "EV11245913bf": {
+    "original": [
+      "Drug:danazol",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Danazol",
+      "tail_type": "Drug"
+    }
+  },
+  "EV5b3c24334c": {
+    "original": [
+      "Drug:clorpromazin",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Clorpromazin",
+      "tail_type": "Drug"
+    }
+  },
+  "EV6d8da51b21": {
+    "original": [
+      "DrugClass:glucocorticoid",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Glucocorticoid",
+      "tail_type": "DrugClass"
+    }
+  },
+  "EV86236ec5c6": {
+    "original": [
+      "Drug:tetracosatid",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Tetracosatid",
+      "tail_type": "Drug"
+    }
+  },
+  "EV4a4b214b0d": {
+    "original": [
+      "DrugClass:thuoc chen giao cam beta2",
+      "CONTRAINDICATED_IN",
+      "Disease:dai thao duong tip 2"
+    ],
+    "reason": "Mục tương tác của Dorocron MR 30mg nêu đối tượng phối hợp, không chống chỉ định với đái tháo đường típ 2.",
+    "changes": {
+      "head": "Dorocron MR 30mg",
+      "head_type": "Drug",
+      "relation": "INTERACTS_WITH",
+      "tail": "Thuốc chẹn giao cảm beta2",
+      "tail_type": "DrugClass"
+    }
+  },
+  "EV36ba27ea8a": {
+    "original": [
+      "Disease:suy tim",
+      "TREATED_BY",
+      "Drug:dapagliflozin"
+    ],
+    "reason": "Nội dung giảm nguy cơ kết cục trong quần thể cụ thể, không suy thành chỉ định điều trị chung.",
+    "changes": null
+  },
+  "EV6027a4b751": {
+    "original": [
+      "Disease:benh than man tinh",
+      "TREATED_BY",
+      "Drug:dapagliflozin"
+    ],
+    "reason": "Nội dung giảm nguy cơ kết cục trong quần thể cụ thể, không suy thành chỉ định điều trị chung.",
+    "changes": null
+  },
+  "EV89c73c07bb": {
+    "original": [
+      "Drug:dapagliflozin",
+      "BELONGS_TO",
+      "DrugClass:sglt2"
+    ],
+    "reason": "Đoạn nói về đích ức chế, không mô tả phân lớp thuốc.",
+    "changes": {
+      "relation": "INHIBITS",
+      "tail_type": "Target"
+    }
+  },
+  "EV3e8fed3741": {
+    "original": [
+      "Drug:dapagliflozin",
+      "BELONGS_TO",
+      "DrugClass:forxiga"
+    ],
+    "reason": "Thông tin cách dùng hoặc dược động học bị diễn giải sai thành phân lớp hoặc tác dụng phụ.",
+    "changes": null
+  },
+  "EVf2d703b953": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:tang nong do va thoi gian tiep xuc"
+    ],
+    "reason": "Thông tin cách dùng hoặc dược động học bị diễn giải sai thành phân lớp hoặc tác dụng phụ.",
+    "changes": null
+  },
+  "EV93c1d6c089": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:giam luong glucose bai tiet"
+    ],
+    "reason": "Thông tin cách dùng hoặc dược động học bị diễn giải sai thành phân lớp hoặc tác dụng phụ.",
+    "changes": null
+  },
+  "EVae9db23fb2": {
+    "original": [
+      "Disease:dai thao duong tip 2",
+      "HAS_RISK_FACTOR",
+      "Disease:cat cut chi duoi"
+    ],
+    "reason": "Một quan sát trong nghiên cứu bị đảo chiều thành nguyên nhân bệnh.",
+    "changes": null
+  },
+  "EV361b107a39": {
+    "original": [
+      "Drug:dapagliflozin",
+      "CONTRAINDICATED_IN",
+      "Disease:benh than man"
+    ],
+    "reason": "Nguồn mô tả tương tác với nhóm lợi tiểu. Không coi là chống chỉ định với bệnh thận hay tác dụng đơn độc.",
+    "changes": {
+      "relation": "INTERACTS_WITH",
+      "tail": "Thuốc lợi tiểu thiazid và thuốc lợi tiểu quai",
+      "tail_type": "DrugClass"
+    }
+  },
+  "EV54ad59a323": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:ha huyet ap"
+    ],
+    "reason": "Nguồn mô tả tương tác với nhóm lợi tiểu. Không coi là chống chỉ định với bệnh thận hay tác dụng đơn độc.",
+    "changes": {
+      "relation": "INTERACTS_WITH",
+      "tail": "Thuốc lợi tiểu thiazid và thuốc lợi tiểu quai",
+      "tail_type": "DrugClass"
+    }
+  },
+  "EV00e959b354": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:tang bai tiet lithi o than"
+    ],
+    "reason": "Ngữ cảnh phối hợp với lithi, không phải tác dụng phụ đơn độc.",
+    "changes": {
+      "relation": "INTERACTS_WITH",
+      "tail": "Lithi",
+      "tail_type": "Substance"
+    }
+  },
+  "EV7303b18b0c": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:giam nong do lithi trong mau"
+    ],
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "changes": null
+  },
+  "EVf2b22dab50": {
+    "original": [
+      "Drug:forxiga",
+      "CONTRAINDICATED_IN",
+      "Disease:benh nhan dang loc mau"
+    ],
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "changes": null
+  },
+  "EV2909c9be68": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:mat nuoc"
+    ],
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "changes": null
+  },
+  "EVe879621966": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:mat nuoc"
+    ],
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "changes": null
+  },
+  "EVd1ec484d92": {
+    "original": [
+      "Drug:dapagliflozin",
+      "HAS_SIDE_EFFECT",
+      "SideEffect:ha huyet ap"
+    ],
+    "reason": "Mảnh trích lặp hoặc thiếu điều kiện đã có ở cạnh khác cùng nguồn.",
+    "changes": null
+  },
+  "EV16ccb0263e": {
+    "original": [
+      "Disease:dai thao duong tuyp 1",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:di truyen"
+    ],
+    "reason": "Đoạn ghi nhận tiền sử gia đình, không kết luận cơ chế di truyền.",
+    "changes": {
+      "tail": "Tiền sử gia đình mắc tiểu đường tuýp 1"
+    }
+  },
+  "EV445137af46": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:beo phi"
+    ],
+    "reason": "Giữ mô tả cân nặng trong nguồn, tránh suy diễn mức béo phì.",
+    "changes": {
+      "tail": "Cân nặng quá mức"
+    }
+  },
+  "EV2d99a82752": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:tap the duc deu dan"
+    ],
+    "reason": "Câu chỉ nêu lối sống nói chung. Tập thể dục có bằng chứng riêng.",
+    "changes": {
+      "tail": "Chế độ sinh hoạt lành mạnh"
+    }
+  },
+  "EV1d804b5a2d": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:giu can nang ly tuong"
+    ],
+    "reason": "Khôi phục điều kiện thừa cân hoặc béo phì trong câu về giảm cân.",
+    "changes": {
+      "tail": "Giảm cân khi thừa cân hoặc béo phì"
+    }
+  },
+  "EV37b3e302b9": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:han che do ngot"
+    ],
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "changes": null
+  },
+  "EV4e05e7f762": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:kiem soat luong carbohydrate"
+    ],
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "changes": null
+  },
+  "EVe0cb6bbff6": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:thuc pham giau chat xo"
+    ],
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "changes": null
+  },
+  "EV290777709c": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:chat beo lanh manh"
+    ],
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "changes": null
+  },
+  "EV1e214bbc8b": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:dieu chinh luong protein"
+    ],
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "changes": null
+  },
+  "EVb7bcc4d990": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:chia bua an hop ly"
+    ],
+    "reason": "Câu chỉ giới thiệu chung về dinh dưỡng, không nêu nguyên tắc cụ thể được gán ở đích.",
+    "changes": null
+  },
+  "EV09e1ee129c": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:uong du nuoc"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EV5c31aa5b09": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:han che do uong co con"
+    ],
+    "reason": "Nguồn đề cập thực phẩm hoặc cách ăn trong ngữ cảnh dinh dưỡng, không đủ căn cứ coi từng mục là điều trị hoặc phòng bệnh riêng.",
+    "changes": {
+      "relation": "HAS_DIETARY_CONTEXT",
+      "tail_type": "Lifestyle"
+    }
+  },
+  "EVc75bd345a5": {
+    "original": [
+      "Disease:ha duong huyet co trieu chung lam sang kem theo",
+      "DIAGNOSED_BY",
+      "Test:duong huyet"
+    ],
+    "reason": "Khoảng đo thường gặp khi có triệu chứng chỉ là quan sát, không đủ làm quy tắc chẩn đoán.",
+    "changes": {
+      "relation": "OBSERVED_AT",
+      "tail": "Khoảng đường huyết thường gặp khi có triệu chứng"
+    }
+  },
+  "EV968c87ca6c": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_RISK_FACTOR",
+      "Disease:benh van tim"
+    ],
+    "reason": "Bài gốc liệt kê bệnh van tim trong các dạng bệnh tim. Đặt bệnh cụ thể trước nhóm bệnh thay cho quan hệ nguy cơ.",
+    "changes": {
+      "head": "Bệnh van tim",
+      "relation": "IS_A",
+      "tail": "Bệnh tim mạch"
+    }
+  },
+  "EV5680f5d088": {
+    "original": [
+      "Disease:duong huyet qua cao",
+      "DIAGNOSED_BY",
+      "Test:duong huyet"
+    ],
+    "reason": "Mốc theo dõi trong phần xử trí sau ăn. Giữ rõ thời điểm đo và loại khỏi các quy tắc chẩn đoán.",
+    "changes": {
+      "head": "Đường huyết cao sau ăn",
+      "head_type": "TestContext",
+      "relation": "HAS_MONITORING_THRESHOLD",
+      "tail": "Đường huyết sau ăn"
+    }
+  },
+  "EVa5ec87a746": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:khang insulin"
+    ],
+    "reason": "Câu này chỉ nêu mối liên hệ kháng insulin với béo phì. EV030ede0913 cùng nguồn đã mô tả riêng nguy cơ tuýp 2.",
+    "changes": {
+      "head": "Kháng insulin",
+      "tail": "Béo phì",
+      "tail_type": "Disease",
+      "relation": "ASSOCIATED_WITH"
+    }
+  },
+  "EV8c67999570": {
+    "original": [
+      "Disease:dai thao duong thai ky",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:hormone estrogen progesterone"
+    ],
+    "reason": "Đoạn mô tả tác động của hormone lên thụ thể insulin trong thai kỳ, không phải nguy cơ độc lập.",
+    "changes": {
+      "head": "Estrogen và progesterone trong thai kỳ",
+      "head_type": "PhysiologicalContext",
+      "relation": "AFFECTS_RECEPTOR",
+      "tail": "Thụ thể insulin",
+      "tail_type": "Target"
+    }
+  },
+  "EVf7962f5fbf": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:bi roi loan dung nap duong hay roi loan duong huyet doi"
+    ],
+    "reason": "Bài gốc đặt dòng này trong danh sách nguy cơ riêng cho tuýp 2. Chủ thể hiện tại bao trùm mọi tuýp. Thu hẹp chủ thể về tuýp 2.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 2"
+    }
+  },
+  "EVfb875af321": {
+    "original": [
+      "Drug:metformin",
+      "CONTRAINDICATED_IN",
+      "Disease:roi loan chuc nang than"
+    ],
+    "reason": "Đích rối loạn chức năng thận thiếu điều kiện định lượng theo giới trong chính đoạn trích. Cạnh chống chỉ định đứng riêng dễ bị hiểu là mọi mức suy giảm. Giữ điều kiện theo đúng phiên bản tờ thuốc và yêu cầu rà soát chuyên môn.",
+    "changes": {
+      "relation": "HAS_LABEL_RESTRICTION",
+      "tail_type": "Precaution",
+      "tail": "Rối loạn chức năng thận theo tờ Metformin Stella (creatinine huyết thanh ≥ 1,5 mg/dl ở nam hoặc ≥ 1,4 mg/dl ở nữ)"
+    }
+  },
+  "EV10463cb1e7": {
+    "original": [
+      "Disease:dai thao duong",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:tien su gia dinh co bo me anh chi em ruot con mac benh tieu duong"
+    ],
+    "reason": "Câu dẫn ngay trước danh sách giới hạn yếu tố tiền sử gia đình ở tuýp 2. Đồ thị đã bỏ giới hạn này. Thu hẹp chủ thể của đoạn nguồn.",
+    "changes": {
+      "head": "Đái tháo đường tuýp 2"
+    }
+  },
+  "EVd81a3ea5ca": {
+    "original": [
+      "Disease:benh co tim",
+      "HAS_COMPLICATION",
+      "Disease:suy tim"
+    ],
+    "reason": "Tiêu đề chỉ rõ bệnh cơ tim do đái tháo đường. Chủ thể bệnh cơ tim chung làm mất nguyên nhân được nêu. Giữ cả cụm của tiêu đề.",
+    "changes": {
+      "head": "Bệnh cơ tim do đái tháo đường"
+    }
+  },
+  "EV681ef49862": {
+    "original": [
+      "Disease:benh tim mach",
+      "HAS_SYMPTOM",
+      "Symptom:tre so sinh kho tho khi bu dan den cham tang can"
+    ],
+    "reason": "Đoạn gốc dành cho dị tật tim bẩm sinh ở trẻ em. Cạnh dùng bệnh tim mạch chung, mất phân nhóm quan trọng dù đích có nhắc trẻ sơ sinh.",
+    "changes": {
+      "head": "Dị tật tim bẩm sinh ở trẻ em"
+    }
+  },
+  "EVecffc26de4": {
+    "original": [
+      "Disease:dai thao duong",
+      "PREVENTED_BY",
+      "Lifestyle:tap the duc"
+    ],
+    "reason": "Câu nguồn nói phối hợp tập luyện và ăn uống để kiểm soát đường huyết. Không đủ căn cứ cho PREVENTED_BY ở đây. Đổi sang quan hệ quản lý bệnh và giữ điều kiện phối hợp.",
+    "changes": {
+      "relation": "TREATED_BY",
+      "tail": "Tập thể dục thường xuyên kết hợp chế độ ăn uống để kiểm soát đường huyết"
+    }
+  },
+  "EV85fe84da85": {
+    "original": [
+      "Disease:dai thao duong thu phat",
+      "HAS_RISK_FACTOR",
+      "Disease:cac benh ly noi khoa"
+    ],
+    "reason": "Đoạn về đái tháo đường thứ phát nêu nhóm nguyên nhân. HAS_RISK_FACTOR làm mất ý nguyên nhân thứ phát và đích bệnh lý nội khoa quá chung. Cần mô tả đúng quan hệ căn nguyên.",
+    "changes": {
+      "relation": "HAS_POSSIBLE_CAUSE",
+      "tail": "Một số bệnh lý nội khoa gây đái tháo đường thứ phát"
+    }
+  },
+  "EV279cdd3de3": {
+    "original": [
+      "Disease:dai thao duong tuyp 1",
+      "HAS_RISK_FACTOR",
+      "RiskFactor:virus"
+    ],
+    "reason": "Nguồn nói tiếp xúc với một số virus nhất định và chỉ nêu khả năng. Đích Virus chung bỏ cả điều kiện tiếp xúc lẫn giới hạn nhóm. Thu hẹp đích theo văn bản.",
+    "changes": {
+      "tail": "Tiếp xúc với một số virus như rubella hoặc cytomegalovirus"
+    }
+  }
+}

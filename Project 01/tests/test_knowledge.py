@@ -25,7 +25,37 @@ def test_ontology():
 
 
 def test_graph_counts(engine):
-    assert len(engine.kg.graph) > 800 and len(engine.kg.evidence) > 1000
+    kg = engine.kg
+    redirects = kg.payload["redirects"]
+    assert len(kg.graph) + len(redirects) == 842
+    assert len(kg.evidence) == len(kg.by_id) == 1105
+    assert set(redirects).isdisjoint(kg.graph)
+    assert set(redirects.values()) <= set(kg.graph)
+    assert len({(r["head"], r["relation"], r["tail"]) for r in kg.evidence}) == 928
+
+
+def test_typed_aliases(engine):
+    from diabetes_lab.knowledge.entities import resolve
+
+    kg = engine.kg
+    for alias in ("Bệnh tiểu đường type 2", "Đái tháo đường týp 2", "Tiểu đường tuýp 2"):
+        assert kg.link(alias)[0] == "Disease:dai thao duong tuyp 2"
+    assert kg.neighbors("Disease:dai thao duong typ 2") == kg.neighbors("Disease:dai thao duong tuyp 2")
+    assert resolve("HbA1c", "Test") == resolve("Định lượng HbA1c", "Test")
+    assert resolve("Huyết áp cao", "Disease") != resolve("Huyết áp cao", "RiskFactor")
+    assert resolve("Tiểu đường type 1", "Disease") != resolve("Tiểu đường type 2", "Disease")
+    assert resolve("Đái tháo đường tuýp 2 nhẹ", "Disease") != resolve("Tiểu đường type 2", "Disease")
+
+
+def test_graph_api(engine):
+    from diabetes_lab.interface.server import create_app
+
+    data = create_app().test_client().get("/api/knowledge-graph").get_json()
+    assert {n["id"] for n in data["nodes"]} == set(engine.kg.graph)
+    assert {e["id"] for e in data["edges"]} == set(engine.kg.by_id)
+    assert all(e["url"] == engine.kg.by_id[e["id"]]["source_url"] for e in data["edges"])
+    assert all(not e["text"] for e in data["edges"] if e["archive"])
+
 
 
 def test_link(engine):

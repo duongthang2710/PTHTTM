@@ -1,5 +1,5 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dương Lab · Project 01</title><link rel="stylesheet" href="/static/lab.css"></head>
-<body><header><a href="/" class="brand">DƯƠNG<span>DIABETES LAB</span></a><div>PROJECT 01 <span class="dot">●</span> PTHTTM<br><small>Dương Trọng Thắng · B23DCCN752</small></div></header>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Multi-Agent Development for Diabetes · Project 01</title><link rel="stylesheet" href="/static/lab.css"><link rel="stylesheet" href="/static/graph.css"></head>
+<body><header><a href="/" class="brand">Multi-Agent Development for Diabetes</a><div>PROJECT 01 <span class="dot">●</span> PTHTTM<br><small>Dương Trọng Thắng · B23DCCN752</small></div></header>
 <main><section class="intro"><div><p class="eyebrow">PHÒNG THỰC NGHIỆM HỆ THỐNG THÔNG MINH</p><h1>Một hồ sơ.<br>Hai nguồn bằng chứng.</h1></div><p>Mô hình học từ dữ liệu. Đồ thị kết nối tri thức.<br>Theo dõi các agent cùng phân tích, tra cứu và kiểm tra câu trả lời.</p></section>
 <div class="lab"><aside><div class="section-head"><h2>Hồ sơ đầu vào</h2><button type="button" id="example" class="text-button">Điền mẫu ↗</button></div>
 <form id="case-form"><div class="form-grid">
@@ -14,16 +14,40 @@
 <label>Đơn vị<select name="glucose_unit"><option>mg/dL</option><option>mmol/L</option></select></label>
 <label>Thời điểm đo<select name="glucose_context"><option value="unknown">Chưa rõ</option><option value="fasting">Lúc đói</option><option value="random">Bất kỳ</option></select></label></div>
 <label>Câu hỏi<textarea name="question" rows="4" maxlength="4000">Triệu chứng tiểu đường tuýp 2 là gì?</textarea></label>
-<label>Chế độ xử lý<select name="backend"><option value="transformers">LLM local · Qwen</option><option value="ollama">Ollama · theo cấu hình</option><option value="offline">Offline · kiểm tra luồng</option></select></label>
+<label>Chế độ xử lý<select name="backend"><option value="transformers"{% if default_backend == 'transformers' %} selected{% endif %}>LLM local · Qwen</option><option value="ollama"{% if default_backend == 'ollama' %} selected{% endif %}>Ollama · theo cấu hình</option><option value="offline"{% if default_backend == 'offline' %} selected{% endif %}>Offline · kiểm tra luồng</option></select></label>
 <button class="primary" id="send" type="submit">Bắt đầu phân tích <span>→</span></button><p id="error" role="alert"></p>
-</form><button id="clear" type="button" class="text-button">Xóa hồ sơ đã nhớ trong phiên</button><p class="small">Hồ sơ được nhớ trên máy để bổ sung ở lượt sau. Chỉ dùng dữ liệu minh họa khi trình bày.</p>
+</form><button id="clear" type="button" class="text-button">Hồ sơ mới · Xóa hồ sơ đã nhớ trong phiên</button><p class="small">Các ô trên hiển thị hồ sơ đang dùng. Xóa giá trị để bỏ chỉ số, hoặc nhập phần còn thiếu trong câu hỏi. Glucose được quy đổi về mg/dL sau khi gửi. Chọn Hồ sơ mới khi đổi người. Chỉ dùng dữ liệu minh họa.</p>
 <a href="https://github.com/duongthang2710/PTHTTM" target="_blank" rel="noopener" class="repo">Mã nguồn & tài liệu ↗</a></aside>
 <section class="workbench"><div class="work-header"><h2>Bàn phân tích</h2><span id="status">Sẵn sàng nhận câu hỏi</span></div>
-<nav class="tabs" aria-label="Kết quả"><button data-tab="response" class="active">Phản hồi</button><button data-tab="model">Mô hình & SHAP</button><button data-tab="graph">Đồ thị tri thức</button><button data-tab="evidence">Bằng chứng</button></nav>
+<nav class="tabs" aria-label="Kết quả"><button data-tab="response" class="active">Phản hồi</button><button data-tab="model">Mô hình & SHAP</button><button data-tab="graph">Đồ thị tri thức</button><button data-tab="evidence">Bằng chứng</button><button data-tab="report">Quy tắc & báo cáo</button></nav>
 <section id="response" class="panel"><div id="empty"><div class="two-paths"><div><b>DB</b><span>→ ML / DL →</span><strong>Dự đoán</strong></div><div><b>KB</b><span>→ GraphRAG →</span><strong>Tri thức</strong></div><p>AGENT → KIỂM TRA → PHẢN HỒI</p></div><h3>Bắt đầu từ câu hỏi của bạn</h3><p>Tra cứu kiến thức, hoặc nhập hồ sơ để xem cả dự đoán và bằng chứng.</p></div>
 <div id="answer" class="answer"></div><div id="warnings"></div><section id="timeline-box" hidden><h3>Các agent đang thực hiện</h3><ol id="timeline"></ol><p id="cost" class="small"></p></section></section>
 <section id="model" class="panel" hidden><div id="prediction" class="metric-block">Chưa có dự đoán. Hãy cung cấp hồ sơ.</div><h3>Đóng góp đặc trưng</h3><p class="small">SHAP giải thích XGBoost thô theo log-odds. Khi mô hình được chọn khác XGBoost, đây là phân tích mô hình đối chiếu.</p><div id="shap"></div><h3>Thử thay đổi BMI về 25</h3><p id="whatif">Sẽ xuất hiện khi hồ sơ có BMI trên 25. Chỉ là độ nhạy mô hình, không phải tác động điều trị.</p><h3>Kết quả thực nghiệm</h3><div id="metrics"></div></section>
-<section id="graph" class="panel" hidden><h3>Đồ thị con của bằng chứng đã truy xuất</h3><p class="small">Chọn một thực thể để xem tên và loại. Các cạnh có nhãn quan hệ, không phải liên hệ nhân quả đã được xác minh.</p><svg id="kg" role="img" aria-label="Đồ thị tri thức" viewBox="0 0 800 500"></svg><p id="node-info"></p><div id="thresholds"></div></section>
+<section id="graph" class="panel" hidden>
+  <div id="kg-view">
+    <div class="kg-top">
+      <div class="kg-switch"><button id="kg-answer">Theo câu hỏi</button><button id="kg-explore">Khám phá kho</button></div>
+      <form id="kg-search" role="search">
+        <input type="search" id="kg-query" autocomplete="off" placeholder="Tìm thực thể hoặc tên khác…" aria-label="Tìm thực thể trong kho">
+        <div id="kg-options" hidden></div>
+      </form>
+    </div>
+    <div class="kg-map">
+      <div class="kg-status"><strong id="kg-name"></strong><span id="kg-count"></span></div>
+      <div class="kg-controls">
+        <button id="kg-less" title="Thu nhỏ" aria-label="Thu nhỏ">−</button>
+        <button id="kg-more" title="Phóng to" aria-label="Phóng to">+</button>
+        <button id="kg-fit" title="Căn vừa khung">Vừa khung</button>
+        <button id="kg-all">Toàn mạng</button>
+      </div>
+      <svg id="kg" aria-label="Đồ thị tri thức tương tác"></svg>
+      <div id="kg-legend"></div>
+    </div>
+    <div id="node-info" aria-live="polite"></div>
+  </div>
+  <div id="thresholds"></div>
+</section>
 <section id="evidence" class="panel" hidden><div id="sources">Chưa có bằng chứng.</div><details><summary>Dữ liệu trả về (JSON)</summary><pre id="raw"></pre></details></section>
+<section id="report" class="panel" hidden><h3>Báo cáo hỗ trợ quyết định</h3><p id="request-id"></p><p id="report-status"></p><div id="rule-flags"></div><button type="button" id="download-report" class="primary" disabled>Tải báo cáo JSON</button><details><summary>Metadata mô hình DL</summary><pre id="dl-metadata"></pre></details><details><summary>Cypher đã thực thi</summary><pre id="cypher-queries"></pre></details><details><summary>Báo cáo đầy đủ</summary><pre id="report-json"></pre></details></section>
 <p class="disclaimer">Bản minh họa học tập. Không thay thế chẩn đoán hoặc chỉ định của bác sĩ. Điểm mô hình phản ánh nhãn trong dataset, không phải nguy cơ tương lai.</p></section></div>
-<footer><span>ML / DL · KNOWLEDGE GRAPH · MULTI-AGENT</span><span>Project 01 / 2026</span></footer></main><script src="/static/lab.js"></script></body></html>
+<footer><span>ML / DL · KNOWLEDGE GRAPH · MULTI-AGENT</span><span>Project 01 / 2026</span></footer></main><script src="/static/d3.v7.min.js"></script><script src="/static/graph.js"></script><script src="/static/lab.js"></script></body></html>

@@ -1,0 +1,437 @@
+id,old_head,old_relation,old_tail
+EV8c67999570,Disease:dai thao duong thai ky,HAS_RISK_FACTOR,RiskFactor:hormone estrogen progesterone
+EV85fe84da85,Disease:dai thao duong thu phat,HAS_RISK_FACTOR,Disease:cac benh ly noi khoa
+EV33b3f1e58a,Disease:dai thao duong,HAS_SYMPTOM,Symptom:met moi
+EV4e03a74eed,Disease:dai thao duong,HAS_SYMPTOM,Symptom:buon ngu
+EV707d478f3c,Disease:dai thao duong,HAS_SYMPTOM,Symptom:te hoac dau o chan
+EV10463cb1e7,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:tien su gia dinh co bo me anh chi em ruot con mac benh tieu duong
+EVf7962f5fbf,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:bi roi loan dung nap duong hay roi loan duong huyet doi
+EV9c01cea48c,Disease:dai thao duong,TREATED_BY,DrugClass:sulfonylureas
+EVa83bc2b5e7,Disease:tieu duong thai ky,HAS_RISK_FACTOR,Disease:dai thao duong tuyp 2
+EV22e40628df,Disease:tieu duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:he mien dich cua co the
+EVe2322fb95d,Disease:tieu duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:tuyen tuy
+EVf9155b885d,Disease:tieu duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:tang duong huyet
+EV16ccb0263e,Disease:dai thao duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:di truyen
+EV279cdd3de3,Disease:dai thao duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:virus
+EV1e86e2b51e,Disease:tieu duong tuyp 1,TREATED_BY,DrugClass:lieu phap te bao goc
+EV023d1607d7,Disease:tieu duong tuyp 1,TREATED_BY,DrugClass:cay ghep te bao beta
+EV532bd6aaa6,Disease:tieu duong tuyp 1,TREATED_BY,Lifestyle:theo doi chat che duong huyet
+EV91665c3a13,Disease:dai thao duong typ 1,HAS_RISK_FACTOR,RiskFactor:he thong mien dich
+EV81b5bed7b2,Disease:dai thao duong tuyp 2,HAS_SYMPTOM,Symptom:luong glucose trong mau cao qua muc
+EV67018bd64c,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,Disease:tang huyet ap
+EV25f0c67e1b,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,Disease:roi loan lipid mau
+EV3efe68dba7,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,Disease:dot quy
+EVc0651815d6,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,Disease:nhoi mau co tim
+EV967978c53a,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,Disease:benh ly than kinh
+EV2aa2c95fbb,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,Disease:mach mau khac
+EV5717cbb8ad,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:yeu to nguy co
+EV2e6189547f,Disease:dai thao duong tuyp 2,HAS_COMPLICATION,Disease:bien chung cua benh
+EVa08b4134dc,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:che do an uong
+EV8a1bdac120,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:sinh hoat
+EV1a9607f4d3,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:it nhat 150 phut moi tuan
+EV9ec60e78bd,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:uong nuoc
+EVc5a8ff3c70,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:moi 30 phut
+EV363ba0edee,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:che do an uong nen bao gom nhieu loai thuc pham co chat beo khong bao hoa
+EVc686ce5caa,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:han che toi da cac chat beo khong bao hoa
+EVf97d1ed67f,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:dau o liu
+EVf6ec43635a,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:dau huong duong
+EVd88ab5b9cd,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:dau hat cai
+EV2a0048f484,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:cac loai hat
+EVc528037f1f,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:hanh nhan
+EV3f37682859,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:dau phong
+EVae766a798e,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:dau nanh
+EVc3ba2efb27,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:hat bi ngo
+EVde6b781cec,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:ca hoi
+EVdd65e3e7be,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:ca thu
+EVdcd0df84c7,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:ca moi
+EVa811c2992c,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:ca ngu
+EVeb82ebb01c,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:rau xanh
+EVa55514c087,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:cac loai hat
+EVf574c7f1a9,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:ca chua
+EV3142a8264f,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:ot chuong
+EVe33c4bebe8,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:rau ngot
+EV6bae1282b2,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:bong cai
+EV758cc103cf,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:sup lo
+EV498223f4aa,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:cai thia
+EV30fe24cba8,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:dau ga
+EV661166c24f,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:dau lang
+EVa8a62e9a83,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:cac loai ngu coc nguyen hat
+EV5f1ba526d7,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:khong hut la chu dong va thu dong
+EV63a3b4d8b4,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:luong con vua phai
+EVb603904720,Disease:ha duong huyet,HAS_SYMPTOM,Symptom:khong co du duong glucose trong mau
+EVaa889b5f58,Disease:ha duong huyet,HAS_SYMPTOM,Symptom:ngung tiet insulin
+EV29bc0161c5,Disease:ha duong huyet,HAS_SYMPTOM,Symptom:tang tiet cac hormone dieu hoa khac nhu glucagon adrenalin cortison acth va gh
+EV00bae3d753,Disease:ha duong huyet,HAS_SYMPTOM,Symptom:tang tiet adrenalin
+EVc75bd345a5,Disease:ha duong huyet co trieu chung lam sang kem theo,DIAGNOSED_BY,Test:duong huyet
+EV3ae5a3c0af,Disease:ha duong huyet,HAS_RISK_FACTOR,Disease:dai thao duong
+EVac5323e14c,Disease:ha duong huyet,HAS_RISK_FACTOR,Disease:dai thao duong
+EV192c228cf3,Disease:benh dong mach vanh,HAS_SYMPTOM,Symptom:dau tim
+EV681ef49862,Disease:benh tim mach,HAS_SYMPTOM,Symptom:tre so sinh kho tho khi bu dan den cham tang can
+EV968c87ca6c,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:benh van tim
+EV5b5239fa04,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:dau tim
+EV43871a349f,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:benh co tim phi dai
+EV03557b5814,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:benh co tim han che
+EVc6f04b9123,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:benh amyloidosis tim
+EV62ef145611,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:nhiem trung tim
+EV735720451c,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:viem noi tam mac
+EV445137af46,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:beo phi
+EV637988f8dd,Disease:benh tim mach,TREATED_BY,Lifestyle:hut thuoc
+EVabcfb0973b,Disease:benh tim mach,TREATED_BY,Lifestyle:bo
+EVe32e266d29,Disease:benh tim mach,TREATED_BY,Lifestyle:hanh nhan
+EV95c026d0ef,Disease:benh tim mach,TREATED_BY,Lifestyle:qua oc cho
+EV659b20814d,Disease:benh tim mach,TREATED_BY,Lifestyle:hat chia
+EV33f70bccd2,Disease:benh tim mach,TREATED_BY,Lifestyle:hat lanh
+EV02e77e44aa,Disease:benh tim mach,TREATED_BY,Lifestyle:ca hoi
+EV25b4bbcda1,Disease:benh tim mach,TREATED_BY,Lifestyle:ca thu
+EV912f0eb36c,Disease:benh tim mach,TREATED_BY,Lifestyle:ca moi
+EVd62384d5e3,Disease:benh tim mach,TREATED_BY,Lifestyle:ca ngu
+EVfcfae49ef9,Disease:benh tim mach,TREATED_BY,Lifestyle:nen an ca it nhat 3 lan tuan
+EV9e63b5a12e,Disease:benh tim mach,TREATED_BY,Lifestyle:ngu coc nguyen hat
+EV9322418640,Disease:benh tim mach,TREATED_BY,Lifestyle:lua mi nguyen hat
+EV9a12cbfc16,Disease:benh tim mach,TREATED_BY,Lifestyle:gao lut
+EVa81c7bbf48,Disease:benh tim mach,TREATED_BY,Lifestyle:yen mach
+EVeff5e1958a,Disease:benh tim mach,TREATED_BY,Lifestyle:lua mach
+EV398bc8e116,Disease:benh tim mach,TREATED_BY,Lifestyle:kieu mach
+EV3b7f3964fd,Disease:benh tim mach,TREATED_BY,Lifestyle:quinoa
+EVf4e9bd2189,Disease:benh tim mach,TREATED_BY,Lifestyle:dau olive
+EV167c373a02,Disease:benh tim mach,TREATED_BY,Lifestyle:sua va cac che pham sua it beo tach beo
+EVc3fd2aecc1,Disease:benh tim mach,TREATED_BY,Lifestyle:uong nhieu ruou bia
+EV069450679e,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:ca hai gioi
+EV4f329e2431,Disease:benh tim mach,PREVENTED_BY,Lifestyle:cac loai ca
+EVc4834a616d,Disease:benh tim mach,PREVENTED_BY,Lifestyle:rau xanh va trai cay
+EVbe0d0f1edd,Disease:benh tim mach,PREVENTED_BY,Lifestyle:gao lut va ngu coc nguyen hat
+EV11d78d5d34,Disease:benh tim mach,PREVENTED_BY,Lifestyle:dau o liu
+EV12671f4a5b,Disease:benh tim mach,PREVENTED_BY,Lifestyle:hat oc cho
+EV0611cc40c1,Disease:dai thao duong,HAS_SYMPTOM,Symptom:mat ngu
+EV6463d95261,Disease:dai thao duong,HAS_SYMPTOM,Symptom:met moi
+EV6b9ab0e5b8,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:duong huyet cao
+EV4066eafa22,Disease:dai thao duong,HAS_SYMPTOM,Symptom:boi nhiem
+EV5f5bbf05e3,Disease:dai thao duong,HAS_SYMPTOM,Symptom:sung tay
+EV31247e3c21,Disease:dai thao duong,HAS_SYMPTOM,Symptom:de lai seo xau
+EV63f00f9bc7,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:nguoi truong thanh
+EVc497075678,Disease:dai thao duong,PREVENTED_BY,Lifestyle:tam soat dinh ky
+EV219f861dd5,Disease:dai thao duong,HAS_SYMPTOM,Symptom:trieu chung tieu duong giai doan dau
+EV3a1097c28a,Disease:dai thao duong,DIAGNOSED_BY,Test:hba1c
+EV10aabe437b,Disease:tien tieu duong,HAS_RISK_FACTOR,Disease:benh tieu duong tuyp 2
+EVbe12afd81c,Disease:tien tieu duong,HAS_RISK_FACTOR,Disease:benh tieu duong tuyp 2
+EV8600388394,Disease:tien tieu duong,HAS_COMPLICATION,Disease:benh tieu duong tuyp 2
+EV04efab92bb,Disease:tien tieu duong,HAS_RISK_FACTOR,Disease:dai thao duong tuyp 2
+EVcda186db96,Disease:tien tieu duong,HAS_RISK_FACTOR,RiskFactor:duong huyet cao
+EV40e0aebfcc,Disease:tien tieu duong,DIAGNOSED_BY,Test:chi so duong huyet tien tieu duong
+EVe56ef6f20c,Disease:dai thao duong,DIAGNOSED_BY,Test:chi so duong huyet tien tieu duong
+EV688a47ca68,Disease:dai thao duong tuyp 2,TREATED_BY,Drug:metformin
+EVc419f545ad,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:roi loan chuyen hoa lam tang duong huyet
+EVfed3a53be3,Disease:dai thao duong,DIAGNOSED_BY,Test:hba1c
+EVa46ffa901b,Disease:ha duong huyet,DIAGNOSED_BY,Test:hba1c
+EV87ce5b1f2a,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:duong huyet kho kiem soat
+EV441cdede1c,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:moi dieu chinh phac do dieu tri
+EV2e12f1aa71,Disease:dai thao duong,TREATED_BY,Lifestyle:che do an uong
+EV9b38a91798,Disease:dai thao duong,TREATED_BY,Lifestyle:sinh hoat
+EV8529ae47ee,Disease:dai thao duong,TREATED_BY,Lifestyle:phac do dieu tri
+EV05281a2abb,Disease:tieu duong thai ky,DIAGNOSED_BY,Test:hba1c
+EVfc88d524b2,Disease:tien tieu duong,HAS_RISK_FACTOR,Disease:dai thao duong tuyp 2
+EVc435a8bab1,Disease:tien tieu duong,TREATED_BY,Lifestyle:thoi quen an uong
+EV54003b5bb8,Disease:glucose,PREVENTED_BY,Lifestyle:chat xo
+EV833ce3123e,Disease:glucose,PREVENTED_BY,Lifestyle:rau xanh
+EV6376895dae,Disease:hba1c,TREATED_BY,Lifestyle:di bo 10 15 phut sau bua an dac biet sau bua trua
+EV99bd4cc3db,Disease:hba1c,TREATED_BY,Lifestyle:di bo nhanh
+EV1f4dfdf6f0,Disease:hba1c,TREATED_BY,Lifestyle:yoga
+EV6f29d3b7e1,Disease:hba1c,TREATED_BY,Lifestyle:dap xe
+EV36122d0b6e,Disease:thieu mau,HAS_RISK_FACTOR,RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet
+EV1b136eb4c0,Disease:thieu sat,HAS_RISK_FACTOR,RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet
+EV3ed64175d8,Disease:thieu mau tan mau,HAS_RISK_FACTOR,RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet
+EV34362e4c18,Disease:thalassemia,HAS_RISK_FACTOR,RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet
+EV3426447de4,Disease:hong cau hinh liem,HAS_RISK_FACTOR,RiskFactor:hba1c tang hoac giam khong phan anh dung duong huyet
+EV962d2e78eb,Disease:sau truyen mau,HAS_RISK_FACTOR,RiskFactor:hba1c sai lech ket qua
+EV2d9669ec85,Disease:cat lach,HAS_RISK_FACTOR,RiskFactor:hba1c sai lech ket qua
+EV4e88333cda,Disease:cac tinh trang lam hong cau song ngan hon binh thuong,HAS_RISK_FACTOR,RiskFactor:hba1c sai lech ket qua
+EVdf3551f489,Disease:thai ky,HAS_RISK_FACTOR,RiskFactor:hba1c thap hon so voi thuc te
+EV69394c9afb,Disease:benh than man,HAS_RISK_FACTOR,RiskFactor:hba1c tang gia
+EVfe582c028c,Disease:nghien ruou,HAS_RISK_FACTOR,RiskFactor:hba1c tang gia
+EVa90e84fc20,Disease:su dung lieu cao vitamin c,HAS_RISK_FACTOR,RiskFactor:hba1c anh huong den ket qua
+EVde6acede93,Disease:su dung lieu cao vitamin e,HAS_RISK_FACTOR,RiskFactor:hba1c anh huong den ket qua
+EVe78760ff49,Disease:mot so thuoc dieu tri,HAS_RISK_FACTOR,RiskFactor:hba1c anh huong den ket qua
+EV2d16145313,Disease:dai thao duong,TREATED_BY,DrugClass:thuoc
+EV7364df64d5,Disease:dai thao duong,TREATED_BY,Lifestyle:loi song
+EV3a74d81b83,Disease:dai thao duong,DIAGNOSED_BY,Test:glucose
+EVcb3a4a2896,Disease:dai thao duong,DIAGNOSED_BY,Test:glucose
+EV7dc49a9c53,Disease:dai thao duong,DIAGNOSED_BY,Test:glucose
+EV114c694e9a,Disease:roi loan dung nap glucose,DIAGNOSED_BY,Test:glucose
+EV36cd5e4110,Disease:binh thuong,DIAGNOSED_BY,Test:glucose
+EVabe68d60cd,Disease:dai thao duong,HAS_COMPLICATION,Disease:bien chung lien quan den tieu duong
+EV48c034e455,Disease:dai thao duong,TREATED_BY,Lifestyle:phuong phap dieu tri
+EV6ec818cd4e,Disease:tien tieu duong,PREVENTED_BY,Lifestyle:dieu chinh che do an uong
+EV460b3d3c29,Disease:tien tieu duong,PREVENTED_BY,Lifestyle:hoat dong the chat
+EV7a9224435e,Disease:dai thao duong,HAS_COMPLICATION,Disease:bien chung lien quan den benh tieu duong
+EVee69936b3b,Disease:duong huyet luc doi,HAS_RISK_FACTOR,Disease:dai thao duong
+EV5680f5d088,Disease:duong huyet qua cao,DIAGNOSED_BY,Test:duong huyet
+EVc6a38d5b72,Disease:dai thao duong,HAS_COMPLICATION,Disease:bien chung benh tieu duong
+EV2e67670989,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:roi loan chuyen hoa duong mo va tinh trang viem man tinh
+EVcea266ed1e,Disease:dai thao duong,HAS_RISK_FACTOR,Disease:nhoi mau co tim
+EV66c51f1dfe,Disease:dai thao duong,HAS_RISK_FACTOR,Disease:dot quy
+EV60b06e6a00,Disease:dai thao duong,HAS_RISK_FACTOR,Disease:benh dong mach ngoai vi chi duoi
+EVd81a3ea5ca,Disease:benh co tim,HAS_COMPLICATION,Disease:suy tim
+EV59f97fecf8,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:tang glucose huyet
+EVb3be25e3e7,Disease:dai thao duong,HAS_SYMPTOM,Symptom:mac cac benh ly tim mach
+EV95d01dc8b2,Disease:dai thao duong,HAS_SYMPTOM,Symptom:ton thuong cau than
+EV3d6231924c,Disease:dai thao duong,PREVENTED_BY,Lifestyle:che do an uong hang ngay
+EVf6df4ae72a,Disease:dai thao duong,HAS_COMPLICATION,Disease:huyet ap
+EV6f805f979b,Disease:beo phi,HAS_RISK_FACTOR,Disease:dai thao duong do khang insulin
+EV030ede0913,Disease:khang insulin,HAS_RISK_FACTOR,Disease:benh dai thao duong type 2
+EV365dd8b42d,Disease:khang insulin,HAS_RISK_FACTOR,Disease:benh ly ve tim mach nhu nhoi mau co tim benh mach vanh tai bien mach mau nao
+EVc5a8c25d3d,Disease:khang insulin,HAS_RISK_FACTOR,Disease:benh gan nhiem mo
+EVa9792e802c,Disease:khang insulin,HAS_RISK_FACTOR,Disease:hoi chung buong trung da nang
+EV0eb04256c6,Disease:khang insulin,HAS_RISK_FACTOR,Disease:mot so benh ung thu
+EVa5ec87a746,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:khang insulin
+EVab81be9965,Disease:dai thao duong,TREATED_BY,Drug:sglt2i
+EV83d17e96e1,Disease:dai thao duong,TREATED_BY,Drug:metformin
+EVe754914cf6,Disease:dai thao duong,TREATED_BY,Drug:thuoc dong van glp1
+EV8de795c9e9,Disease:khang insulin,HAS_RISK_FACTOR,RiskFactor:beo phi
+EV179120f43e,Disease:dai thao duong,HAS_RISK_FACTOR,Disease:tang huyet ap
+EV87f666b37b,Disease:dai thao duong,HAS_RISK_FACTOR,Disease:roi loan chuyen hoa lipid mau
+EVb8f45609d3,Disease:dai thao duong,PREVENTED_BY,Lifestyle:che do an it chat beo bao hoa
+EVa6e91c8e43,Disease:dai thao duong,PREVENTED_BY,Lifestyle:dau thuc vat
+EV5c986e0cc8,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:protein nieu
+EVfafe9ea80d,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:suy than
+EVd4f5d03549,Disease:dai thao duong,HAS_COMPLICATION,Disease:suy than
+EVe6ad16858f,Disease:dai thao duong,TREATED_BY,Lifestyle:che do an
+EV16b41ae0b0,Disease:dai thao duong,TREATED_BY,Drug:ca
+EVb13820ff71,Disease:dai thao duong,TREATED_BY,Drug:thuy hai san
+EV61c3d4fded,Disease:dai thao duong,TREATED_BY,Drug:thit bo
+EVb03237f52e,Disease:dai thao duong,TREATED_BY,Drug:thit lon
+EV5be43a122a,Disease:dai thao duong,TREATED_BY,Drug:thit gia cam
+EVca69d9d670,Disease:dai thao duong,TREATED_BY,Drug:dau do
+EV29ab3723b3,Disease:dai thao duong,TREATED_BY,Drug:lac
+EVec5250a299,Disease:dai thao duong,TREATED_BY,Drug:vung
+EV963c2045e6,Disease:dai thao duong,TREATED_BY,Drug:dau oliu
+EV1bc42da6ad,Disease:dai thao duong,TREATED_BY,Drug:dau ca
+EV1948d88c46,Disease:dai thao duong,PREVENTED_BY,Lifestyle:an hoa qua vua phai
+EV837fbdde30,Disease:dai thao duong,TREATED_BY,Lifestyle:rau va trai cay
+EVbc2dede180,Disease:dai thao duong,TREATED_BY,Lifestyle:khong uong ruou bia qua 1 2 don vi moi ngay
+EV3dc3248d8b,Disease:dai thao duong,TREATED_BY,Lifestyle:nuoc giai khat khong hoac it duong
+EV87c04ea699,Disease:dai thao duong,PREVENTED_BY,Lifestyle:chat xo
+EV03f987adaf,Disease:dai thao duong,PREVENTED_BY,Lifestyle:chat xo
+EV9c9d942e92,Disease:dai thao duong,TREATED_BY,Lifestyle:chia nho bua an
+EV04da7a4df2,Disease:dai thao duong,TREATED_BY,Lifestyle:bua phu
+EV4cd49c611a,Disease:dai thao duong,TREATED_BY,Lifestyle:trai cay
+EV2528a48cbb,Disease:dai thao duong,TREATED_BY,Lifestyle:sua
+EV77b774f43a,Disease:dai thao duong,TREATED_BY,Lifestyle:ngu coc nguyen hat
+EVf65ec76072,Disease:dai thao duong,TREATED_BY,Lifestyle:an nhe truoc khi tap luyen
+EV7ba2015d04,Disease:dai thao duong,TREATED_BY,Lifestyle:bo sung nang luong trong khi tap luyen
+EV0e7fe29b66,Disease:dai thao duong,TREATED_BY,Lifestyle:dua chuot
+EV2f2281d6d3,Disease:dai thao duong,TREATED_BY,Lifestyle:duong an kieng
+EV1a5adb494b,Disease:dai thao duong,TREATED_BY,Lifestyle:giam can
+EV5ee1cd1599,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:chi so duong huyet cao
+EV778cd1b511,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:duong huyet
+EV2d99a82752,Disease:dai thao duong,PREVENTED_BY,Lifestyle:tap the duc deu dan
+EV1d804b5a2d,Disease:dai thao duong,PREVENTED_BY,Lifestyle:giu can nang ly tuong
+EV4960f6da1f,Disease:dai thao duong,PREVENTED_BY,Lifestyle:kiem tra dinh ky
+EV37b3e302b9,Disease:dai thao duong,PREVENTED_BY,Lifestyle:han che do ngot
+EV4e05e7f762,Disease:dai thao duong,PREVENTED_BY,Lifestyle:kiem soat luong carbohydrate
+EVe0cb6bbff6,Disease:dai thao duong,PREVENTED_BY,Lifestyle:thuc pham giau chat xo
+EV290777709c,Disease:dai thao duong,PREVENTED_BY,Lifestyle:chat beo lanh manh
+EV1e214bbc8b,Disease:dai thao duong,PREVENTED_BY,Lifestyle:dieu chinh luong protein
+EVb7bcc4d990,Disease:dai thao duong,PREVENTED_BY,Lifestyle:chia bua an hop ly
+EV8a144087e0,Disease:dai thao duong,PREVENTED_BY,Lifestyle:kiem tra suc khoe dinh ky
+EV09e1ee129c,Disease:dai thao duong,PREVENTED_BY,Lifestyle:uong du nuoc
+EV5c31aa5b09,Disease:dai thao duong,PREVENTED_BY,Lifestyle:han che do uong co con
+EV407533deb6,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:tang lipid mau
+EV5cb02887a7,Disease:dai thao duong,PREVENTED_BY,Lifestyle:che do an uong
+EV1c2e75eeed,Disease:dai thao duong,PREVENTED_BY,Lifestyle:loi song
+EV2da42393af,Disease:dai thao duong,PREVENTED_BY,Lifestyle:giam can
+EVecffc26de4,Disease:dai thao duong,PREVENTED_BY,Lifestyle:tap the duc
+EVb82313f7bf,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:thua can
+EVfb875af321,Drug:metformin,CONTRAINDICATED_IN,Disease:roi loan chuc nang than
+EVeb66957fa4,Drug:metformin,CONTRAINDICATED_IN,Disease:hon me
+EV8b8156256f,Drug:metformin,CONTRAINDICATED_IN,Disease:suy than
+EV91f4dc6560,Drug:metformin,CONTRAINDICATED_IN,Disease:phau thuat thu thuat
+EVbfdcca7a50,Drug:dorocron mr 30mg,BELONGS_TO,DrugClass:gliclazid
+EVf12e37739f,Drug:gliclazid,CONTRAINDICATED_IN,Disease:suy thuong than
+EVd7afa430d1,Drug:gliclazid,CONTRAINDICATED_IN,Disease:suy tuyen yen
+EVa05900b708,Drug:gliclazid,CONTRAINDICATED_IN,Disease:suy than nang
+EVef01b9d136,Drug:gliclazid,CONTRAINDICATED_IN,Disease:suy gan nang
+EV290875a45a,Drug:miconazol,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EVe34c46ca51,Drug:phenylbutazon,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EV5f7c4d7baa,Drug:ruou,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EV11245913bf,Drug:danazol,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EV5b3c24334c,Drug:clorpromazin,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EV6d8da51b21,DrugClass:glucocorticoid,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EV86236ec5c6,Drug:tetracosatid,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EV4a4b214b0d,DrugClass:thuoc chen giao cam beta2,CONTRAINDICATED_IN,Disease:dai thao duong tip 2
+EV36ba27ea8a,Disease:suy tim,TREATED_BY,Drug:dapagliflozin
+EV6027a4b751,Disease:benh than man tinh,TREATED_BY,Drug:dapagliflozin
+EV89c73c07bb,Drug:dapagliflozin,BELONGS_TO,DrugClass:sglt2
+EV3e8fed3741,Drug:dapagliflozin,BELONGS_TO,DrugClass:forxiga
+EVf2d703b953,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:tang nong do va thoi gian tiep xuc
+EV93c1d6c089,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:giam luong glucose bai tiet
+EV3d5c7c8b48,Drug:forxiga,CONTRAINDICATED_IN,Disease:roi loan dung nap galactose
+EV85809b32cb,Drug:forxiga,CONTRAINDICATED_IN,Disease:thieu lapp lactase
+EVdd1e3374e3,Drug:forxiga,CONTRAINDICATED_IN,Disease:bat thuong hap thu glucose galactose
+EVae9db23fb2,Disease:dai thao duong tip 2,HAS_RISK_FACTOR,Disease:cat cut chi duoi
+EV361b107a39,Drug:dapagliflozin,CONTRAINDICATED_IN,Disease:benh than man
+EV00e959b354,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:tang bai tiet lithi o than
+EV7303b18b0c,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:giam nong do lithi trong mau
+EVf2b22dab50,Drug:forxiga,CONTRAINDICATED_IN,Disease:benh nhan dang loc mau
+EV2909c9be68,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:mat nuoc
+EV54ad59a323,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:ha huyet ap
+EVe879621966,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:mat nuoc
+EVd1ec484d92,Drug:dapagliflozin,HAS_SIDE_EFFECT,SideEffect:ha huyet ap
+EVef01b9d136,Drug:gliclazid,HAS_PRECAUTION,Precaution:suy gan nang
+EV97bda0823b,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:de khang insulin
+EVe99e2b1b29,Disease:dai thao duong,HAS_COMPLICATION,Disease:ha glucose mau
+EVd0c9dd06c9,Disease:dai thao duong,HAS_COMPLICATION,Disease:benh ly vong mac
+EVe4b16da54d,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:thua can hoac beo phi
+EV60fbe78ad8,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:loi song it van dong
+EV03c29ff83f,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:tien su gia dinh co nguoi mac benh tieu duong
+EVab1303896c,Disease:dai thao duong,DIAGNOSED_BY,Test:dinh luong hba1c
+EV7960f09cf7,Disease:dai thao duong,HAS_SYMPTOM,Symptom:di tieu nhieu
+EVfd2eccb6fb,Disease:dai thao duong,HAS_SYMPTOM,Symptom:mo mat
+EVcd7d266a25,Disease:dai thao duong,HAS_SYMPTOM,Symptom:vet thuong kho lanh
+EV772fc02b98,Disease:dai thao duong,HAS_COMPLICATION,Disease:cao huyet ap
+EV22e40628df,Disease:tieu duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:he mien dich tan cong te bao tuy
+EV5a6100e691,Disease:tieu duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:te bao beta cua tuyen tuy bi pha huy
+EVb2fdf660ff,Disease:tieu duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:thieu mot phan hoac hoan toan hormone insulin
+EVa79e0467fe,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem duong huyet luc doi
+EV60bd6a64a7,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem glucose huyet tuong o thoi diem sau 2 gio lam nghiem phap dung nap glucose duong uong
+EVef9a29e1bd,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem hba1c
+EV967dd5a071,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem duong huyet o thoi diem bat ky
+EV20bf664c8d,Disease:dai thao duong,DIAGNOSED_BY,Test:duong huyet o thoi diem bat ky
+EVc21ac744e3,Disease:dai thao duong,DIAGNOSED_BY,Test:duong huyet o thoi diem bat ky
+EVf3976ce857,Disease:dai thao duong tuyp 1,TREATED_BY,Lifestyle:tap luyen the duc
+EV38b486a96f,Disease:dai thao duong tuyp 1,TREATED_BY,Lifestyle:luyen tap the duc
+EV598c62e934,Disease:tieu duong tuyp 1,TREATED_BY,Drug:insulin
+EV532bd6aaa6,Disease:tieu duong tuyp 1,MONITORED_BY,Test:theo doi duong huyet
+EVdef6916605,Disease:tieu duong tuyp 1,TREATED_BY,Lifestyle:thuc hien loi song lanh manh
+EV6fd9898a8e,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem duong huyet luc doi
+EV9140dfed75,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem glucose huyet tuong o thoi diem sau 2 gio lam nghiem phap dung nap glucose duong uong ogtt
+EV0e7e7ab53c,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem hba1c
+EV602ea07424,Disease:dai thao duong tuyp 1,DIAGNOSED_BY,Test:xet nghiem duong huyet o thoi diem bat ky
+EV91665c3a13,Disease:dai thao duong typ 1,HAS_RISK_FACTOR,RiskFactor:he mien dich tan cong te bao tuy
+EV1dd1e957bd,Disease:benh tieu duong type 2,HAS_COMPLICATION,Disease:bien chung nghiem trong ve than kinh mach mau mat hay than
+EV26ec458374,Disease:benh tieu duong type 2,PREVENTED_BY,Lifestyle:thay doi loi song
+EVb6ef5539c2,Disease:dai thao duong tuyp 2,HAS_COMPLICATION,Disease:ha glucose mau
+EVb54e32072b,Disease:dai thao duong tuyp 2,HAS_COMPLICATION,Disease:hon me nhiem toan lactic
+EV6a4ced50c1,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:thua can hay beo phi
+EVbd072de8a8,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:thua can hoac beo phi
+EV62658cd81b,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:loi song it van dong
+EVb377792447,Disease:dai thao duong tuyp 2,DIAGNOSED_BY,Test:duong huyet doi
+EV676d94a821,Disease:dai thao duong tuyp 2,DIAGNOSED_BY,Test:duong huyet doi
+EVbf8fb84ef5,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:boi loi
+EV321c1906bd,Disease:dai thao duong tuyp 2,PREVENTED_BY,Lifestyle:khong hut thuoc
+EVe980ed6481,Disease:tieu duong tuyp 1,HAS_RISK_FACTOR,RiskFactor:he mien dich pha huy te bao san xuat insulin
+EVdee5ad8124,Disease:dai thao duong tuyp 2,HAS_COMPLICATION,Disease:cao huyet ap
+EV5b5c108790,Disease:dai thao duong tuyp 2,HAS_RISK_FACTOR,RiskFactor:it van dong
+EV6e1a00d8ec,Disease:ha duong huyet,HAS_SYMPTOM,Symptom:met
+EV8490326d9e,Disease:ha duong huyet,HAS_RISK_FACTOR,Disease:suy tuyen thuong than
+EVe4665ba6d2,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:hut thuoc
+EV915c4ca29a,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:huyet ap cao
+EV29fa6c72e9,Disease:benh dong mach vanh,HAS_SYMPTOM,Symptom:dau that nguc
+EV192c228cf3,Disease:benh dong mach vanh,HAS_COMPLICATION,Disease:dau tim
+EV3052efbe1a,Disease:benh dong mach vanh,HAS_COMPLICATION,Disease:dot quy
+EVd6e42f655f,Disease:benh tim mach,HAS_COMPLICATION,Disease:con dau tim
+EV1435c55cfd,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:hut thuoc
+EVaf45ec30b8,Disease:benh tim mach,HAS_RISK_FACTOR,Disease:benh dong mach vanh
+EV91f2a73857,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:huyet ap cao
+EV70c854b1fa,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:huyet ap cao
+EVc8482688b9,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:loi song it van dong
+EV0a111344e6,Disease:benh tim mach,TREATED_BY,Lifestyle:khong hut thuoc
+EV637988f8dd,Disease:benh tim mach,HAS_RISK_FACTOR,RiskFactor:hut thuoc
+EVa44fd56257,Disease:benh tim mach,TREATED_BY,Lifestyle:bo thuoc la
+EV95c026d0ef,Disease:benh tim mach,HAS_DIETARY_CONTEXT,Lifestyle:qua oc cho
+EVf4e9bd2189,Disease:benh tim mach,HAS_DIETARY_CONTEXT,Lifestyle:dau olive
+EVeae9c2f092,Disease:benh tim mach,PREVENTED_BY,Lifestyle:boi loi
+EVced1a2976f,Disease:dai thao duong,HAS_SYMPTOM,Symptom:khat nuoc nhieu
+EV5cdab03468,Disease:dai thao duong,HAS_SYMPTOM,Symptom:thi luc mo
+EV79565e08f7,Disease:dai thao duong,HAS_SYMPTOM,Symptom:khat nuoc nhieu
+EV561574c60e,Disease:dai thao duong,HAS_SYMPTOM,Symptom:khat nuoc nhieu
+EVf041d31fc0,Disease:dai thao duong,HAS_COMPLICATION,Disease:benh vong mac tieu duong
+EV6352c1b583,Disease:tieu duong type 1,HAS_SYMPTOM,Symptom:giam can khong ly do
+EV851e8abf97,Disease:dai thao duong,HAS_SYMPTOM,Symptom:lau lanh vet thuong
+EVf27fb9ac1c,Disease:dai thao duong,HAS_COMPLICATION,Disease:benh vong mac tieu duong
+EV9fb1526ff3,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:it van dong
+EVfcbfcc4f36,Disease:dai thao duong,DIAGNOSED_BY,Test:duong huyet luc doi fpg
+EVabe9f00018,Disease:dai thao duong,HAS_SYMPTOM,Symptom:di tieu nhieu
+EV5f2fac3e04,Disease:dai thao duong,TREATED_BY,Lifestyle:che do an uong
+EV59db2d59f5,Disease:dai thao duong,DIAGNOSED_BY,Test:duong huyet luc doi fpg
+EV4dbb170038,Disease:dai thao duong type 2,TREATED_BY,Drug:semaglutide
+EV93862363b9,Disease:tieu duong thai ky,DIAGNOSED_BY,Test:xet nghiem dung nap glucose duong uong
+EVd6395f74a1,Disease:dai thao duong type 2,TREATED_BY,Drug:ozempic
+EV2f63070fdb,Disease:dai thao duong type 2,HAS_COMPLICATION,Disease:bien chung tim mach
+EVd4d5a0005d,Disease:dai thao duong type 2,HAS_COMPLICATION,Disease:bien chung than
+EV69cc1c5deb,Disease:dai thao duong,DIAGNOSED_BY,Test:xet nghiem hba1c
+EV535d28f82c,Disease:dai thao duong,DIAGNOSED_BY,Test:xet nghiem hba1c
+EVf422d7e2ce,Disease:dai thao duong,DIAGNOSED_BY,Test:xet nghiem hba1c
+EV6d5ef7fe9d,Disease:dai thao duong,HAS_SYMPTOM,Symptom:khat nuoc nhieu
+EV70f279e5e7,Disease:dai thao duong,HAS_SYMPTOM,Symptom:di tieu nhieu
+EV3beefe1b5f,Disease:dai thao duong,DIAGNOSED_BY,Test:xet nghiem hba1c
+EVe8fa7e6bf4,Disease:dai thao duong,DIAGNOSED_BY,Test:xet nghiem hba1c
+EV1718a67f9b,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:it van dong
+EV137bf414ea,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:tien su gia dinh mac tieu duong
+EV3a74d81b83,Disease:dai thao duong,DIAGNOSED_BY,Test:glucose ngau nhien
+EVcb3a4a2896,Disease:dai thao duong,DIAGNOSED_BY,Test:glucose ngau nhien
+EV94f1ac6b41,Disease:dai thao duong,DIAGNOSED_BY,Test:glucose luc doi
+EV10b242b499,Disease:dai thao duong,TREATED_BY,Lifestyle:dieu chinh loi song
+EVd7881ac6ec,Disease:tien tieu duong,TREATED_BY,Lifestyle:hoat dong the chat
+EV460b3d3c29,Disease:dai thao duong,PREVENTED_BY,Lifestyle:hoat dong the chat
+EV3204fb2d3d,Disease:dai thao duong,HAS_SYMPTOM,Symptom:di tieu nhieu lan
+EVcd862bd323,Disease:dai thao duong type 1,HAS_RISK_FACTOR,RiskFactor:tien su gia dinh
+EVcd028159e0,Disease:dai thao duong type 1,HAS_RISK_FACTOR,RiskFactor:nhiem virus coxsackie va rubella
+EVcc79941034,Disease:dai thao duong type 1,HAS_RISK_FACTOR,RiskFactor:nguoi duoi 30 tuoi
+EVebf1400729,Disease:dai thao duong type 1,HAS_RISK_FACTOR,RiskFactor:cac benh tu mien phoi hop
+EV6fd83738af,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:di truyen
+EV796fdf3c9b,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:tien su dai thao duong thai ky
+EVdb7a381817,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:che do an uong khong lanh manh
+EVc130c3a272,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:han che van dong
+EV6533aabbd3,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:beo phi
+EV90419fa133,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:hut thuoc
+EVbf7353774f,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:tuoi cao
+EV67497ae482,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:tang huyet ap
+EVa1156f7063,Disease:dai thao duong type 2,HAS_RISK_FACTOR,RiskFactor:roi loan dung nap glucose
+EV27c2ac2260,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:tap luyen the duc the thao
+EVf8745b9f93,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:van dong
+EV6180fd0a92,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:di bo nhanh
+EV2b6ed2d8f6,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:di bo cham
+EVade390d7ce,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:chay
+EV7e7231046b,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:boi
+EV1d40e09e7f,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:the duc nhip dieu
+EV196489cb51,Disease:cao huyet ap,PREVENTED_BY,Lifestyle:dap xe
+EVd5d876101b,Disease:benh tieu duong tuyp 2,HAS_COMPLICATION,Disease:bien chung benh ly tim mach
+EV97365b6c1c,Disease:dai thao duong,HAS_COMPLICATION,Disease:cac benh ly vong mac
+EV030ede0913,Disease:benh dai thao duong type 2,HAS_RISK_FACTOR,Disease:khang insulin
+EV1ad6f44d5b,Disease:dai thao duong,HAS_RISK_FACTOR,RiskFactor:do tuoi tren 40
+EVeef8aec1ad,Disease:dai thao duong type 2,TREATED_BY,DrugClass:thuoc dong van thu the glp 1
+EVd931169a17,Disease:cao huyet ap,HAS_RISK_FACTOR,RiskFactor:beo phi
+EVc0ad4b0ac6,Disease:cao huyet ap,HAS_RISK_FACTOR,RiskFactor:an uong khong khoa hoc
+EV83c7652c0a,Disease:cao huyet ap,HAS_RISK_FACTOR,RiskFactor:stress
+EV5f5640aefe,Disease:cao huyet ap,HAS_RISK_FACTOR,RiskFactor:di truyen
+EVb74c23b8fe,Disease:huyet ap cao,HAS_COMPLICATION,Disease:benh tim
+EV759bf43172,Disease:huyet ap cao,HAS_COMPLICATION,Disease:dot quy
+EV9af8741389,Disease:cao huyet ap,HAS_RISK_FACTOR,RiskFactor:beo phi
+EVe9f62715a3,Disease:cao huyet ap,TREATED_BY,Lifestyle:giam can
+EV6067dcb2e4,Disease:cao huyet ap,TREATED_BY,Lifestyle:dieu chinh che do an uong
+EV032251e551,Disease:huyet ap cao,HAS_RISK_FACTOR,RiskFactor:tien su gia dinh ban mac benh huyet ap cao
+EV761a037cae,Disease:huyet ap cao,HAS_RISK_FACTOR,RiskFactor:di truyen
+EV022f06ace1,Disease:huyet ap cao,HAS_RISK_FACTOR,RiskFactor:che do an uong toi te
+EVf07e6f7f30,Disease:huyet ap cao,HAS_RISK_FACTOR,RiskFactor:khong tap the duc
+EV1dfa72b016,Disease:cao huyet ap,HAS_RISK_FACTOR,RiskFactor:mach mau it co dan
+EV7db44d2438,Disease:huyet ap cao,HAS_RISK_FACTOR,RiskFactor:chung toc my goc phi
+EVdee1658133,Disease:huyet ap cao,HAS_RISK_FACTOR,RiskFactor:do tuoi
+EV29ab3723b3,Disease:dai thao duong,HAS_DIETARY_CONTEXT,Lifestyle:lac
+EV963c2045e6,Disease:dai thao duong,HAS_DIETARY_CONTEXT,Lifestyle:dau oliu
+EV92c103a556,Disease:benh tieu duong type 2,HAS_RISK_FACTOR,RiskFactor:beo phi
+EV2c0b2c7669,Disease:benh tieu duong type 2,HAS_RISK_FACTOR,RiskFactor:tuoi tac
+EVa9b1235dcc,Disease:dai thao duong,HAS_COMPLICATION,Disease:suy than man tinh
+EV36b82d0025,Disease:dai thao duong,HAS_COMPLICATION,Disease:suy than man tinh
+EV46409b524d,Disease:dai thao duong,PREVENTED_BY,Lifestyle:kiem soat cang thang
+EV4cb49748e4,Disease:dai thao duong,PREVENTED_BY,Lifestyle:boi loi
+EV16a18c2ce0,Disease:dai thao duong type 2,TREATED_BY,Drug:metformin
+EVa2b4bb7b68,Drug:metformin,CONTRAINDICATED_IN,Disease:nhiem acid ceton do dai thao duong
+EVbfdcca7a50,Drug:dorocron mr 30mg,HAS_ACTIVE_INGREDIENT,Drug:gliclazid
+EV46d6d5fa5f,Disease:dai thao duong type 2,TREATED_BY,Drug:gliclazide
+EV5fef94cc51,Drug:gliclazide,HAS_SIDE_EFFECT,SideEffect:noi may day
+EVb725e595ed,Drug:gliclazid,HAS_SIDE_EFFECT,SideEffect:ha duong huyet
+EVf12e37739f,Drug:gliclazid,HAS_PRECAUTION,Precaution:suy thuong than
+EVd7afa430d1,Drug:gliclazid,HAS_PRECAUTION,Precaution:suy tuyen yen
+EVa05900b708,Drug:gliclazid,HAS_PRECAUTION,Precaution:suy than nang
+EVef01b9d136,Drug:gliclazid,HAS_PRECAUTION,Precaution:suy gan co the lam thay doi duoc dong hoac duoc luc cua gliclazid
+EV3a7237eb73,Disease:dai thao duong typ 2,TREATED_BY,Drug:dapagliflozin

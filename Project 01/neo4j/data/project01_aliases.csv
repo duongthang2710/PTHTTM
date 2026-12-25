@@ -1,0 +1,855 @@
+id,alias
+Disease:dai thao duong,Đái tháo đường
+Disease:dai thao duong,Tiểu đường
+Disease:dai thao duong,Bệnh đái tháo đường
+Disease:dai thao duong,Bệnh tiểu đường
+RiskFactor:thieu san xuat insulin cua tuy,Thiếu sản xuất insulin của tuỵ
+RiskFactor:tac dung insulin khong hieu qua,Tác dụng insulin không hiệu quả
+RiskFactor:di truyen,Di truyền
+Disease:dai thao duong tuyp 1,Đái tháo đường tuýp 1
+Disease:dai thao duong tuyp 1,Tiểu đường tuýp 1
+Disease:dai thao duong tuyp 1,Đái tháo đường týp 1
+Disease:dai thao duong tuyp 1,Tiểu đường type 1
+Disease:dai thao duong tuyp 1,Đái tháo đường type 1
+RiskFactor:te bao beta cua tuyen tuy bi pha huy,Tế bào beta của tuyến tụy bị phá hủy
+RiskFactor:nguoi tre,Người trẻ
+Disease:dai thao duong tuyp 2,Đái tháo đường tuýp 2
+Disease:dai thao duong tuyp 2,Bệnh tiểu đường type 2
+Disease:dai thao duong tuyp 2,Tiểu đường tuýp 2
+Disease:dai thao duong tuyp 2,Tiểu đường type 2
+Disease:dai thao duong tuyp 2,Đái tháo đường type 2
+Disease:dai thao duong tuyp 2,Bệnh tiểu đường tuýp 2
+Disease:dai thao duong tuyp 2,Bệnh đái tháo đường type 2
+Disease:dai thao duong tuyp 2,Đái tháo đường týp 2
+RiskFactor:nguoi lon tuoi,Người lớn tuổi
+RiskFactor:tren 40 tuoi,Trên 40 tuổi
+RiskFactor:tren 40 tuoi,Độ tuổi trên 40
+RiskFactor:khang insulin,Đề kháng insulin
+RiskFactor:khang insulin,Kháng insulin
+PhysiologicalContext:estrogen va progesterone trong thai ky,Estrogen và progesterone trong thai kỳ
+Target:thu the insulin,Thụ thể insulin
+Disease:dai thao duong thu phat,Đái tháo đường thứ phát
+RiskFactor:gen bi khiem khuyet,Gen bị khiếm khuyết
+Disease:mot so benh ly noi khoa gay dai thao duong thu phat,Một số bệnh lý nội khoa gây đái tháo đường thứ phát
+RiskFactor:su dung thuoc su dung hoa chat nhu glucocorticoid,"Sử dụng thuốc, sử dụng hoá chất như glucocorticoid"
+RiskFactor:dieu tri hiv aids,Điều trị HIV/AIDS
+RiskFactor:sau cay ghep mo,Sau cấy ghép mô
+Symptom:an nhieu,Ăn nhiều
+Symptom:uong nhieu,Uống nhiều
+Symptom:tieu nhieu,Tiểu nhiều
+Symptom:tieu nhieu,Đi tiểu nhiều
+Symptom:sut can nhieu,Sụt cân nhiều
+Symptom:met moi,Mệt mỏi
+Symptom:met moi,Mệt
+Symptom:buon ngu,Buồn ngủ
+Disease:ton thuong than kinh,Tổn thương thần kinh
+Symptom:te hoac dau o chan,Tê hoặc đau ở chân
+Symptom:khat nuoc hon binh thuong,Khát nước hơn bình thường
+Symptom:di tieu thuong xuyen hon,Đi tiểu thường xuyên hơn
+Disease:hon me nhiem toan,Hôn mê nhiễm toan
+Disease:ha duong huyet,Hạ glucose máu
+Disease:ha duong huyet,Hạ đường huyết
+Disease:hon me nhiem toan acid lactic,Hôn mê nhiễm toan acid lactic
+Disease:hon me nhiem toan acid lactic,Hôn mê nhiễm toan Lactic
+Disease:nhiem trung da,Nhiễm trùng da
+Disease:lao phoi,Lao phổi
+Disease:viem tuy xuong,Viêm tuỷ xương
+Disease:benh mach vanh,Bệnh mạch vành
+Disease:benh mach vanh,Bệnh động mạch vành
+Disease:benh mach mau nao,Bệnh mạch máu não
+Disease:benh mach mau ngoai vi,Bệnh mạch máu ngoại vi
+Disease:benh ly ban chan,Bệnh lý bàn chân
+Disease:benh vong mac,Bệnh lý võng mạc
+Disease:benh vong mac,Bệnh võng mạc
+Disease:benh vong mac,Các bệnh lý võng mạc
+Disease:duc thuy tinh the,Đục thuỷ tinh thể
+Disease:duc thuy tinh the,Đục thủy tinh thể
+Disease:glaucom,Glaucom
+Disease:ton thuong cau than,Tổn thương cầu thận
+Disease:bien chung than kinh ngoai vi,Biến chứng thần kinh ngoại vi
+RiskFactor:tien su gia dinh co bo me anh chi em ruot con mac benh tieu duong,"Tiền sử gia đình có bố mẹ, anh chị em ruột, con mắc bệnh tiểu đường"
+RiskFactor:tien su ban than tung bi tieu duong thai ky,Tiền sử bản thân từng bị tiểu đường thai kỳ
+RiskFactor:tien su benh tim mach do xo vua dong mach,Tiền sử bệnh tim mạch do xơ vữa động mạch
+RiskFactor:tang huyet ap,Tăng huyết áp
+RiskFactor:tang huyet ap,Huyết áp cao
+RiskFactor:it hoat dong the luc,Ít hoạt động thể lực
+RiskFactor:it hoat dong the luc,Lối sống ít vận động
+RiskFactor:it hoat dong the luc,Ít vận động
+RiskFactor:thua can beo phi,"Thừa cân, béo phì"
+RiskFactor:thua can beo phi,Thừa cân hoặc béo phì
+RiskFactor:thua can beo phi,Thừa cân hay béo phì
+RiskFactor:bi roi loan dung nap duong hay roi loan duong huyet doi,Bị rối loạn dung nạp đường hay rối loạn đường huyết đói
+Disease:hoi chung buong trung da nang,Hội chứng buồng trứng đa nang
+RiskFactor:thua can,Thừa cân
+RiskFactor:tien su gia dinh mac benh tieu duong,Tiền sử gia đình mắc bệnh tiểu đường
+RiskFactor:tien su gia dinh mac benh tieu duong,Tiền sử gia đình có người mắc bệnh tiểu đường
+RiskFactor:tien su gia dinh mac benh tieu duong,Tiền sử gia đình mắc tiểu đường
+Disease:roi loan dung nap glucose,Rối loạn dung nạp glucose
+RiskFactor:tuoi 45,Tuổi ≥ 45
+RiskFactor:tien su co suy giam dieu hoa glucose,Tiền sử có suy giảm điều hòa glucose
+RiskFactor:dai thao duong thai ki hoac can nang sau sinh 4 1 kg,"Đái tháo đường thai kì hoặc cân nặng sau sinh > 4,1 kg"
+RiskFactor:tien su tang huyet ap benh tim mach,"Tiền sử tăng huyết áp, bệnh tim mạch"
+RiskFactor:roi loan lipid mau,Rối loạn lipid máu
+RiskFactor:nguoi chung toc da den nguoi tay ba nha nguoi my goc a hoac goc an do,"Người chủng tộc da đen, người Tây Ba Nha, người Mỹ gốc Á hoặc gốc Ấn Độ"
+RiskFactor:hut thuoc la,Hút thuốc lá
+RiskFactor:hut thuoc la,Hút thuốc
+RiskFactor:beo phi,Béo phì
+Test:dinh luong glucose huyet tuong,Định lượng glucose huyết tương
+Test:duong huyet bat ky,Đường huyết bất kỳ
+Test:duong huyet bat ky,Xét nghiệm đường huyết ở thời điểm bất kỳ
+Test:duong huyet bat ky,Đường huyết ở thời điểm bất kỳ
+Test:duong huyet bat ky,Glucose ngẫu nhiên
+Test:duong huyet luc doi,Đường huyết lúc đói
+Test:duong huyet luc doi,Xét nghiệm đường huyết lúc đói
+Test:duong huyet luc doi,Đường huyết đói
+Test:duong huyet luc doi,Đường huyết lúc đói (FPG)
+Test:duong huyet luc doi,Glucose lúc đói
+Test:nghiem phap dung nap glucose,Nghiệm pháp dung nạp glucose
+Test:hba1c,Định lượng HbA1c
+Test:hba1c,HbA1c
+Test:hba1c,Xét nghiệm HbA1c
+Test:hba1c,HbA1C
+Disease:roi loan duong huyet luc doi,Rối loạn đường huyết lúc đói
+Disease:dung nap binh thuong,Dung nạp bình thường
+Disease:tien dai thao duong hoac nguy co dai thao duong,Tiền đái tháo đường hoặc nguy cơ đái tháo đường
+Lifestyle:che do an dinh duong,Chế độ ăn – dinh dưỡng
+Lifestyle:van dong the luc,Vận động thể lực
+Lifestyle:van dong the luc,Hoạt động thể chất
+DrugClass:insulin,Insulin
+DrugClass:sulfonylureas,Sulfonylureas
+Drug:repaglinide,Repaglinide
+Drug:nateglinide,Nateglinide
+Drug:metformin,Metformin
+Drug:troglitazone,Troglitazone
+Drug:rosiglitazone,Rosiglitazone
+Drug:pioglitazone,Pioglitazone
+Drug:alogliptin,Alogliptin
+Drug:linagliptin,Linagliptin
+Drug:saxagliptin,Saxagliptin
+Drug:sitagliptin,Sitagliptin
+Drug:canagliflozin,Canagliflozin
+Drug:dapagliflozin,Dapagliflozin
+Drug:empagliflozin,Empagliflozin
+Drug:liraglutide,Liraglutide
+Drug:dulaglutide,Dulaglutide
+Drug:albiglutide,Albiglutide
+Drug:pramlintide,Pramlintide
+Drug:insulin,Insulin
+Lifestyle:duy tri loi song tich cuc,Duy trì lối sống tích cực
+Lifestyle:han che su cang thang,Hạn chế sự căng thẳng
+Lifestyle:tang cuong van dong the luc phu hop,Tăng cường vận động thể lực phù hợp
+Lifestyle:dieu chinh che do an uong hop ly,Điều chỉnh chế độ ăn uống hợp lý
+Lifestyle:thuong xuyen tap luyen the duc nang cao suc khoe duy tri can nang hop ly,"Thường xuyên tập luyện thể dục nâng cao sức khoẻ, duy trì cân nặng hợp lý"
+Lifestyle:bo thuoc la tranh uong nhieu ruou bia,"Bỏ thuốc lá, tránh uống nhiều rượu bia"
+Symptom:khat nuoc lien tuc,Khát nước liên tục
+Symptom:buon non,Buồn nôn
+Symptom:chan tay te bi,Chân tay tê bì
+Symptom:giam can khong ro nguyen nhan,Giảm cân không rõ nguyên nhân
+Symptom:nhin mo,Mờ mắt
+Symptom:nhin mo,Nhìn mờ
+Symptom:nhin mo,Thị lực mờ
+Symptom:vet thuong lau lanh,Vết thương khó lành
+Symptom:vet thuong lau lanh,Vết thương lâu lành
+Symptom:vet thuong lau lanh,Lâu lành vết thương
+Lifestyle:che do an,Chế độ ăn
+Lifestyle:che do an,Chế độ ăn uống
+Lifestyle:luyen tap,Luyện tập
+Disease:xo vua dong mach,Xơ vữa động mạch
+Disease:tang huyet ap,Cao huyết áp
+Disease:tang huyet ap,Tăng huyết áp
+Disease:tang huyet ap,Huyết áp cao
+Disease:nhoi mau co tim,Nhồi máu cơ tim
+Disease:dot quy,Đột quỵ
+Disease:dai thao duong tuyp 2 nhe,Đái tháo đường tuýp 2 nhẹ
+Lifestyle:duy tri can nang hop ly,Duy trì cân nặng hợp lý
+Lifestyle:che do an uong lanh manh,Chế độ ăn uống lành mạnh
+Lifestyle:tap the duc thuong xuyen,Tập thể dục thường xuyên
+Disease:dai thao duong trong thai ky,Đái tháo đường trong thai kỳ
+Disease:tien san giat,Tiền sản giật
+Disease:sinh mo,Sinh mổ
+Disease:tieu duong thai ky,Tiểu đường thai kỳ
+Disease:sinh non,Sinh non
+Disease:thai to,Thai to
+RiskFactor:he mien dich tan cong te bao tuy,Hệ miễn dịch tấn công tế bào tụy
+RiskFactor:thieu mot phan hoac hoan toan hormone insulin,Thiếu một phần hoặc hoàn toàn hormone insulin
+Symptom:khat nuoc,Khát nước
+Symptom:sut can,Sụt cân
+Symptom:sut can,Sút cân
+Symptom:yeu suc,Yếu sức
+Symptom:tieu dam,Tiểu dầm
+Disease:nhiem toan ceton,Nhiễm toan ceton
+Disease:benh vong mac do tieu duong,Bệnh võng mạc do tiểu đường
+Disease:benh vong mac do tieu duong,Bệnh võng mạc tiểu đường
+Disease:benh than do dai thao duong,Bệnh thận do đái tháo đường
+Disease:roi loan cam giac,Rối loạn cảm giác
+Disease:giam thi luc,Giảm thị lực
+RiskFactor:tu khang the,Tự kháng thể
+RiskFactor:bat thuong mien dich,Bất thường miễn dịch
+RiskFactor:tien su gia dinh mac tieu duong tuyp 1,Tiền sử gia đình mắc tiểu đường tuýp 1
+RiskFactor:do tuoi,Độ tuổi
+RiskFactor:mac mot so benh tu mien khac,Mắc một số bệnh tự miễn khác
+RiskFactor:tiep xuc voi mot so virus nhu rubella hoac cytomegalovirus,Tiếp xúc với một số virus như rubella hoặc cytomegalovirus
+Test:glucose huyet tuong sau 2 gio lam nghiem phap dung nap glucose duong uong,Xét nghiệm glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp glucose đường uống
+Test:glucose huyet tuong sau 2 gio lam nghiem phap dung nap glucose duong uong,Glucose huyết tương sau 2 giờ làm nghiệm pháp dung nạp glucose đường uống
+Test:glucose huyet tuong sau 2 gio lam nghiem phap dung nap glucose duong uong,Xét nghiệm glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp glucose đường uống (OGTT)
+Test:dinh luong nong do insulin mau,Định lượng nồng độ insulin máu
+Test:peptid c,Peptid C
+Test:nghiem phap glucagon,Nghiệm pháp glucagon
+Test:xet nghiem tu khang the ica gada ia 2a iaa,"Xét nghiệm tự kháng thể (ICA, GADA, IA - 2A, IAA)"
+Drug:insulin ngoai sinh,Insulin ngoại sinh
+Lifestyle:an uong dieu do,Ăn uống điều độ
+Lifestyle:tap the duc,Tập luyện thể dục
+Lifestyle:tap the duc,Luyện tập thể dục
+Lifestyle:tap the duc,Tập thể dục
+Lifestyle:khong hut thuoc la,Không hút thuốc lá
+Lifestyle:khong hut thuoc la,Không hút thuốc
+Lifestyle:khong dung chat kich thich,Không dùng chất kích thích
+Lifestyle:chia thanh nhieu bua an,Chia thành nhiều bữa ăn
+Test:theo doi duong huyet,Theo dõi đường huyết
+Lifestyle:thuc hien loi song lanh manh,Thực hiện lối sống lành mạnh
+RiskFactor:tuyen tuy khong the san xuat du insulin,Tuyến tụy không thể sản xuất đủ insulin
+Disease:bien chung nghiem trong ve than kinh mach mau mat hay than,"Biến chứng nghiêm trọng về thần kinh, mạch máu, mắt hay thận"
+Lifestyle:thay doi loi song,Thay đổi lối sống
+Lifestyle:thay doi loi song,Điều chỉnh lối sống
+Disease:ton thuong o nhieu co quan nhu tim va mach mau than mat than kinh,"Tổn thương ở nhiều cơ quan như tim và mạch máu, thận, mắt, thần kinh"
+Symptom:gay nhieu,Gầy nhiều
+Symptom:te hai ban tay hay hai ban chan,Tê hai bàn tay hay hai bàn chân
+Disease:roi loan lipid mau,Rối loạn lipid máu
+Disease:benh ly than kinh,Bệnh lý thần kinh
+Disease:hon me nhiem toan ceton,Hôn mê nhiễm toan ceton
+Disease:hon me tang glucose mau khong nhiem toan ceton,Hôn mê tăng glucose máu không nhiễm toan ceton
+Disease:cac benh nhiem trung cap,Các bệnh nhiễm trùng cấp
+Disease:benh than,Bệnh thận
+Disease:dau that nguc va nhoi mau co tim,Đau thắt ngực và nhồi máu cơ tim
+Disease:thieu mau nao thoang qua va dot quy,Thiếu máu não thoáng qua và đột quỵ
+Disease:benh dong mach ngoai bien,Bệnh động mạch ngoại biên
+RiskFactor:yeu to gen,Yếu tố gen
+RiskFactor:lon tuoi,Lớn tuổi
+RiskFactor:tuoi tren 35,Tuổi trên 35
+RiskFactor:tien su gia dinh co nguoi than truc he mac dai thao duong type 2,Tiền sử gia đình có người thân trực hệ mắc đái tháo đường type 2
+RiskFactor:tien su tien dai thao duong,Tiền sử tiền đái tháo đường
+RiskFactor:dai thao duong thai ki hoac can nang tre sau sinh hon 4 1 kg,"Đái tháo đường thai kì hoặc cân nặng trẻ sau sinh hơn 4,1 kg"
+RiskFactor:tien su benh tim mach,Tiền sử bệnh tim mạch
+RiskFactor:chung toc hoac dan toc phi tay ban nha my goc a hoac my da do,"Chủng tộc hoặc dân tộc Phi, Tây Ban Nha, Mỹ gốc Á hoặc Mỹ da đỏ"
+Disease:benh gan nhiem mo,Bệnh gan nhiễm mỡ
+RiskFactor:nhiem hiv,Nhiễm HIV
+Test:duong huyet sau dung nap 75g duong,Đường huyết sau dung nạp 75g đường
+DrugClass:su,SU
+DrugClass:tzd,TZD
+DrugClass:sglt2,SGLT2
+DrugClass:dpp 4i,DPP-4i
+DrugClass:uc che glp 1,Ức chế GLP-1
+Lifestyle:han che an qua nhieu thuc pham chua cacbonhydrat nhu trai cay say kho sau rieng mit nhan vai,"Hạn chế ăn quá nhiều thực phẩm chứa cacbonhydrat như: Trái cây sấy khô, sầu riêng, mít, nhãn, vải"
+Lifestyle:tap the duc vua suc it nhat 30 phut moi ngay trong it nhat 5 ngay moi tuan khong ngung tap trong 2 ngay lien tuc,"Tập thể dục vừa sức ít nhất 30 phút mỗi ngày trong ít nhất 5 ngày mỗi tuần, không ngừng tập trong 2 ngày liên tục"
+Lifestyle:duy tri chi so bmi duoi 23kg m2,Duy trì chỉ số BMI dưới 23kg/m2
+Lifestyle:tang cuong cac hoat dong the luc,Tăng cường các hoạt động thể lực
+Lifestyle:kiem soat can nang,Kiểm soát cân nặng
+Lifestyle:tang cuong hoat dong the luc,Tăng cường hoạt động thể lực
+Lifestyle:di bo nhanh,Đi bộ nhanh
+Lifestyle:boi,Bơi lội
+Lifestyle:boi,Bơi
+Lifestyle:dap xe,Đạp xe
+Lifestyle:tap luyen it nhat 30 phut moi ngay,Tập luyện ít nhất 30 phút mỗi ngày
+Lifestyle:tap luyen it nhat 150 phut moi tuan,Tập luyện ít nhất 150 phút mỗi tuần
+Lifestyle:cac bai tap co cuong do manh mang tinh doi khang nhu da banh chay bo it nhat 2 den 3 lan tuan,"Các bài tập có cường độ mạnh mang tính đối kháng như đá bánh, chạy bộ,… ít nhất 2 đến 3 lần/tuần"
+Lifestyle:rut ngan thoi gian cua cac hoat dong tinh tai,Rút ngắn thời gian của các hoạt động tĩnh tại
+Lifestyle:dung day di lai tro chuyen,"Đứng dậy, đi lại trò chuyện"
+Lifestyle:hoat dong van dong nhe nhang,Hoạt động vận động nhẹ nhàng
+Lifestyle:dau o liu,Dầu ô liu
+Lifestyle:dau o liu,Dầu olive
+Lifestyle:dau o liu,Dầu ô-liu
+Lifestyle:dau o liu,Dầu oliu
+Lifestyle:dau huong duong,Dầu hướng dương
+Lifestyle:dau hat cai,Dầu hạt cải
+Lifestyle:cac loai hat,Các loại hạt
+Lifestyle:hanh nhan,Hạnh nhân
+Lifestyle:dau phong,Đậu phộng
+Lifestyle:dau phong,Lạc
+Lifestyle:dau nanh,Đậu nành
+Lifestyle:hat bi ngo,Hạt bí ngô
+Lifestyle:ca hoi,Cá hồi
+Lifestyle:ca thu,Cá thu
+Lifestyle:ca moi,Cá mòi
+Lifestyle:ca ngu,Cá ngừ
+Lifestyle:an nhieu rau xanh,Ăn nhiều rau xanh
+Lifestyle:rau xanh,Rau xanh
+Lifestyle:ca chua,Cà chua
+Lifestyle:ot chuong,Ớt chuông
+Lifestyle:rau ngot,Rau ngót
+Lifestyle:bong cai,Bông cải
+Lifestyle:sup lo,Súp lơ
+Lifestyle:cai thia,Cải thìa
+Lifestyle:dau ga,Đậu gà
+Lifestyle:dau lang,Đậu lăng
+Lifestyle:cac loai ngu coc nguyen hat,Các loại ngũ cốc nguyên hạt
+Lifestyle:che do an giau chat xo,Chế độ ăn giàu chất xơ
+Lifestyle:ngung hut thuoc la,Bỏ hút thuốc
+Lifestyle:ngung hut thuoc la,Bỏ thuốc lá
+Lifestyle:ngung hut thuoc la,Ngừng hút thuốc lá
+Lifestyle:uong ruou hay bia trong gioi han cho phep,Uống rượu hay bia trong giới hạn cho phép
+RiskFactor:he mien dich pha huy te bao san xuat insulin,Hệ miễn dịch phá hủy tế bào sản xuất insulin
+Disease:benh tim,Bệnh tim
+Disease:suy than,Suy thận
+Symptom:an nhieu nhung van mau doi,Ăn nhiều nhưng vẫn mau đói
+Symptom:uong nuoc nhieu nhung van mau khat,Uống nước nhiều nhưng vẫn mau khát
+Symptom:di tieu thuong xuyen dac biet la vao ban dem,"Đi tiểu thường xuyên, đặc biệt là vào ban đêm"
+Symptom:dau va te o chan hoac tay,Đau và tê ở chân hoặc tay
+Symptom:sut can khong ro nguyen nhan,Sụt cân không rõ nguyên nhân
+Symptom:thuong xuyen nhiem trung,Thường xuyên nhiễm trùng
+Symptom:te hoac ngua ran o ban tay hoac ban chan,Tê hoặc ngứa ran ở bàn tay hoặc bàn chân
+Symptom:cac vung da tren co the bi sam den thuong la o nach va co dau gai den,"Các vùng da trên cơ thể bị sạm đen, thường là ở nách và cổ (dấu gai đen)"
+Drug:thuoc uong,Thuốc uống
+Test:xet nghiem mau,Xét nghiệm máu
+Test:duong huyet,Đường huyết
+Disease:ha duong huyet co trieu chung lam sang kem theo,Hạ đường huyết có triệu chứng lâm sàng kèm theo
+Test:khoang duong huyet thuong gap khi co trieu chung,Khoảng đường huyết thường gặp khi có triệu chứng
+Symptom:dau dau,Đau đầu
+Symptom:chong mat,Chóng mặt
+Symptom:va mo hoi,Vã mồ hôi
+Symptom:da xanh,Da xanh
+Symptom:hoi hop,Hồi hộp
+Symptom:trong nguc,Trống ngực
+Symptom:run tay,Run tay
+Symptom:cam giac lanh,Cảm giác lạnh
+Symptom:tang tiet nuoc bot,Tăng tiết nước bọt
+Symptom:cam giac doi,Cảm giác đói
+Symptom:dau vung thuong vi,Đau vùng thượng vị
+Symptom:di ngoai,Đi ngoài
+Symptom:co giat,Co giật
+Symptom:dau hieu than kinh khu tru liet nguoi,Dấu hiệu thần kinh khu trú: Liệt ½ người
+Symptom:ton thuong than kinh so,Tổn thương thần kinh sọ
+Symptom:roi loan cam giac van dong,Rối loạn cảm giác vận động
+Symptom:hoi chung tieu nao,Hội chứng tiểu não
+Symptom:nhin doi,Nhìn đôi
+Symptom:kich dong,Kích động
+Symptom:hung du,Hung dữ
+Symptom:noi cuoi vo co,Nói cười vô cớ
+Symptom:roi loan nhan cach,Rối loạn nhân cách
+Symptom:ao giac,Ảo giác
+Symptom:ao khuu,Ảo khứu
+Disease:hon me ha duong huyet,Hôn mê hạ đường huyết
+Disease:hoi chung bo thap,Hội chứng bó tháp
+Disease:dai thao duong phu thuoc insulin,Đái tháo đường phụ thuộc insulin
+Disease:dai thao duong khong phu thuoc insulin,Đái tháo đường không phụ thuộc insulin
+Disease:suy gan,Suy gan
+Disease:insulinoma u tiet insulin,Insulinoma (u tiết insulin)
+Disease:u ngoai tuy cac khoi u fibrosarcoma neurofibroma o nguc bung sau phuc mac,"U ngoại tụy: Các khối u fibrosarcoma, neurofibroma ở ngực, bụng, sau phúc mạc"
+Disease:leucemie,Leucemie
+Disease:ung thu buong trung,Ung thư buồng trứng
+Disease:ung thu gan,Ung thư gan
+Disease:ung thu than,Ung thư thận
+Disease:ung thu phoi,Ung thư phổi
+Disease:viem gan virus,Viêm gan virus
+Disease:xo gan,Xơ gan
+Disease:viem gan do nhiem trung,Viêm gan do nhiễm trùng
+Disease:suy thuong than,Suy thượng thận
+Disease:suy thuong than,Suy tuyến thượng thận
+Disease:suy thuy truoc tuyen yen,Suy thùy trước tuyến yên
+Disease:suy giap,Suy giáp
+Disease:suy tim,Suy tim
+Disease:nhiem trung nang,Nhiễm trùng nặng
+Disease:suy tuyen yen,Suy tuyến yên
+RiskFactor:nghien ruou bia,"Nghiện rượu, bia"
+Disease:khoi u co nguon goc lien quan den insulin o tuyen tuy,Khối u có nguồn gốc liên quan đến insulin ở tuyến tụy
+RiskFactor:dang dieu tri tieu duong,Đang điều trị tiểu đường
+Disease:viem gan,Viêm gan
+Test:luong duong trong mau,Lượng đường trong máu
+Lifestyle:ngam keo,Ngậm kẹo
+Lifestyle:uong nuoc trai cay ngot,Uống nước trái cây ngọt
+Drug:uong vien glucose,Uống viên glucose
+Lifestyle:che do an uong dinh duong va khoa hoc,Chế độ ăn uống dinh dưỡng và khoa học
+Lifestyle:van dong thuong xuyen,Vận động thường xuyên
+Symptom:run ray,Run rẩy
+Symptom:cam giac doi con cao,Cảm giác đói cồn cào
+RiskFactor:dieu tri tieu duong kem an uong khong day du,Điều trị tiểu đường kèm ăn uống không đầy đủ
+Disease:benh ly ve gan,Bệnh lý về gan
+Symptom:va mo hoi lanh,Vã mồ hôi lạnh
+Symptom:run ray hoac cam giac yeu nguoi met moi,"Run rẩy hoặc cảm giác yếu người, mệt mỏi"
+Symptom:chong mat hoac cam giac ngat xiu,Chóng mặt hoặc cảm giác ngất xỉu
+Symptom:tim dap nhanh hoac hoi hop,Tim đập nhanh hoặc hồi hộp
+Symptom:kho tap trung hoac lu lan,Khó tập trung hoặc lú lẫn
+Disease:hon me,Hôn mê
+Disease:co giat,Co giật
+Disease:ton thuong tai nao bo,Tổn thương tại não bộ
+Lifestyle:nuoc trai cay,Nước trái cây
+Lifestyle:nuoc ngot co duong,Nước ngọt có đường
+Lifestyle:vien duong nho,Viên đường nhỏ
+Lifestyle:muong mat ong,Muỗng mật ong
+Lifestyle:vai mieng keo,Vài miếng kẹo
+Lifestyle:ly sua,Ly sữa
+Lifestyle:banh mi,Bánh mì
+Lifestyle:banh quy,Bánh quy
+Disease:benh tim mach,Bệnh tim mạch
+RiskFactor:cholesterol cao,Cholesterol cao
+RiskFactor:che do an uong khong lanh manh,Chế độ ăn uống không lành mạnh
+RiskFactor:luoi van dong,Lười vận động
+Symptom:dau that nguc,Đau thắt ngực
+Disease:dau tim,Đau tim
+Disease:dau tim,Cơn đau tim
+Lifestyle:loi song lanh manh,Lối sống lành mạnh
+Symptom:kho tho,Khó thở
+Symptom:cuc ky met moi,Cực kỳ mệt mỏi
+Symptom:dau nguc,Đau ngực
+Symptom:tuc nguc,Tức ngực
+Symptom:kho chiu o nguc,Khó chịu ở ngực
+Symptom:dau o co,Đau ở cổ
+Symptom:dau o ham,Đau ở hàm
+Symptom:dau o co hong,Đau ở cổ họng
+Symptom:dau o vung bung tren,Đau ở vùng bụng trên
+Symptom:dau o lung,Đau ở lưng
+Symptom:te o chan,Tê ở chân
+Symptom:yeu o chan,Yếu ở chân
+Symptom:lanh o chan,Lạnh ở chân
+Symptom:te o tay,Tê ở tay
+Symptom:yeu o tay,Yếu ở tay
+Symptom:lanh o tay,Lạnh ở tay
+Symptom:dau hoac kho chiu o nguc,Đau hoặc khó chịu ở ngực
+Symptom:ngat xiu,Ngất xỉu
+Symptom:gan ngat xiu,Gần ngất xỉu
+Symptom:cam thay rung trong long nguc,Cảm thấy rung trong lồng ngực
+Symptom:cam giac lang lang,Cảm giác lâng lâng
+Symptom:da hoac moi xanh xam hoac xanh xao tim tai,Da hoặc môi xanh xám hoặc xanh xao (tím tái)
+Symptom:sung o chan vung bung hoac cac vung xung quanh mat,"Sưng ở chân, vùng bụng hoặc các vùng xung quanh mắt"
+Disease:di tat tim bam sinh o tre em,Dị tật tim bẩm sinh ở trẻ em
+Symptom:tre so sinh kho tho khi bu dan den cham tang can,Trẻ sơ sinh khó thở khi bú dẫn đến chậm tăng cân
+Symptom:de bi hut hoi met moi khi tap the duc hoac hoat dong,"Dễ bị hụt hơi, mệt mỏi khi tập thể dục hoặc hoạt động"
+Symptom:sung ban tay mat ca chan hoac ban chan,"Sưng bàn tay, mắt cá chân hoặc bàn chân"
+Symptom:chong mat choang vang va ngat xiu,"Chóng mặt, choáng váng và ngất xỉu"
+Symptom:cam thay kho tho khi hoat dong hoac khi nghi ngoi vao ban dem khi co gang ngu hoac thuc day kho tho,"Cảm thấy khó thở khi hoạt động hoặc khi nghỉ ngơi, vào ban đêm khi cố gắng ngủ hoặc thức dậy khó thở"
+Symptom:nhip tim bat thuong cam thay nhanh dap thinh thich hoac rung bat thuong,"Nhịp tim bất thường, cảm thấy nhanh, đập thình thịch hoặc rung bất thường"
+Symptom:sung chan mat ca chan hoac ban chan,"Sưng chân, mắt cá chân hoặc bàn chân"
+Symptom:nhip tim khong deu,Nhịp tim không đều
+Symptom:sung ban chan hoac mat ca chan,Sưng bàn chân hoặc mắt cá chân
+Symptom:ho khan,Ho khan
+Symptom:nhip tim thay doi,Nhịp tim thay đổi
+Symptom:phat ban tren da,Phát ban trên da
+Symptom:sung chan,Sưng chân
+Symptom:suy nhuoc,Suy nhược
+Disease:phinh mach,Phình mạch
+Disease:benh dong mach ngoai vi,Bệnh động mạch ngoại vi
+Disease:ngung tim dot ngot,Ngừng tim đột ngột
+RiskFactor:che do an uong ngheo nan,Chế độ ăn uống nghèo nàn
+Disease:benh co tim,Bệnh cơ tim
+RiskFactor:lam dung ma tuy,Lạm dụng ma túy
+RiskFactor:cang thang cam xuc,Căng thẳng cảm xúc
+RiskFactor:su dung qua nhieu ruou hoac caffeine,Sử dụng quá nhiều rượu hoặc caffeine
+Disease:di tat tim bam sinh,Dị tật tim bẩm sinh
+Disease:benh van tim,Bệnh van tim
+Disease:thap khop,Thấp khớp
+RiskFactor:tuoi tac,Tuổi tác
+RiskFactor:gioi tinh,Giới tính
+RiskFactor:tien su gia dinh mac benh tim,Tiền sử gia đình mắc bệnh tim
+RiskFactor:can nang qua muc,Cân nặng quá mức
+RiskFactor:cang thang,Căng thẳng
+RiskFactor:ve sinh rang mieng kem,Vệ sinh răng miệng kém
+Test:dien tam do,Điện tâm đồ
+Test:holter,Holter
+Test:sieu am tim,Siêu âm tim
+Test:bai kiem tra gang suc,Bài kiểm tra gắng sức
+Test:thong tim,Thông tim
+Test:chup ct tim,Chụp CT tim
+Test:chup cong huong tu mri tim,Chụp cộng hưởng từ (MRI) tim
+Lifestyle:che do an it chat beo,Chế độ ăn ít chất béo
+Lifestyle:it muoi,Ít muối
+Lifestyle:ngu du giac,Ngủ đủ giấc
+Lifestyle:an do an co loi cho suc khoe nhu trai cay rau va ngu coc nguyen hat han che duong muoi va chat beo bao hoa,"Ăn đồ ăn có lợi cho sức khỏe như trái cây, rau và ngũ cốc nguyên hạt; hạn chế đường, muối và chất béo bão hòa"
+Lifestyle:kiem soat huyet ap,Kiểm soát huyết áp
+Lifestyle:kiem tra cholesterol,Kiểm tra cholesterol
+Lifestyle:quan ly benh dai thao duong,Quản lý bệnh đái tháo đường
+Lifestyle:quan ly cang thang,Quản lý căng thẳng
+Lifestyle:quan ly cang thang,Kiểm soát căng thẳng
+Lifestyle:thuc hanh ve sinh tot,Thực hành vệ sinh tốt
+Lifestyle:thuc hanh thoi quen ngu tot,Thực hành thói quen ngủ tốt
+Lifestyle:bo,Bơ
+Lifestyle:hat oc cho,Quả óc chó
+Lifestyle:hat oc cho,Hạt óc chó
+Lifestyle:hat chia,Hạt chia
+Lifestyle:hat lanh,Hạt lanh
+Lifestyle:nen an ca it nhat 3 lan tuan,Nên ăn cá ít nhất 3 lần/tuần
+Lifestyle:ngu coc nguyen hat,Ngũ cốc nguyên hạt
+Lifestyle:lua mi nguyen hat,Lúa mì nguyên hạt
+Lifestyle:gao lut,Gạo lứt
+Lifestyle:yen mach,Yến mạch
+Lifestyle:lua mach,Lúa mạch
+Lifestyle:kieu mach,Kiều mạch
+Lifestyle:quinoa,Quinoa
+Lifestyle:sua va cac che pham sua it beo tach beo,"Sữa và các chế phẩm sữa ít béo, tách béo"
+Lifestyle:han che toi da su dung cac loai thuc uong co con,Hạn chế tối đa sử dụng các loại thức uống có cồn
+RiskFactor:uong nhieu ruou bia,Uống nhiều rượu bia
+Lifestyle:tu bo thoi quen hut thuoc,Từ bỏ thói quen hút thuốc
+Lifestyle:han che ruou bia,Hạn chế rượu bia
+Lifestyle:an mot che do an it muoi va it chat beo bao hoa,Ăn một chế độ ăn ít muối và ít chất béo bão hòa
+Lifestyle:tap the duc it nhat 30 phut moi ngay vao hau het cac ngay trong tuan,Tập thể dục ít nhất 30 phút mỗi ngày vào hầu hết các ngày trong tuần
+Lifestyle:can bang giua cong viec va nghi ngoi giam thieu va quan ly cang thang,"Cân bằng giữa công việc và nghỉ ngơi, giảm thiểu và quản lý căng thẳng"
+Lifestyle:ngu du giac 7 9 gio moi ngay doi voi nguoi lon,"Ngủ đủ giấc, 7 - 9 giờ mỗi ngày đối với người lớn"
+RiskFactor:nguoi tren 55 tuoi,Người trên 55 tuổi
+Lifestyle:di bo,Đi bộ
+Lifestyle:yoga,Yoga
+Disease:thieu mau cuc bo chi cap tinh,Thiếu máu cục bộ chi cấp tính
+Disease:su tach thanh dong mach chu,Sự tách thành động mạch chủ
+Lifestyle:lua chon thuc pham hop ly,Lựa chọn thực phẩm hợp lý
+Lifestyle:cac loai ca,Các loại cá
+Lifestyle:rau xanh va trai cay,Rau xanh và trái cây
+Lifestyle:gao lut va ngu coc nguyen hat,Gạo lứt và ngũ cốc nguyên hạt
+Symptom:khat nhieu,Khát nước nhiều
+Symptom:khat nhieu,Khát nhiều
+Symptom:tieu nhieu nhat la ban dem,Tiểu nhiều (nhất là ban đêm)
+Symptom:met moi keo dai,Mệt mỏi kéo dài
+Symptom:doi con cao du an nhieu,Đói cồn cào dù ăn nhiều
+Symptom:giam can dot ngot,Giảm cân đột ngột
+Symptom:te bi ngua ran tay chan,Tê bì ngứa ran tay chân
+Symptom:vet thuong lau lanh hoac de nhiem trung,Vết thương lâu lành hoặc dễ nhiễm trùng
+Symptom:di tieu thuong xuyen,Đi tiểu thường xuyên
+Symptom:di tieu thuong xuyen,Đi tiểu nhiều lần
+Symptom:da nieu,Đa niệu
+Disease:duc thuy tinh the som,Đục thủy tinh thể sớm
+Disease:mu loa,Mù lòa
+Symptom:da kho,Da khô
+Symptom:ngua ngay,Ngứa ngáy
+Disease:ton thuong than kinh ngoai bien,Tổn thương thần kinh ngoại biên
+Symptom:cam giac nhu kien bo,Cảm giác như kiến bò
+Symptom:te ran,Tê rần
+Symptom:cham chich,Châm chích
+Symptom:nong rat,Nóng rát
+Symptom:dau am i,Đau âm ỉ
+Disease:loet ban chan,Loét bàn chân
+Disease:nguy co cat cut chi,Nguy cơ cắt cụt chi
+Symptom:giam can khong ly do,Giảm cân không lý do
+Symptom:cam thay doi bung,Cảm thấy đói bụng
+Symptom:sut can khong ro ly do,Sụt cân không rõ lý do
+Disease:suy than man,Suy thận mạn
+Disease:suy than man,Suy thận mạn tính
+Disease:bien chung man tinh anh huong den tim than mat he than kinh va cac co quan khac,"Biến chứng mạn tính ảnh hưởng đến tim, thận, mắt, hệ thần kinh và các cơ quan khác"
+Drug:thuoc hoac insulin,Thuốc hoặc insulin
+RiskFactor:tien su gia dinh,Tiền sử gia đình
+Test:nghiem phap dung nap glucose ogtt,Nghiệm pháp dung nạp glucose (OGTT)
+Test:nghiem phap dung nap glucose ogtt,Xét nghiệm dung nạp glucose đường uống
+Symptom:khat nuoc bat thuong,Khát nước bất thường
+Lifestyle:van dong,Vận động
+Drug:thuoc ha duong,Thuốc hạ đường
+Drug:semaglutide,Semaglutide
+Disease:tien tieu duong,Tiền tiểu đường
+Disease:binh thuong,Bình thường
+Test:do duong huyet sau 2 gio trong nghiem phap dung nap glucose,Đo đường huyết sau 2 giờ trong nghiệm pháp dung nạp glucose
+Test:duong huyet 2 gio sau khi uong 75 gam duong,Đường huyết 2 giờ sau khi uống 75 gam đường
+RiskFactor:thua can hoac beo phi bmi 23 hoac cao hon o nguoi chau a,Thừa cân hoặc béo phì (BMI 23 hoặc cao hơn ở người châu Á)
+RiskFactor:co nguoi than truc he bo me anh chi em ruot con de mac benh tieu duong,"Có người thân trực hệ (bố mẹ, anh chị em ruột, con đẻ) mắc bệnh tiểu đường"
+RiskFactor:cac nhom dan toc co nguy co cao,Các nhóm dân tộc có nguy cơ cao
+RiskFactor:nguoi co tien su benh tim mach do xo vua dong mach,Người có tiền sử bệnh tim mạch do xơ vữa động mạch
+RiskFactor:huyet ap cao hoac dang dieu tri tang huyet ap,Huyết áp cao (hoặc đang điều trị tăng huyết áp)
+RiskFactor:chi so hdl 35 mg dl va hoac triglyceride 250 mg dl,Chỉ số HDL < 35 mg/dl và/hoặc Triglyceride > 250 mg/dl
+RiskFactor:phu nu mac hoi chung buong trung da nang,Phụ nữ mắc hội chứng buồng trứng đa nang
+RiskFactor:cac tinh trang de khang insulin,Các tình trạng đề kháng insulin
+RiskFactor:benh nhan co tien su luong duong trong mau bat thuong,Bệnh nhân có tiền sử lượng đường trong máu bất thường
+RiskFactor:tu 35 tuoi tro len,Từ 35 tuổi trở lên
+Lifestyle:giam can,Giảm cân
+Lifestyle:dieu chinh loi song va thoi quen an uong lanh manh hon,Điều chỉnh lối sống và thói quen ăn uống lành mạnh hơn
+Drug:ozempic,Ozempic®
+Disease:bien chung tim mach,Biến chứng tim mạch
+Disease:bien chung than,Biến chứng thận
+Disease:hba1c binh thuong,HbA1c bình thường
+Symptom:vet thuong hoac nhiem trung lau lanh,Vết thương hoặc nhiễm trùng lâu lành
+RiskFactor:chi so bmi tren 23,Chỉ số BMI trên 23
+Lifestyle:thay doi thoi quen an uong,Thay đổi thói quen ăn uống
+Lifestyle:giam duong,Giảm đường
+Lifestyle:giam tinh bot,Giảm tinh bột
+Lifestyle:tang cuong van dong,Tăng cường vận động
+Disease:bien chung mat,Biến chứng mắt
+Disease:bien chung than kinh,Biến chứng thần kinh
+TestContext:thieu mau,Thiếu máu
+TestContext:thieu sat,Thiếu sắt
+TestContext:thieu mau tan mau,Thiếu máu tan máu
+TestContext:thalassemia,Thalassemia
+TestContext:hong cau hinh liem,Hồng cầu hình liềm
+TestContext:sau truyen mau,Sau truyền máu
+TestContext:cat lach,Cắt lách
+TestContext:cac tinh trang lam hong cau song ngan hon binh thuong,Các tình trạng làm hồng cầu sống ngắn hơn bình thường
+TestContext:thai ky,Thai kỳ
+TestContext:benh than man,Bệnh thận mạn
+TestContext:nghien ruou,Nghiện rượu
+TestContext:su dung lieu cao vitamin c,Sử dụng liều cao vitamin C
+TestContext:su dung lieu cao vitamin e,Sử dụng liều cao vitamin E
+TestContext:mot so thuoc dieu tri,Một số thuốc điều trị
+Disease:muc binh thuong,Mức bình thường
+RiskFactor:tren 35 tuoi,Trên 35 tuổi
+Disease:muc duong huyet binh thuong khi doi,Mức đường huyết bình thường khi đói
+Disease:muc duong huyet binh thuong sau an,Mức đường huyết bình thường sau ăn
+Test:duong huyet sau an,Đường huyết sau ăn
+Test:chi so duong huyet,Chỉ số đường huyết
+Test:glucose,Glucose
+Test:glucose 11 1 mmol l,Glucose ≥ 11.1 mmol/L
+Test:glucose tu 7 8 den 11 0 mmol l,Glucose từ 7.8 đến 11.0 mmol/L
+Test:glucose trong nghiem phap dung nap,Glucose trong nghiệm pháp dung nạp
+Lifestyle:dieu chinh che do an uong,Điều chỉnh chế độ ăn uống
+Lifestyle:che do an uong can bang,Chế độ ăn uống cân bằng
+Lifestyle:tap luyen the thao deu dan,Tập luyện thể thao đều đặn
+Disease:duong huyet binh thuong luc doi,Đường huyết bình thường lúc đói
+Disease:duong huyet binh thuong sau an 2 gio,Đường huyết bình thường sau ăn 2 giờ
+Test:duong huyet sau an 2 gio,Đường huyết sau ăn 2 giờ
+Disease:duong huyet qua cao,Đường huyết quá cao
+Lifestyle:uong nhieu nuoc,Uống nhiều nước
+Lifestyle:an keo,Ăn kẹo
+Lifestyle:uong nuoc trai cay,Uống nước trái cây
+TestContext:duong huyet cao sau an,Đường huyết cao sau ăn
+Disease:ton thuong mat,Tổn thương mắt
+Disease:ton thuong than,Tổn thương thận
+Disease:ton thuong tim mach,Tổn thương tim mạch
+Disease:ton thuong vong mac,Tổn thương võng mạc
+Symptom:meo hinh,Méo hình
+Symptom:xuat hien diem den truoc mat,Xuất hiện điểm đen trước mắt
+Symptom:giam thi luc dot ngot,Giảm thị lực đột ngột
+Symptom:mu loa,Mù lòa
+Symptom:chan an,Chán ăn
+RiskFactor:tang duong huyet keo dai,Tăng đường huyết kéo dài
+Symptom:phu chan,Phù chân
+Symptom:tang huyet ap,Tăng huyết áp
+Test:xet nghiem nuoc tieu phat hien albumin nieu,Xét nghiệm nước tiểu phát hiện albumin niệu
+Disease:benh than kinh dai thao duong,Bệnh thần kinh đái tháo đường
+Symptom:te bi,Tê bì
+Symptom:mat cam giac dau va nhiet do,Mất cảm giác đau và nhiệt độ
+Disease:cat cut chi,Cắt cụt chi
+Disease:roi loan tim mach,Rối loạn tim mạch
+Disease:benh dong mach ngoai vi chi duoi,Bệnh động mạch ngoại vi chi dưới
+Disease:benh co tim do dai thao duong,Bệnh cơ tim do đái tháo đường
+Disease:bien chung benh tieu duong,Biến chứng bệnh tiểu đường
+Lifestyle:duy tri duong huyet on dinh lau dai,Duy trì đường huyết ổn định lâu dài
+Lifestyle:xay dung che do an uong khoa hoc han che duong tinh luyen chat beo bao hoa va thuc pham che bien san,"Xây dựng chế độ ăn uống khoa học, hạn chế đường tinh luyện, chất béo bão hòa và thực phẩm chế biến sẵn"
+Lifestyle:duy tri van dong the chat deu dan,Duy trì vận động thể chất đều đặn
+Lifestyle:tuan thu dung thuoc dung chi dinh,Tuân thủ dùng thuốc đúng chỉ định
+Lifestyle:tam soat mat than than kinh tim mach va ban chan theo khuyen cao y te,Tầm soát mắt thận thần kinh tim mạch và bàn chân theo khuyến cáo y tế
+Lifestyle:bo thuoc la han che ruou bia cham soc ban chan dung cach va giu tinh than lac quan,"Bỏ thuốc lá, hạn chế rượu bia, chăm sóc bàn chân đúng cách và giữ tinh thần lạc quan"
+Lifestyle:duy tri loi song lanh manh,Duy trì lối sống lành mạnh
+Disease:ton thuong nhieu co quan nhu tim mach mau than mat va than kinh,"Tổn thương nhiều cơ quan như tim, mạch máu, thận, mắt và thần kinh"
+Symptom:giam sut tam nhin,Giảm sút tầm nhìn
+Symptom:viem nuou,Viêm nướu
+Symptom:xuat hien nhieu vet tham nam,Xuất hiện nhiều vết thâm nám
+Symptom:roi loan cuong duong,Rối loạn cương dương
+Disease:mac cac benh ly tim mach,Mắc các bệnh lý tim mạch
+RiskFactor:nhiem virus coxsackie va rubella,Nhiễm virus Coxsackie và Rubella
+RiskFactor:nguoi duoi 30 tuoi,Người dưới 30 tuổi
+RiskFactor:cac benh tu mien phoi hop,Các bệnh tự miễn phối hợp
+RiskFactor:tien su dai thao duong thai ky,Tiền sử đái tháo đường thai kỳ
+RiskFactor:han che van dong,Hạn chế vận động
+RiskFactor:tuoi cao,Tuổi cao
+RiskFactor:roi loan dung nap glucose,Rối loạn dung nạp glucose
+Lifestyle:tap luyen the duc the thao,Tập luyện thể dục thể thao
+Lifestyle:di bo cham,Đi bộ chậm
+Lifestyle:chay,Chạy
+Lifestyle:the duc nhip dieu,Thể dục nhịp điệu
+Disease:tim mach,Tim mạch
+Disease:bien chung benh ly tim mach,Biến chứng bệnh lý tim mạch
+Disease:benh than man,Bệnh thận mạn
+Disease:benh ly mat benh ly than kinh ngoai bien do dai thao duong,Bệnh lý mắt/bệnh lý thần kinh ngoại biên do đái tháo đường
+Disease:benh ly nhiem trung,Bệnh lý nhiễm trùng
+Disease:cat cut ngon chan,Cắt cụt ngón chân
+Disease:cat cut ban chan,Cắt cụt bàn chân
+Disease:cat cut chan,Cắt cụt chân
+Disease:dai thao duong do khang insulin,Đái tháo đường do kháng insulin
+Disease:beo phi,Béo phì
+Disease:khang insulin,Kháng insulin
+Disease:mot so benh ung thu,Một số bệnh ung thư
+RiskFactor:tuoi trung nien,Tuổi trung niên
+RiskFactor:che do an uong khong phu hop,Chế độ ăn uống không phù hợp
+RiskFactor:thoi quen luoi van dong,Thói quen lười vận động
+RiskFactor:loi song thieu khoa hoc,Lối sống thiếu khoa học
+RiskFactor:an uong thieu kiem soat,Ăn uống thiếu kiểm soát
+Lifestyle:che do an phu hop,Chế độ ăn phù hợp
+Lifestyle:thuc pham chua nhieu chat xo,Thực phẩm chứa nhiều chất xơ
+Lifestyle:hoa qua rau xanh,"Hoa quả, rau xanh"
+Lifestyle:luyen tap the duc the thao,Luyện tập thể dục - thể thao
+Lifestyle:phac do dieu tri benh dai thao duong,Phác đồ điều trị bệnh đái tháo đường
+DrugClass:thuoc dong van thu the glp 1,Thuốc đồng vận thụ thể GLP-1
+RiskFactor:an uong khong khoa hoc,Ăn uống không khoa học
+RiskFactor:stress,Stress
+RiskFactor:tien su gia dinh ban mac benh huyet ap cao,Tiền sử gia đình bạn mắc bệnh huyết áp cao
+RiskFactor:che do an uong toi te,Chế độ ăn uống tồi tệ
+RiskFactor:khong tap the duc,Không tập thể dục
+RiskFactor:mach mau it co dan,Mạch máu ít co dãn
+RiskFactor:chung toc my goc phi,Chủng tộc Mỹ gốc Phi
+Lifestyle:khong lam gia tang nguy co tang huyet ap,Không làm gia tăng nguy cơ tăng huyết áp
+Lifestyle:khong lam gia tang nguy co roi loan chuyen hoa lipid mau,Không làm gia tăng nguy cơ rối loạn chuyển hóa lipid máu
+Lifestyle:che do an it chat beo bao hoa,Chế độ ăn ít chất béo bão hòa
+Lifestyle:dau thuc vat,Dầu thực vật
+Lifestyle:ca,Cá
+Lifestyle:thuy hai san,Thủy hải sản
+Lifestyle:thit bo it mo,Thịt bò ít mỡ
+Lifestyle:thit lon it mo,Thịt lợn ít mỡ
+Lifestyle:thit gia cam bo da,Thịt gia cầm bỏ da
+Lifestyle:dau do,Đậu đỗ
+Lifestyle:vung,Vừng
+Lifestyle:dau ca,Dầu cá
+Lifestyle:an hoa qua vua phai,Ăn hoa quả vừa phải
+Lifestyle:rau va trai cay,Rau và trái cây
+Lifestyle:khong uong ruou bia qua 1 2 don vi moi ngay,"Không uống rượu, bia quá 1 - 2 đơn vị mỗi ngày"
+Lifestyle:nuoc giai khat khong hoac it duong,Nước giải khát không hoặc ít đường
+Lifestyle:chat xo,Chất xơ
+Lifestyle:che do an uong lanh manh can bang,"Chế độ ăn uống lành mạnh, cân bằng"
+Lifestyle:bua phu,Bữa phụ
+Lifestyle:trai cay,Trái cây
+Lifestyle:sua,Sữa
+Lifestyle:an nhe truoc khi tap luyen,Ăn nhẹ trước khi tập luyện
+Lifestyle:bo sung nang luong trong khi tap luyen,Bổ sung năng lượng trong khi tập luyện
+Lifestyle:dua chuot,Dưa chuột
+Lifestyle:duong an kieng,Đường ăn kiêng
+Lifestyle:han che thuc pham co chi so duong huyet cao,Hạn chế thực phẩm có chỉ số đường huyết cao
+Test:kiem tra duong huyet dinh ky,Kiểm tra đường huyết định kỳ
+Lifestyle:che do sinh hoat lanh manh,Chế độ sinh hoạt lành mạnh
+Lifestyle:giam can khi thua can hoac beo phi,Giảm cân khi thừa cân hoặc béo phì
+Lifestyle:che do an uong can doi,Chế độ ăn uống cân đối
+Lifestyle:hoat dong the chat deu dan,Hoạt động thể chất đều đặn
+Lifestyle:giam cang thang,Giảm căng thẳng
+Test:kiem tra suc khoe dinh ky,Kiểm tra sức khỏe định kỳ
+Lifestyle:han che tiep xuc voi thuoc la va con,Hạn chế tiếp xúc với thuốc lá và cồn
+Lifestyle:kiem soat benh ly lien quan,Kiểm soát bệnh lý liên quan
+Lifestyle:uong du nuoc,Uống đủ nước
+Lifestyle:han che do uong co con,Hạn chế đồ uống có cồn
+Disease:tang lipid mau,Tăng lipid máu
+Lifestyle:thay doi che do an uong,Thay đổi chế độ ăn uống
+Lifestyle:tap the duc thuong xuyen ket hop che do an uong de kiem soat duong huyet,Tập thể dục thường xuyên kết hợp chế độ ăn uống để kiểm soát đường huyết
+Disease:benh than kinh,Bệnh thần kinh
+Disease:benh mach mau,Bệnh mạch máu
+Disease:benh ly mach mau lon,Bệnh lý mạch máu lớn
+Disease:tai bien mach nao,Tai biến mạch não
+Disease:benh mach mau vong mac,Bệnh mạch máu võng mạc
+Lifestyle:thay doi hanh vi,Thay đổi hành vi
+Lifestyle:loi song sinh hoat lanh manh,Lối sống sinh hoạt lành mạnh
+Lifestyle:luyen tap the duc the thao thuong xuyen,Luyện tập thể dục thể thao thường xuyên
+SideEffect:chan an,Chán ăn
+SideEffect:buon non,Buồn nôn
+SideEffect:non,Nôn
+SideEffect:tieu chay,Tiêu chảy
+SideEffect:day thuong vi,Đầy thượng vị
+SideEffect:tao bon,Táo bón
+SideEffect:o nong,Ợ nóng
+SideEffect:ban,Ban
+SideEffect:may day,Mày đay
+SideEffect:may day,Nổi mày đay
+SideEffect:cam thu voi anh sang,Cảm thụ với ánh sáng
+SideEffect:giam nong do vitamin b 12,Giảm nồng độ vitamin B 12
+Disease:phu nu co thai,Phụ nữ có thai
+Disease:trang thai di hoa cap tinh,Trạng thái dị hóa cấp tính
+Disease:giam chuc nang than do benh than,Giảm chức năng thận do bệnh thận
+Precaution:roi loan chuc nang than theo to metformin stella creatinine huyet thanh 1 5 mg dl o nam hoac 1 4 mg dl o nu,"Rối loạn chức năng thận theo tờ Metformin Stella (creatinine huyết thanh ≥ 1,5 mg/dl ở nam hoặc ≥ 1,4 mg/dl ở nữ)"
+Disease:nhiem acid chuyen hoa cap tinh,Nhiễm acid chuyển hóa cấp tính
+Disease:nhiem acid chuyen hoa man tinh,Nhiễm acid chuyển hóa mạn tính
+Disease:nhiem toan ceton do dai thao duong,Nhiễm acid – ceton do đái tháo đường
+Disease:nhiem toan ceton do dai thao duong,Nhiễm toan ceton do đái tháo đường
+Disease:benh gan tim mach nang,Bệnh gan/tim mạch nặng
+Disease:benh ho hap nang voi giam oxygen huyet,Bệnh hô hấp nặng với giảm oxygen huyết
+Disease:suy tim sung huyet,Suy tim sung huyết
+Disease:truy tim mach,Trụy tim mạch
+Disease:nhoi mau co tim cap tinh,Nhồi máu cơ tim cấp tính
+Disease:benh phoi thieu oxygen man tinh,Bệnh phổi thiếu oxygen mạn tính
+Disease:nhiem khuan nang,Nhiễm khuẩn nặng
+Disease:nhiem khuan huyet,Nhiễm khuẩn huyết
+Disease:mat bu chuyen hoa cap tinh,Mất bù chuyển hóa cấp tính
+Disease:hoai thu,Hoại thư
+Disease:nghien ruou,Nghiện rượu
+Disease:thieu dinh duong,Thiếu dinh dưỡng
+SideEffect:nhiem acid lactic,Nhiễm acid lactic
+Precaution:suy than,Suy thận
+Precaution:phau thuat thu thuat,Phẫu thuật/thủ thuật
+Drug:dorocron mr 30mg,Dorocron MR 30mg
+Drug:gliclazide,Gliclazid
+Drug:gliclazide,Gliclazide
+DrugClass:sulfonylure,Sulfonylure
+SideEffect:ha duong huyet qua muc,Hạ đường huyết quá mức
+SideEffect:phat ban,Phát ban
+SideEffect:ngua,Ngứa
+SideEffect:phu mach,Phù mạch
+SideEffect:do da,Đỏ da
+SideEffect:phat ban dat san,Phát ban dát sần
+SideEffect:phat ban dat san,Phát ban dát sẩn
+SideEffect:phan ung bong nuoc,Phản ứng bọng nước
+SideEffect:hoi chung stevens johnson,Hội chứng Stevens-Johnson
+SideEffect:hoai tu doc bieu bi,Hoại tử độc biểu bì
+SideEffect:noi man,Nổi mẩn
+SideEffect:tang bach cau ua eosin,Tăng bạch cầu ưa eosin
+SideEffect:trieu chung toan than,Triệu chứng toàn thân
+SideEffect:thieu mau,Thiếu máu
+SideEffect:giam bach cau,Giảm bạch cầu
+SideEffect:giam tieu cau,Giảm tiểu cầu
+SideEffect:giam bach cau hat,Giảm bạch cầu hạt
+SideEffect:tang men gan ast alt alp,"Tăng men gan (AST, ALT, ALP)"
+SideEffect:viem gan,Viêm gan
+SideEffect:benh vang da u mat,Bệnh vàng da ứ mật
+SideEffect:roi loan thi giac thoang qua,Rối loạn thị giác thoáng qua
+Disease:hon me hoac tien hon me do dai thao duong,Hôn mê hoặc tiền hôn mê do đái tháo đường
+SideEffect:ha duong huyet,Hạ đường huyết
+Precaution:suy thuong than,Suy thượng thận
+Precaution:suy tuyen yen,Suy tuyến yên
+Precaution:suy than nang,Suy thận nặng
+Precaution:suy gan co the lam thay doi duoc dong hoac duoc luc cua gliclazid,Suy gan có thể làm thay đổi dược động hoặc dược lực của gliclazid
+Drug:miconazol,Miconazol
+Drug:phenylbutazon,Phenylbutazon
+Substance:ruou,Rượu
+Drug:danazol,Danazol
+Drug:clorpromazin,Clorpromazin
+DrugClass:glucocorticoid,Glucocorticoid
+Drug:tetracosatid,Tetracosatid
+DrugClass:thuoc chen giao cam beta2,Thuốc chẹn giao cảm beta2
+Target:sglt2,SGLT2
+SideEffect:nhiem trung duong sinh duc,Nhiễm trùng đường sinh dục
+SideEffect:ha duong huyet nghiem trong,Hạ đường huyết nghiêm trọng
+SideEffect:nhiem toan ceton do dai duong,Nhiễm toan ceton do đái đường
+SideEffect:giam the tich tuan hoan,Giảm thể tích tuần hoàn
+SideEffect:khat,Khát
+SideEffect:nhiem toan ceton do dai thao duong,Nhiễm toan ceton do đái tháo đường
+SideEffect:chong mat,Chóng mặt
+SideEffect:kho mieng,Khô miệng
+SideEffect:dau lung,Đau lưng
+SideEffect:tieu kho,Tiểu khó
+SideEffect:tieu nhieu,Tiểu nhiều
+SideEffect:tieu dem,Tiểu đêm
+SideEffect:ngua am dao am ho,Ngứa âm đạo - âm hộ
+SideEffect:ngua duong sinh duc,Ngứa đường sinh dục
+SideEffect:tang hematocrit,Tăng hematocrit
+SideEffect:roi loan lipid mau,Rối loạn lipid máu
+SideEffect:tang ure trong mau,Tăng urê trong máu
+SideEffect:giam can,Giảm cân
+SideEffect:viem am dao am ho,Viêm âm đạo – âm hộ
+SideEffect:viem quy dau,Viêm quy đầu
+SideEffect:viem nhiem am dao am ho do nam,Viêm nhiễm âm đạo – âm hộ do nấm
+SideEffect:nhiem trung am dao,Nhiễm trùng âm đạo
+SideEffect:nhiem nam sinh duc,Nhiễm nấm sinh dục
+SideEffect:nhiem nam candida am dao am ho,Nhiễm nấm Candida âm đạo – âm hộ
+SideEffect:nhiem nam candida quy dau,Nhiễm nấm Candida quy đầu
+SideEffect:nhiem nam candida sinh duc,Nhiễm nấm Candida sinh dục
+SideEffect:nhiem trung sinh duc,Nhiễm trùng sinh dục
+SideEffect:nhiem trung sinh duc nam gioi,Nhiễm trùng sinh dục nam giới
+SideEffect:nhiem trung duong vat,Nhiễm trùng dương vật
+SideEffect:viem am ho,Viêm âm hộ
+SideEffect:viem am dao do vi khuan,Viêm âm đạo do vi khuẩn
+SideEffect:ap xe am ho,Áp - xe âm hộ
+SideEffect:nhiem trung duong tiet nieu,Nhiễm trùng đường tiết niệu
+SideEffect:viem bang quang,Viêm bàng quang
+SideEffect:nhiem trung duong tiet nieu do escherichia,Nhiễm trùng đường tiết niệu do Escherichia
+SideEffect:nhiem trung duong nieu sinh duc,Nhiễm trùng đường niệu sinh dục
+SideEffect:viem be than,Viêm bể thận
+SideEffect:viem vung tam giac bang quang,Viêm vùng tam giác bàng quang
+SideEffect:viem nieu dao,Viêm niệu đạo
+SideEffect:nhiem trung than,Nhiễm trùng thận
+SideEffect:viem tuyen tien liet,Viêm tuyến tiền liệt
+SideEffect:mat nuoc,Mất nước
+SideEffect:giam the tich mau,Giảm thể tích máu
+SideEffect:ha huyet ap,Hạ huyết áp
+SideEffect:tieu nhat,Tiểu nhắt
+SideEffect:tang luong nuoc tieu,Tăng lượng nước tiểu
+SideEffect:noi ban toan than,Nổi ban toàn thân
+SideEffect:ban ngua,Ban ngứa
+SideEffect:ban dang phang,Ban dạng phẳng
+SideEffect:ban co mun mu,Ban có mụn mủ
+SideEffect:ban mun nuoc,Ban mụn nước
+SideEffect:ban do,Ban đỏ
+SideEffect:cac nhiem trung duong sinh duc,Các nhiễm trùng đường sinh dục
+SideEffect:ha duong huyet nhe,Hạ đường huyết nhẹ
+SideEffect:ha duong huyet nang,Hạ đường huyết nặng
+SideEffect:giam the tich,Giảm thể tích
+Drug:forxiga,FORXIGA
+Drug:forxiga,Forxiga
+Precaution:roi loan dung nap galactose,Rối loạn dung nạp galactose
+Precaution:thieu lapp lactase,Thiếu Lapp lactase
+Precaution:bat thuong hap thu glucose galactose,Bất thường hấp thu glucose-galactose
+DrugClass:thuoc loi tieu thiazid va thuoc loi tieu quai,Thuốc lợi tiểu thiazid và thuốc lợi tiểu quai
+Substance:lithi,Lithi
+Disease:loc mau,Lọc máu

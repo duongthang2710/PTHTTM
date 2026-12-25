@@ -58,6 +58,12 @@ def test_ood(engine, full):
     assert "age" in engine.models.predict({**full, "age": 100})["out_of_distribution"]
 
 
+def test_hba1c_outside_train_retains_actual_value_and_range(engine, full):
+    prediction = engine.models.predict({**full, "HbA1c_level": 10})
+    detail = prediction["out_of_distribution_details"]["HbA1c_level"]
+    assert detail == {"value": 10, "min": 3.5, "max": 9.0}
+
+
 def test_neural_saved():
     model = joblib.load(OUT / "ml/full_mlp.joblib")
     assert model["raw"].named_steps["classifier"].history_

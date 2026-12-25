@@ -3,7 +3,7 @@ import time
 from .language import LanguageClient
 from .intake import collect
 from .tools import create_registry
-from .critic import safe_extract
+from .critic import MEDICATION_REPLY, medication_request, safe_extract
 from .workflow import rule_route
 from ..learning.predict import RiskModels
 from ..knowledge.search import EvidenceGraph
@@ -15,16 +15,18 @@ def single_agent(question, form=None, backend="transformers"):
     models = RiskModels()
     knowledge = EvidenceGraph()
     start = time.perf_counter()
-    profile, missing, notes = collect(question, form or {}, {}, client)
+    profile, missing, _ = collect(question, form or {}, {}, client)
     prediction = None
     evidence = []
-    if backend == "offline":
+    if medication_request(question):
+        draft = MEDICATION_REPLY
+    elif backend == "offline":
         if not missing and profile:
-            prediction = models.predict(profile)
+            prediction = models.predict(profile, strategy="dl")
         evidence = knowledge.search(question)
         draft = safe_extract(evidence)
     else:
-        registry = create_registry(models, knowledge, profile)
+        registry = create_registry(models, knowledge, profile, strategy="dl")
         observations = client.tools(
             "You are a single assistant with all tools. Assess risk when asked and retrieve sources. "
             "Do not diagnose or prescribe. Cite evidence IDs.",

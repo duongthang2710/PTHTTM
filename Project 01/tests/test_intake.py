@@ -1,4 +1,5 @@
 import pytest
+from unittest.mock import Mock
 from diabetes_lab.agents.intake import validate_profile, extract_regex, collect
 from diabetes_lab.agents.language import LanguageClient
 from diabetes_lab.agents.intake import anchored_proposal
@@ -85,3 +86,24 @@ def test_priority(full):
         "Tôi nữ 41 tuổi", {"age": 52}, full, LanguageClient("offline")
     )
     assert p["age"] == 52 and not missing
+
+
+def test_form_explanation_does_not_ask_llm_to_invent_values(full):
+    client = Mock(backend="ollama")
+    client.structured.side_effect = AssertionError("No extraction needed")
+    profile, missing, notes = collect(
+        "Đánh giá nguy cơ và giải thích HbA1c của tôi",
+        {**full, "HbA1c_level": 10, "blood_glucose_level": 150},
+        {},
+        client,
+    )
+    assert profile["HbA1c_level"] == 10 and not missing and not notes
+    client.structured.assert_not_called()
+
+
+def test_real_values_in_text_still_use_intake_llm():
+    client = Mock(backend="ollama")
+    client.structured.return_value = {"profile": {"age": 46}}
+    profile, _, _ = collect("Tôi 46 tuổi", {}, {}, client)
+    assert profile["age"] == 46
+    client.structured.assert_called_once()

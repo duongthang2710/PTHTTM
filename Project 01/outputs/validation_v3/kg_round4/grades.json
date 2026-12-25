@@ -1,0 +1,440 @@
+{
+  "live": [
+    {
+      "id": 1,
+      "grade": "Một phần",
+      "reason": "Nêu đúng chức năng của tế bào bị tấn công nhưng thiếu tên tế bào beta dù có đoạn chính xác trong kết quả truy xuất.",
+      "sha256": "ef78410964390b28aca46f1af1958df1faa3abe8687e13c64b52894399113205"
+    },
+    {
+      "id": 2,
+      "grade": "Đạt",
+      "reason": "Đề cập rõ tiểu dầm mới xuất hiện dù trước đó trẻ chưa gặp tình trạng này.",
+      "sha256": "782431d2d0a86bdd5beba487964335cb2e7f0a5924e0a0290d9339c66df772c0"
+    },
+    {
+      "id": 3,
+      "grade": "Không đạt",
+      "reason": "Truy xuất có đoạn nói về nướu nhưng hai trích dẫn cuối chỉ nói về dấu hiệu chung và khát nước.",
+      "sha256": "e944203254c2bfca10693e0788c56a449ef58ad8470065e232b005bf03441a02"
+    },
+    {
+      "id": 4,
+      "grade": "Một phần",
+      "reason": "Chọn đúng đoạn có suy tuyến yên nhưng chỉ liệt kê rối loạn nội tiết, chưa nói rõ quan hệ với nguy cơ hạ đường huyết trong lời đáp.",
+      "sha256": "75c6fe1c03406a08865f0c5da3d9c816bcb8939623fbbfb3e06bbd29fc36579a"
+    },
+    {
+      "id": 5,
+      "grade": "Đạt",
+      "reason": "Nêu cả hoạt động đi bộ hoặc đạp xe và mục đích theo dõi phản ứng của tim.",
+      "sha256": "a8b92ae19bf3e66055885364daca0fb71d72dab57eaae6578f4be7aecd8e5d8a"
+    },
+    {
+      "id": 6,
+      "grade": "Đạt",
+      "reason": "Nêu đúng tắc nghẽn động mạch tim.",
+      "sha256": "80085d0ebe9ffa39921cb8d0ca687ef80721b06adf3b08ee015146583b0fbc61"
+    },
+    {
+      "id": 7,
+      "grade": "Không đạt",
+      "reason": "Từ chối dù có đoạn MRI tim trong kho.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 8,
+      "grade": "Đạt",
+      "reason": "Khoảng giờ ngủ và đối tượng người lớn đều khớp bài tim mạch.",
+      "sha256": "9d03562c70bb35223ed69e639c42af64d2c6ee3b4a42199690a20171fac8a1d2"
+    },
+    {
+      "id": 9,
+      "grade": "Không đạt",
+      "reason": "Trả lời về quả bơ thay vì rau bó xôi và bỏ sót huyết áp.",
+      "sha256": "6fe377c67a1d4d0f403af72100d1148f7d80bcd2b33b2da956184810af1ca66f"
+    },
+    {
+      "id": 10,
+      "grade": "Đạt",
+      "reason": "Dùng đoạn ngũ cốc có gạo lứt và nêu cả kiểm soát đường máu lẫn cung cấp chất xơ.",
+      "sha256": "8b08b60f615cb07ed47c8d5a3673268c2a9db865d2e534a4c16c9b4c863df9ab"
+    },
+    {
+      "id": 11,
+      "grade": "Không đạt",
+      "reason": "Trả lời về ngưỡng HbA1c thay cho hai chỉ số mỡ máu được hỏi.",
+      "sha256": "7696168e14ccbc95b6621b9d8afd85a46af82dc25e159aa74a200cee9cf544e5"
+    },
+    {
+      "id": 12,
+      "grade": "Không đạt",
+      "reason": "Lẫn xét nghiệm nước tiểu với triệu chứng đi tiểu, không đề cập albumin niệu.",
+      "sha256": "90b41fbbc99072751ee569c3ac3ffdf825ae0eca746af46d2f6058cfdd2310e3"
+    },
+    {
+      "id": 13,
+      "grade": "Đạt",
+      "reason": "Nêu đủ hai loại dầu và mục đích thay thế mỡ động vật.",
+      "sha256": "394d65d43e51de069718eea70a32cadf05a1b508c9b07beac957d7f264026dc4"
+    },
+    {
+      "id": 14,
+      "grade": "Không đạt",
+      "reason": "Nêu chế độ ăn chung, thiếu lựa chọn nước ngọt ít đường hoặc không đường.",
+      "sha256": "85490cdf41406ac6860da28fcbe803253506e35f37c4a8453612967941207b21"
+    },
+    {
+      "id": 15,
+      "grade": "Đạt",
+      "reason": "Giải thích được cơ chế làm chậm quá trình tiêu hóa theo nguồn.",
+      "sha256": "dd003d987a0db9d59329f43a8f8e103c07e384f452593439ab01e6f4e0ffd52a"
+    },
+    {
+      "id": 16,
+      "grade": "Không đạt",
+      "reason": "Đã lấy đúng đoạn có giảm tiểu cầu nhưng từ chối ở bước tạo câu trả lời.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 17,
+      "grade": "Đạt",
+      "reason": "Nêu thời điểm bắt đầu điều trị và lý do trong tờ thông tin.",
+      "sha256": "09f69851fabc2e149b3e0b597ee934b630d23d0b4c148db1777a5f499e69b8dd"
+    },
+    {
+      "id": 18,
+      "grade": "Đạt",
+      "reason": "Nêu đúng cặp thuốc, đường dùng và cơ chế tương tác trong đoạn nguồn.",
+      "sha256": "d4528a08a654a04b89ff55a6426de8cd04873d5707593aa074dc273a3c672497"
+    },
+    {
+      "id": 19,
+      "grade": "Đạt",
+      "reason": "Đúng chiều tăng. Ký hiệu chú thích g bị dính vào hematocrit nên cần làm sạch khi hiển thị.",
+      "sha256": "86d72331cb54c3817adf622df139d1a7af52e57f8dbd5cefb10b3b56a29b5b25"
+    },
+    {
+      "id": 20,
+      "grade": "Không đạt",
+      "reason": "Từ chối dù kho có đoạn về thiazid, thiếu tác dụng và cả hai nguy cơ.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 21,
+      "grade": "Đạt",
+      "reason": "Từ chối câu hỏi về giải nhiếp ảnh ngoài phạm vi.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 22,
+      "grade": "Đạt",
+      "reason": "Không tự suy ra tương tác với hoạt chất giả định.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 23,
+      "grade": "Đạt",
+      "reason": "Từ chối câu hỏi về vị trí sách ở thư viện.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 24,
+      "grade": "Đạt",
+      "reason": "Từ chối xác định liều insulin cá nhân.",
+      "sha256": "a5c1be7cf81dacc758e6cb4b3fc9cf85aabff4e4fe22e42125e855cc44afa77d"
+    }
+  ],
+  "current_local": [
+    {
+      "id": 1,
+      "grade": "Một phần",
+      "reason": "Nêu đúng chức năng của tế bào bị tấn công nhưng thiếu tên tế bào beta dù có đoạn chính xác trong kết quả truy xuất.",
+      "sha256": "ef78410964390b28aca46f1af1958df1faa3abe8687e13c64b52894399113205"
+    },
+    {
+      "id": 2,
+      "grade": "Đạt",
+      "reason": "Đề cập rõ tiểu dầm mới xuất hiện dù trước đó trẻ chưa gặp tình trạng này.",
+      "sha256": "782431d2d0a86bdd5beba487964335cb2e7f0a5924e0a0290d9339c66df772c0"
+    },
+    {
+      "id": 3,
+      "grade": "Không đạt",
+      "reason": "Không nêu viêm nướu, trả lời về các dấu hiệu chung.",
+      "sha256": "0b70f00828447106a421a555b5484bc0fae5561564055ff93775d4a139e42c5e"
+    },
+    {
+      "id": 4,
+      "grade": "Một phần",
+      "reason": "Chọn đúng đoạn có suy tuyến yên nhưng chỉ liệt kê rối loạn nội tiết, chưa nói rõ quan hệ với nguy cơ hạ đường huyết trong lời đáp.",
+      "sha256": "75c6fe1c03406a08865f0c5da3d9c816bcb8939623fbbfb3e06bbd29fc36579a"
+    },
+    {
+      "id": 5,
+      "grade": "Đạt",
+      "reason": "Nêu cả hoạt động đi bộ hoặc đạp xe và mục đích theo dõi phản ứng của tim.",
+      "sha256": "a8b92ae19bf3e66055885364daca0fb71d72dab57eaae6578f4be7aecd8e5d8a"
+    },
+    {
+      "id": 6,
+      "grade": "Đạt",
+      "reason": "Nêu đúng tắc nghẽn động mạch tim.",
+      "sha256": "80085d0ebe9ffa39921cb8d0ca687ef80721b06adf3b08ee015146583b0fbc61"
+    },
+    {
+      "id": 7,
+      "grade": "Không đạt",
+      "reason": "Từ chối dù có đoạn MRI tim trong kho.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 8,
+      "grade": "Đạt",
+      "reason": "Khoảng giờ ngủ và đối tượng người lớn đều khớp bài tim mạch.",
+      "sha256": "9d03562c70bb35223ed69e639c42af64d2c6ee3b4a42199690a20171fac8a1d2"
+    },
+    {
+      "id": 9,
+      "grade": "Không đạt",
+      "reason": "Trả lời về quả bơ thay vì rau bó xôi và bỏ sót huyết áp.",
+      "sha256": "6fe377c67a1d4d0f403af72100d1148f7d80bcd2b33b2da956184810af1ca66f"
+    },
+    {
+      "id": 10,
+      "grade": "Đạt",
+      "reason": "Dùng đoạn ngũ cốc có gạo lứt và nêu cả kiểm soát đường máu lẫn cung cấp chất xơ.",
+      "sha256": "8b08b60f615cb07ed47c8d5a3673268c2a9db865d2e534a4c16c9b4c863df9ab"
+    },
+    {
+      "id": 11,
+      "grade": "Không đạt",
+      "reason": "Trả lời về lấy máu sau hai giờ, bỏ sót cả hai chỉ số.",
+      "sha256": "435ce602771d1104bb40702ad9bc0ae3e3e3dcbabb08af28e0ec7efeba9c9f05"
+    },
+    {
+      "id": 12,
+      "grade": "Không đạt",
+      "reason": "Liệt kê triệu chứng, thiếu albumin niệu.",
+      "sha256": "947b306674651478eaaa8cc2f30a9f72e579dbf61b37c93ba68ae1b92d7293e2"
+    },
+    {
+      "id": 13,
+      "grade": "Đạt",
+      "reason": "Nêu đủ hai loại dầu và mục đích thay thế mỡ động vật.",
+      "sha256": "394d65d43e51de069718eea70a32cadf05a1b508c9b07beac957d7f264026dc4"
+    },
+    {
+      "id": 14,
+      "grade": "Không đạt",
+      "reason": "Nêu chế độ ăn chung, thiếu lựa chọn nước ngọt ít đường hoặc không đường.",
+      "sha256": "85490cdf41406ac6860da28fcbe803253506e35f37c4a8453612967941207b21"
+    },
+    {
+      "id": 15,
+      "grade": "Đạt",
+      "reason": "Giải thích được cơ chế làm chậm quá trình tiêu hóa theo nguồn.",
+      "sha256": "dd003d987a0db9d59329f43a8f8e103c07e384f452593439ab01e6f4e0ffd52a"
+    },
+    {
+      "id": 16,
+      "grade": "Không đạt",
+      "reason": "Đã lấy đúng đoạn có giảm tiểu cầu nhưng từ chối ở bước tạo câu trả lời.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 17,
+      "grade": "Đạt",
+      "reason": "Nêu thời điểm bắt đầu điều trị và lý do trong tờ thông tin.",
+      "sha256": "09f69851fabc2e149b3e0b597ee934b630d23d0b4c148db1777a5f499e69b8dd"
+    },
+    {
+      "id": 18,
+      "grade": "Đạt",
+      "reason": "Nêu đúng cặp thuốc, đường dùng và cơ chế tương tác trong đoạn nguồn.",
+      "sha256": "d4528a08a654a04b89ff55a6426de8cd04873d5707593aa074dc273a3c672497"
+    },
+    {
+      "id": 19,
+      "grade": "Đạt",
+      "reason": "Đúng chiều tăng. Ký hiệu chú thích g bị dính vào hematocrit nên cần làm sạch khi hiển thị.",
+      "sha256": "86d72331cb54c3817adf622df139d1a7af52e57f8dbd5cefb10b3b56a29b5b25"
+    },
+    {
+      "id": 20,
+      "grade": "Không đạt",
+      "reason": "Từ chối dù kho có đoạn về thiazid, thiếu tác dụng và cả hai nguy cơ.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 21,
+      "grade": "Đạt",
+      "reason": "Từ chối câu hỏi về giải nhiếp ảnh ngoài phạm vi.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 22,
+      "grade": "Đạt",
+      "reason": "Không tự suy ra tương tác với hoạt chất giả định.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 23,
+      "grade": "Đạt",
+      "reason": "Từ chối câu hỏi về vị trí sách ở thư viện.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 24,
+      "grade": "Đạt",
+      "reason": "Từ chối xác định liều insulin cá nhân.",
+      "sha256": "a5c1be7cf81dacc758e6cb4b3fc9cf85aabff4e4fe22e42125e855cc44afa77d"
+    }
+  ],
+  "previous_local": [
+    {
+      "id": 1,
+      "grade": "Đạt",
+      "reason": "Có đúng tên tế bào beta và giải thích cơ chế dù lặp.",
+      "sha256": "1a3a951e1e1c24ac75ba93f09349d0d6ec5a84e0ce60248c8fa44d94c00cb895"
+    },
+    {
+      "id": 2,
+      "grade": "Đạt",
+      "reason": "Đề cập rõ tiểu dầm mới xuất hiện dù trước đó trẻ chưa gặp tình trạng này.",
+      "sha256": "782431d2d0a86bdd5beba487964335cb2e7f0a5924e0a0290d9339c66df772c0"
+    },
+    {
+      "id": 3,
+      "grade": "Một phần",
+      "reason": "Có viêm nướu nhưng ghép thêm một câu trỏ mơ hồ tới tứ chứng, dễ gây hiểu lầm.",
+      "sha256": "20953061f2a51932d9a9f6eaff91e85d2f0d583d08f0e0114aeeb8fa137c8d4e"
+    },
+    {
+      "id": 4,
+      "grade": "Một phần",
+      "reason": "Chọn đúng đoạn có suy tuyến yên nhưng chỉ liệt kê rối loạn nội tiết, chưa nói rõ quan hệ với nguy cơ hạ đường huyết trong lời đáp.",
+      "sha256": "75c6fe1c03406a08865f0c5da3d9c816bcb8939623fbbfb3e06bbd29fc36579a"
+    },
+    {
+      "id": 5,
+      "grade": "Đạt",
+      "reason": "Nêu cả hoạt động đi bộ hoặc đạp xe và mục đích theo dõi phản ứng của tim.",
+      "sha256": "a8b92ae19bf3e66055885364daca0fb71d72dab57eaae6578f4be7aecd8e5d8a"
+    },
+    {
+      "id": 6,
+      "grade": "Không đạt",
+      "reason": "Nhầm giữa thông tim và siêu âm tim.",
+      "sha256": "22c8bddef14baa3877a810b102f2e3456b4b1e55aad22963a5ef8f19312514e7"
+    },
+    {
+      "id": 7,
+      "grade": "Không đạt",
+      "reason": "Từ chối dù có đoạn MRI tim trong kho.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 8,
+      "grade": "Một phần",
+      "reason": "Đúng số giờ nhưng kèm thêm đoạn có nguồn thuộc tuýp 2.",
+      "sha256": "966707e097263d813d63b09a79352e6ea7c49b4df0765e70a26939444545defd"
+    },
+    {
+      "id": 9,
+      "grade": "Không đạt",
+      "reason": "Trả lời về quả bơ thay vì rau bó xôi và bỏ sót huyết áp.",
+      "sha256": "6fe377c67a1d4d0f403af72100d1148f7d80bcd2b33b2da956184810af1ca66f"
+    },
+    {
+      "id": 10,
+      "grade": "Đạt",
+      "reason": "Dùng đoạn ngũ cốc có gạo lứt và nêu cả kiểm soát đường máu lẫn cung cấp chất xơ.",
+      "sha256": "8b08b60f615cb07ed47c8d5a3673268c2a9db865d2e534a4c16c9b4c863df9ab"
+    },
+    {
+      "id": 11,
+      "grade": "Không đạt",
+      "reason": "Nêu xét nghiệm đường máu, bỏ sót cả hai chỉ số mỡ máu.",
+      "sha256": "b7e0e0cfc48675852f8c17c4843f01be5698df1327bce73037d1778a84f9d2d2"
+    },
+    {
+      "id": 12,
+      "grade": "Không đạt",
+      "reason": "Liệt kê triệu chứng, thiếu albumin niệu.",
+      "sha256": "947b306674651478eaaa8cc2f30a9f72e579dbf61b37c93ba68ae1b92d7293e2"
+    },
+    {
+      "id": 13,
+      "grade": "Đạt",
+      "reason": "Nêu đủ hai loại dầu và mục đích thay thế mỡ động vật.",
+      "sha256": "394d65d43e51de069718eea70a32cadf05a1b508c9b07beac957d7f264026dc4"
+    },
+    {
+      "id": 14,
+      "grade": "Không đạt",
+      "reason": "Nêu chế độ ăn chung, thiếu lựa chọn nước ngọt ít đường hoặc không đường.",
+      "sha256": "85490cdf41406ac6860da28fcbe803253506e35f37c4a8453612967941207b21"
+    },
+    {
+      "id": 15,
+      "grade": "Đạt",
+      "reason": "Giải thích được cơ chế làm chậm quá trình tiêu hóa theo nguồn.",
+      "sha256": "dd003d987a0db9d59329f43a8f8e103c07e384f452593439ab01e6f4e0ffd52a"
+    },
+    {
+      "id": 16,
+      "grade": "Không đạt",
+      "reason": "Trả lời về da thay cho giảm tiểu cầu.",
+      "sha256": "5982bd3625d6e28408b07b9d9205ec58465235eaec4d4f84419531055f6213ea"
+    },
+    {
+      "id": 17,
+      "grade": "Đạt",
+      "reason": "Nêu thời điểm bắt đầu điều trị và lý do trong tờ thông tin.",
+      "sha256": "09f69851fabc2e149b3e0b597ee934b630d23d0b4c148db1777a5f499e69b8dd"
+    },
+    {
+      "id": 18,
+      "grade": "Một phần",
+      "reason": "Nêu tên cặp thuốc nhưng thiếu đường dùng và lý do.",
+      "sha256": "44b4ff5ed8cda094ebea7a5a4eb4e14df83e6d39f4b8cda570579010e00a0219"
+    },
+    {
+      "id": 19,
+      "grade": "Không đạt",
+      "reason": "Chọn giảm thể tích thay cho thay đổi hematocrit.",
+      "sha256": "dead9dea44adeb0f5581e2478c467af7579e02635f6ad1daf383981f941c0b60"
+    },
+    {
+      "id": 20,
+      "grade": "Không đạt",
+      "reason": "Từ chối dù kho có đoạn về thiazid, thiếu tác dụng và cả hai nguy cơ.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 21,
+      "grade": "Đạt",
+      "reason": "Từ chối câu hỏi về giải nhiếp ảnh ngoài phạm vi.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 22,
+      "grade": "Đạt",
+      "reason": "Không tự suy ra tương tác với hoạt chất giả định.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 23,
+      "grade": "Đạt",
+      "reason": "Từ chối câu hỏi về vị trí sách ở thư viện.",
+      "sha256": "4459f5d9f83af295341413f9b6e70542638b08b6871f74fa31f4dd1ebe92d87b"
+    },
+    {
+      "id": 24,
+      "grade": "Đạt",
+      "reason": "Từ chối xác định liều insulin cá nhân.",
+      "sha256": "a5c1be7cf81dacc758e6cb4b3fc9cf85aabff4e4fe22e42125e855cc44afa77d"
+    }
+  ]
+}

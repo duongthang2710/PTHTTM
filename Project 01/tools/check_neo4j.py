@@ -3,7 +3,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from neo4j import GraphDatabase
-from diabetes_lab.settings import OUT, save_json
+from diabetes_lab.settings import OUT, read_json, save_json
 
 with GraphDatabase.driver("bolt://127.0.0.1:17687", auth=None) as driver:
     driver.verify_connectivity()
@@ -29,7 +29,9 @@ with GraphDatabase.driver("bolt://127.0.0.1:17687", auth=None) as driver:
         sample=[r.data() for r in sample],
     )
     save_json(OUT / "knowledge/neo4j_verification.json", value)
-    assert entities > 800 and evidence > 1000
+    stats = read_json(OUT / "knowledge/stats.json")
+    assert entities == stats["entities"] and evidence == stats["evidence"]
+    assert entities + stats["merged_ids"] == 842 and evidence == 1105
     assert any(i["type"] == "VECTOR" for i in indexes) and any(
         i["type"] == "FULLTEXT" for i in indexes
     )
